@@ -1,0 +1,27 @@
+{
+  "name": "Competitor intel agent",
+  "category": "Research",
+  "subcategory": "Competition",
+  "difficulty": "Intermediate",
+  "description": "Monitors competitor websites, pricing, content changes, hiring patterns, and product updates.",
+  "inputs": [
+    "your offer, two alternatives and public evidence"
+  ],
+  "outputs": [
+    "a competitive comparison with evidence gaps"
+  ],
+  "prompts": [
+    "Use Competitor intel agent for a small team selling scheduling software to dental clinics. I can share your offer, two alternatives and public evidence. Ask for missing facts. Draft only.",
+    "Apply Competitor intel agent to my brief and prepare a competitive comparison with evidence gaps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "onewave-ai",
+  "source": {
+    "repository": "onewave-ai/claude-skills",
+    "revision": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+    "path": "competitor-intel-agent/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Subscription lifecycle",
+  "category": "Lifecycle",
+  "subcategory": "Retention",
+  "difficulty": "Intermediate",
+  "description": "Optimize your subscription business end-to-end — from trial start through renewal, cancellation, and win-back.",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use Subscription lifecycle for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply Subscription lifecycle to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "eronred",
+  "source": {
+    "repository": "eronred/aso-skills",
+    "revision": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+    "path": "plugin/skills/subscription-lifecycle/SKILL.md",
+    "license": "MIT"
+  }
+}

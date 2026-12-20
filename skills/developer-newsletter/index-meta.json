@@ -1,0 +1,31 @@
+{
+  "name": "Developer newsletter",
+  "category": "Writing",
+  "subcategory": "Newsletters",
+  "difficulty": "Advanced",
+  "description": "Create, write, or improve a newsletter for developer audiences.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Developer newsletter for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Developer newsletter to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Mailchimp",
+    "API access",
+    "CLI"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "jonathimer",
+  "source": {
+    "repository": "jonathimer/devmarketing-skills",
+    "revision": "500b44b53220292879223a807ce0d349aafe2537",
+    "path": "skills/developer-newsletter/SKILL.md",
+    "license": "MIT"
+  }
+}

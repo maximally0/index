@@ -1,0 +1,32 @@
+{
+  "name": "SEO competitor",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Advanced",
+  "description": "Run a competitive SEO analysis comparing the user's site to chosen competitors across SERP overlap, content depth, backlink profiles, technical posture, and brand presence.",
+  "inputs": [
+    "your offer, two alternatives and public evidence"
+  ],
+  "outputs": [
+    "a competitive comparison with evidence gaps"
+  ],
+  "prompts": [
+    "Use SEO competitor for a local workshop launching online bookings. I can share your offer, two alternatives and public evidence. Ask for missing facts. Draft only.",
+    "Apply SEO competitor to my brief and prepare a competitive comparison with evidence gaps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Ahrefs",
+    "Semrush",
+    "Similarweb",
+    "MCP connector"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "rampstackco",
+  "source": {
+    "repository": "rampstackco/claude-skills",
+    "revision": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b",
+    "path": "skills/seo-competitor/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Pricing strategy",
+  "category": "Strategy",
+  "subcategory": "Pricing",
+  "difficulty": "Advanced",
+  "description": "When the user wants help with pricing decisions, packaging, or monetization strategy.",
+  "inputs": [
+    "your offer, margins, buyer segments and prices"
+  ],
+  "outputs": [
+    "pricing options with risks"
+  ],
+  "prompts": [
+    "Use Pricing strategy for a small team selling scheduling software to dental clinics. I can share your offer, margins, buyer segments and prices. Ask for missing facts. Draft only.",
+    "Apply Pricing strategy to my brief and prepare pricing options with risks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "HubSpot",
+    "Mailchimp",
+    "Notion",
+    "Shopify",
+    "Slack",
+    "Stripe",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "manojbajaj95",
+  "source": {
+    "repository": "manojbajaj95/claude-gtm-plugin",
+    "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+    "path": "skills/pricing-strategy/SKILL.md",
+    "license": "MIT"
+  }
+}

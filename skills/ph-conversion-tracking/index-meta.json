@@ -1,0 +1,30 @@
+{
+  "name": "Ph conversion tracking",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "difficulty": "Advanced",
+  "description": "Track and optimize conversions from your Product Hunt launch.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Ph conversion tracking for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Ph conversion tracking to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Google Ads",
+    "Google Analytics"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "yoanbernabeu",
+  "source": {
+    "repository": "yoanbernabeu/producthunt-skills",
+    "revision": "5acfd604b66c9491365e24ccbf31f24e3b2ddfa3",
+    "path": "skills/analytics/ph-conversion-tracking/SKILL.md",
+    "license": "MIT"
+  }
+}

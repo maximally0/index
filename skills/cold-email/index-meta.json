@@ -1,0 +1,27 @@
+{
+  "name": "Cold email",
+  "category": "Sales",
+  "subcategory": "Prospecting",
+  "difficulty": "Intermediate",
+  "description": "Write B2B cold emails and follow-up sequences that earn replies.",
+  "inputs": [
+    "a verified business signal and a relevant offer"
+  ],
+  "outputs": [
+    "a draft and a relevance check"
+  ],
+  "prompts": [
+    "Use Cold email for a small team selling scheduling software to dental clinics. I can share a verified business signal and a relevant offer. Ask for missing facts. Draft only.",
+    "Apply Cold email to my brief and prepare a draft and a relevance check. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "sickn33",
+  "source": {
+    "repository": "sickn33/agentic-awesome-skills",
+    "revision": "8d8669e867541f05c3f4de63ccd7d3a15f497452",
+    "path": "skills/cold-email/SKILL.md",
+    "license": "MIT"
+  }
+}

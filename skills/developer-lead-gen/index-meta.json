@@ -1,0 +1,32 @@
+{
+  "name": "Developer lead gen",
+  "category": "Sales",
+  "subcategory": "Prospecting",
+  "difficulty": "Advanced",
+  "description": "Lead generation strategies for developer audiences using free tools, code generators, and ungated resources.",
+  "inputs": [
+    "an offer and anonymous account notes"
+  ],
+  "outputs": [
+    "a sales recommendation and next steps"
+  ],
+  "prompts": [
+    "Use Developer lead gen for a small team selling scheduling software to dental clinics. I can share an offer and anonymous account notes. Ask for missing facts. Draft only.",
+    "Apply Developer lead gen to my brief and prepare a sales recommendation and next steps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "PostHog",
+    "Slack",
+    "Stripe",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "jonathimer",
+  "source": {
+    "repository": "jonathimer/devmarketing-skills",
+    "revision": "500b44b53220292879223a807ce0d349aafe2537",
+    "path": "skills/developer-lead-gen/SKILL.md",
+    "license": "MIT"
+  }
+}

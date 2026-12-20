@@ -1,0 +1,21 @@
+{
+  "name": "Choose a position",
+  "category": "Brand",
+  "subcategory": "Positioning",
+  "difficulty": "Beginner",
+  "description": "Explain why a particular buyer would choose you over their current workaround.",
+  "inputs": [
+    "an audience, alternative and defensible advantage"
+  ],
+  "outputs": [
+    "a positioning sentence, proof checklist and exclusion"
+  ],
+  "prompts": [
+    "People who failed with recipe videos can bring their dough to our class and get hands-on help. Explain why they would pay.",
+    "Use my own example instead. Ask for an audience, alternative and defensible advantage and help me produce a positioning sentence, proof checklist and exclusion."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

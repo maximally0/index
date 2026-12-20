@@ -1,0 +1,21 @@
+{
+  "name": "Find a funnel leak",
+  "category": "Analytics",
+  "subcategory": "Funnels",
+  "difficulty": "Intermediate",
+  "description": "See where potential customers drop out and what the numbers can support.",
+  "inputs": [
+    "ordered counts from the same cohort and time window"
+  ],
+  "outputs": [
+    "step rates, lost volume and a prioritised investigation"
+  ],
+  "prompts": [
+    "Of the same 1000 visitors last month, 100 started booking and 40 paid. All had time to finish. What should I inspect?",
+    "Use my own example instead. Ask for ordered counts from the same cohort and time window and help me produce step rates, lost volume and a prioritised investigation."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

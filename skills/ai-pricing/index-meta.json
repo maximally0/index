@@ -1,0 +1,30 @@
+{
+  "name": "AI pricing",
+  "category": "Strategy",
+  "subcategory": "Pricing",
+  "difficulty": "Advanced",
+  "description": "Price an AI product, choose a charge metric, design pricing tiers, or optimize margins.",
+  "inputs": [
+    "your offer, margins, buyer segments and prices"
+  ],
+  "outputs": [
+    "pricing options with risks"
+  ],
+  "prompts": [
+    "Use AI pricing for a small team selling scheduling software to dental clinics. I can share your offer, margins, buyer segments and prices. Ask for missing facts. Draft only.",
+    "Apply AI pricing to my brief and prepare pricing options with risks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Salesforce",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "tech-leads-club",
+  "source": {
+    "repository": "tech-leads-club/agent-skills",
+    "revision": "790fa0e270b08398d381de1d759c1883d7daf810",
+    "path": "packages/skills-catalog/skills/(gtm)/ai-pricing/SKILL.md",
+    "license": "MIT"
+  }
+}

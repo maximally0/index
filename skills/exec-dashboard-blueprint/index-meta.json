@@ -1,0 +1,30 @@
+{
+  "name": "Exec dashboard blueprint",
+  "category": "Analytics",
+  "subcategory": "Measurement",
+  "difficulty": "Advanced",
+  "description": "Layout and storytelling guide for marketing analytics executive dashboards.",
+  "inputs": [
+    "a metric definition and dated sample data"
+  ],
+  "outputs": [
+    "a breakdown with limitations and next checks"
+  ],
+  "prompts": [
+    "Use Exec dashboard blueprint for a local workshop launching online bookings. I can share a metric definition and dated sample data. Ask for missing facts. Draft only.",
+    "Apply Exec dashboard blueprint to my brief and prepare a breakdown with limitations and next checks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "GA4",
+    "Salesforce"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "gtmagents",
+  "source": {
+    "repository": "gtmagents/gtm-agents",
+    "revision": "78e0419f4440bcb43bc80127e174ecf5adef1753",
+    "path": "plugins/marketing-analytics/skills/exec-dashboard-blueprint/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

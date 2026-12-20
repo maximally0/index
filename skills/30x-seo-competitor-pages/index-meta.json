@@ -1,0 +1,32 @@
+{
+  "name": "30x SEO competitor pages",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Advanced",
+  "description": "Generate SEO-optimized competitor comparison and alternatives pages.",
+  "inputs": [
+    "your offer, two alternatives and public evidence"
+  ],
+  "outputs": [
+    "a competitive comparison with evidence gaps"
+  ],
+  "prompts": [
+    "Use 30x SEO competitor pages for a local workshop launching online bookings. I can share your offer, two alternatives and public evidence. Ask for missing facts. Draft only.",
+    "Apply 30x SEO competitor pages to my brief and prepare a competitive comparison with evidence gaps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "HubSpot",
+    "Notion",
+    "Salesforce",
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "norahe0304-art",
+  "source": {
+    "repository": "norahe0304-art/30x-seo",
+    "revision": "bb60a061b3cad68157991ac6427dea41c3be0371",
+    "path": "skills/30x-seo-competitor-pages/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Category positioning",
+  "category": "Brand",
+  "subcategory": "Positioning",
+  "difficulty": "Advanced",
+  "description": "Choose, change, or evaluate their App Store / Google Play category and subcategory — including primary vs secondary category trade-offs, chart-rank competitive analysis, category-driven…",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Category positioning for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Category positioning to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Salesforce"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "eronred",
+  "source": {
+    "repository": "eronred/aso-skills",
+    "revision": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+    "path": "plugin/skills/category-positioning/SKILL.md",
+    "license": "MIT"
+  }
+}

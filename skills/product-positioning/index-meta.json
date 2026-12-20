@@ -1,0 +1,29 @@
+{
+  "name": "Product positioning",
+  "category": "Brand",
+  "subcategory": "Positioning",
+  "difficulty": "Advanced",
+  "description": "Position a product using April Dunford's Obviously Awesome framework.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Product positioning for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Product positioning to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "assimovt",
+  "source": {
+    "repository": "assimovt/productskills",
+    "revision": "66f9cee5868d6daf9cf106b4a74090428d6fa83e",
+    "path": "skills/product-positioning/SKILL.md",
+    "license": "MIT"
+  }
+}

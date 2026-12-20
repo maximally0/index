@@ -1,0 +1,29 @@
+{
+  "name": "Sales page copywriting",
+  "category": "Writing",
+  "subcategory": "Copy",
+  "difficulty": "Advanced",
+  "description": "Generate battle-tested sales page copy through hostile validation, output only polished final copy",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Sales page copywriting for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Sales page copywriting to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "yashaiguy-dev",
+  "source": {
+    "repository": "yashaiguy-dev/sales-page-copywriting-skill",
+    "revision": "5cf7e860799773edffb84963f48b5ed4b121d294",
+    "path": "skills/sales-page-copywriting/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Cold email personalization",
+  "category": "Sales",
+  "subcategory": "Prospecting",
+  "difficulty": "Intermediate",
+  "description": "Writes personalized cold emails by researching prospects, crafting attention-grabbing openers, and scoring drafts against a quality rubric.",
+  "inputs": [
+    "a verified business signal and a relevant offer"
+  ],
+  "outputs": [
+    "a draft and a relevance check"
+  ],
+  "prompts": [
+    "Use Cold email personalization for a small team selling scheduling software to dental clinics. I can share a verified business signal and a relevant offer. Ask for missing facts. Draft only.",
+    "Apply Cold email personalization to my brief and prepare a draft and a relevance check. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "gtmagents",
+  "source": {
+    "repository": "gtmagents/gtm-agents",
+    "revision": "78e0419f4440bcb43bc80127e174ecf5adef1753",
+    "path": "plugins/copywriting/skills/cold-email-personalization/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

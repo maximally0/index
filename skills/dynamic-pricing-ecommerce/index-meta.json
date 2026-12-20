@@ -1,0 +1,29 @@
+{
+  "name": "Dynamic pricing eCommerce",
+  "category": "Commerce",
+  "subcategory": "Retail",
+  "difficulty": "Advanced",
+  "description": "Design a controlled dynamic-pricing or repricing system for ecommerce products.",
+  "inputs": [
+    "your offer, margins, buyer segments and prices"
+  ],
+  "outputs": [
+    "pricing options with risks"
+  ],
+  "prompts": [
+    "Use Dynamic pricing eCommerce for an online store launching a refillable water bottle. I can share your offer, margins, buyer segments and prices. Ask for missing facts. Draft only.",
+    "Apply Dynamic pricing eCommerce to my brief and prepare pricing options with risks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Shopify"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "nexscope-ai",
+  "source": {
+    "repository": "nexscope-ai/ecommerce-skills",
+    "revision": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+    "path": "dynamic-pricing-ecommerce/SKILL.md",
+    "license": "MIT"
+  }
+}

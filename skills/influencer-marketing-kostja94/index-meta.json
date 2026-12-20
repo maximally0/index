@@ -1,0 +1,29 @@
+{
+  "name": "Influencer marketing · kostja94",
+  "category": "Social",
+  "subcategory": "Communities and creators",
+  "difficulty": "Advanced",
+  "description": "Plans, vets, briefs, and audits creator partnerships with compliant #ad disclosures and paid whitelisting rights.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use Influencer marketing · kostja94 for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply Influencer marketing · kostja94 to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "kostja94",
+  "source": {
+    "repository": "kostja94/marketing-skills",
+    "revision": "1fd979a0d04d8f99c257526f42d4545343c6285f",
+    "path": "skills/channels/partnerships/influencer-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

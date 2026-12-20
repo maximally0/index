@@ -1,0 +1,29 @@
+{
+  "name": "GTM enterprise onboarding",
+  "category": "Lifecycle",
+  "subcategory": "Messaging",
+  "difficulty": "Advanced",
+  "description": "Four-phase framework for onboarding enterprise customers from contract to value realization.",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use GTM enterprise onboarding for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply GTM enterprise onboarding to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "github",
+  "source": {
+    "repository": "github/awesome-copilot",
+    "revision": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b",
+    "path": "skills/gtm-enterprise-onboarding/SKILL.md",
+    "license": "MIT"
+  }
+}

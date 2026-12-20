@@ -1,0 +1,27 @@
+{
+  "name": "LinkedIn roast",
+  "category": "Analytics",
+  "subcategory": "Measurement",
+  "difficulty": "Intermediate",
+  "description": "Hilarious LinkedIn profile roasting skill that delivers savage but friendly comedy burns based on someone's profile, activities, skills, experience, or lack thereof.",
+  "inputs": [
+    "a LinkedIn audience, goal and sample copy"
+  ],
+  "outputs": [
+    "recommendations for LinkedIn with example text"
+  ],
+  "prompts": [
+    "Use LinkedIn roast for a local workshop launching online bookings. I can share a LinkedIn audience, goal and sample copy. Ask for missing facts. Draft only.",
+    "Apply LinkedIn roast to my brief and prepare recommendations for LinkedIn with example text. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "schwepps",
+  "source": {
+    "repository": "schwepps/skills",
+    "revision": "8aa9a4e0eec8bdcbcc51dff95ce4bdbdb5edde01",
+    "path": "linkedin-roast/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Webinar funnel",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "difficulty": "Advanced",
+  "description": "Builds a 4–6 page webinar funnel.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Webinar funnel for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Webinar funnel to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "ominou5",
+  "source": {
+    "repository": "ominou5/funnel-architect-plugin",
+    "revision": "7c5acf6a576317d7c9daaa6739ea12e8666848db",
+    "path": "skills/webinar-funnel/SKILL.md",
+    "license": "MIT"
+  }
+}

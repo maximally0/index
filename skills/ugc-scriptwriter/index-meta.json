@@ -1,0 +1,27 @@
+{
+  "name": "UGC scriptwriter",
+  "category": "Social",
+  "subcategory": "Communities and creators",
+  "difficulty": "Intermediate",
+  "description": "Helps outline and draft UGC-style scripts for paid social ads.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use UGC scriptwriter for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply UGC scriptwriter to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "motion-creative",
+  "source": {
+    "repository": "motion-creative/skills",
+    "revision": "5d031702c7b8c7bbc8ac1b2dee9378e6f9f53db6",
+    "path": "ugc-scriptwriter/SKILL.md",
+    "license": "MIT"
+  }
+}

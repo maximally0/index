@@ -1,0 +1,29 @@
+{
+  "name": "SEO AEO schema generator",
+  "category": "Search",
+  "subcategory": "AI search",
+  "difficulty": "Advanced",
+  "description": "Generates and validates implementation-ready JSON-LD structured data for relevant page types and rich-result eligibility.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use SEO AEO schema generator for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply SEO AEO schema generator to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Search Console"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "sickn33",
+  "source": {
+    "repository": "sickn33/agentic-awesome-skills",
+    "revision": "8d8669e867541f05c3f4de63ccd7d3a15f497452",
+    "path": "plugins/agentic-awesome-skills/skills/seo-aeo-schema-generator/SKILL.md",
+    "license": "MIT"
+  }
+}

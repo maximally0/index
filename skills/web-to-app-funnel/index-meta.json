@@ -1,0 +1,29 @@
+{
+  "name": "Web to app funnel",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "difficulty": "Advanced",
+  "description": "Design or optimize the funnel that takes web visitors into installing and onboarding the app — including smart app banners, web-to-app deep links, deferred deep links, web onboarding…",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Web to app funnel for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Web to app funnel to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Stripe"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "eronred",
+  "source": {
+    "repository": "eronred/aso-skills",
+    "revision": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+    "path": "plugin/skills/web-to-app-funnel/SKILL.md",
+    "license": "MIT"
+  }
+}

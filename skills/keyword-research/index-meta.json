@@ -1,0 +1,27 @@
+{
+  "name": "Keyword research",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Intermediate",
+  "description": "Discover, evaluate, or prioritize App Store keywords.",
+  "inputs": [
+    "seed keywords, locale and target customers"
+  ],
+  "outputs": [
+    "a keyword shortlist with search intent"
+  ],
+  "prompts": [
+    "Use Keyword research for a local workshop launching online bookings. I can share seed keywords, locale and target customers. Ask for missing facts. Draft only.",
+    "Apply Keyword research to my brief and prepare a keyword shortlist with search intent. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "eronred",
+  "source": {
+    "repository": "eronred/aso-skills",
+    "revision": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+    "path": "plugin/skills/keyword-research/SKILL.md",
+    "license": "MIT"
+  }
+}

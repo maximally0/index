@@ -1,0 +1,32 @@
+{
+  "name": "Copywriting tone of voice creator",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Advanced",
+  "description": "Builds a brand tone of voice guide (TONE.md) — voice attributes with do's/don'ts, NN/g positioning, tone modulation matrix, lexicon, channel rules — for downstream content skills to consume.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Copywriting tone of voice creator for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Copywriting tone of voice creator to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Mailchimp",
+    "Notion",
+    "Slack",
+    "Stripe"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "samber",
+  "source": {
+    "repository": "samber/cc-skills",
+    "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+    "path": "skills/copywriting-tone-of-voice-creator/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Customer research",
+  "category": "Research",
+  "subcategory": "Customer evidence",
+  "difficulty": "Intermediate",
+  "description": "Run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to conclude, and what to ask next: interviews, surveys, voice of…",
+  "inputs": [
+    "a market question and anonymised evidence"
+  ],
+  "outputs": [
+    "a synthesis with evidence gaps"
+  ],
+  "prompts": [
+    "Use Customer research for a small team selling scheduling software to dental clinics. I can share a market question and anonymised evidence. Ask for missing facts. Draft only.",
+    "Apply Customer research to my brief and prepare a synthesis with evidence gaps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "coreyhaines31",
+  "source": {
+    "repository": "coreyhaines31/marketingskills",
+    "revision": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "path": "skills/customer-research/SKILL.md",
+    "license": "MIT"
+  }
+}

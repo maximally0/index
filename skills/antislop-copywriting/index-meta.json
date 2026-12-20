@@ -1,0 +1,31 @@
+{
+  "name": "Antislop copywriting",
+  "category": "Writing",
+  "subcategory": "Copy",
+  "difficulty": "Advanced",
+  "description": "Copy and text skill for antislop.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Antislop copywriting for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Antislop copywriting to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Slack",
+    "API access",
+    "CLI"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "miqdadbadjuber",
+  "source": {
+    "repository": "miqdadbadjuber/anti-slop",
+    "revision": "37bbd153a9b41714acf04772ed0b6cb20660a234",
+    "path": "skills/antislop-copywriting/SKILL.md",
+    "license": "MIT"
+  }
+}

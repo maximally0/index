@@ -1,0 +1,33 @@
+{
+  "name": "AI SEO",
+  "category": "Search",
+  "subcategory": "AI search",
+  "difficulty": "Advanced",
+  "description": "Optimize content for AI search and LLM citations across AI Overviews, ChatGPT, Perplexity, Claude, Gemini, and similar systems.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use AI SEO for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply AI SEO to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Ahrefs",
+    "Search Console",
+    "Semrush",
+    "API access",
+    "Web access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "sickn33",
+  "source": {
+    "repository": "sickn33/agentic-awesome-skills",
+    "revision": "8d8669e867541f05c3f4de63ccd7d3a15f497452",
+    "path": "skills/ai-seo/SKILL.md",
+    "license": "MIT"
+  }
+}

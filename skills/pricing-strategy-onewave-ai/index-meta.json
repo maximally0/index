@@ -1,0 +1,29 @@
+{
+  "name": "Pricing strategy · onewave-ai",
+  "category": "Strategy",
+  "subcategory": "Pricing",
+  "difficulty": "Advanced",
+  "description": "Designs pricing strategies for products and services.",
+  "inputs": [
+    "your offer, margins, buyer segments and prices"
+  ],
+  "outputs": [
+    "pricing options with risks"
+  ],
+  "prompts": [
+    "Use Pricing strategy · onewave-ai for a small team selling scheduling software to dental clinics. I can share your offer, margins, buyer segments and prices. Ask for missing facts. Draft only.",
+    "Apply Pricing strategy · onewave-ai to my brief and prepare pricing options with risks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Web access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "onewave-ai",
+  "source": {
+    "repository": "onewave-ai/claude-skills",
+    "revision": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+    "path": "pricing-strategy/SKILL.md",
+    "license": "MIT"
+  }
+}

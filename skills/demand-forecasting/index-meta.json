@@ -1,0 +1,30 @@
+{
+  "name": "Demand forecasting",
+  "category": "Analytics",
+  "subcategory": "Measurement",
+  "difficulty": "Advanced",
+  "description": "Predict future inventory needs using historical sales data, seasonal trends, and reorder points to prevent stockouts and overstock",
+  "inputs": [
+    "a metric definition and dated sample data"
+  ],
+  "outputs": [
+    "a breakdown with limitations and next checks"
+  ],
+  "prompts": [
+    "Use Demand forecasting for a local workshop launching online bookings. I can share a metric definition and dated sample data. Ask for missing facts. Draft only.",
+    "Apply Demand forecasting to my brief and prepare a breakdown with limitations and next checks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Shopify",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "finsilabs",
+  "source": {
+    "repository": "finsilabs/awesome-ecommerce-skills",
+    "revision": "fa38550a7fa27626246146dd856a5c4775fb3254",
+    "path": "skills/business-operations/demand-forecasting/SKILL.md",
+    "license": "MIT"
+  }
+}

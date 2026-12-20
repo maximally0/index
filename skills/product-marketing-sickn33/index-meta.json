@@ -1,0 +1,29 @@
+{
+  "name": "Product marketing · sickn33",
+  "category": "Strategy",
+  "subcategory": "Go to market",
+  "difficulty": "Advanced",
+  "description": "Create or update their product marketing context document.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Product marketing · sickn33 for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Product marketing · sickn33 to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "sickn33",
+  "source": {
+    "repository": "sickn33/agentic-awesome-skills",
+    "revision": "8d8669e867541f05c3f4de63ccd7d3a15f497452",
+    "path": "skills/product-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

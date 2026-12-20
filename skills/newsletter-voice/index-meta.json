@@ -1,0 +1,29 @@
+{
+  "name": "Newsletter voice",
+  "category": "Writing",
+  "subcategory": "Newsletters",
+  "difficulty": "Advanced",
+  "description": "Build newsletter writing instructions inside a Codex or Claude project.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Newsletter voice for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Newsletter voice to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "charlie947",
+  "source": {
+    "repository": "charlie947/social-media-skills",
+    "revision": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b",
+    "path": "skills/newsletter-voice/SKILL.md",
+    "license": "MIT"
+  }
+}

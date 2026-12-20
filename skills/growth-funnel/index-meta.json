@@ -1,0 +1,27 @@
+{
+  "name": "Growth funnel",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "difficulty": "Intermediate",
+  "description": "Plan growth using the AARRR framework, diagnose growth bottlenecks, or map actions across the customer lifecycle.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Growth funnel for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Growth funnel to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "kostja94",
+  "source": {
+    "repository": "kostja94/marketing-skills",
+    "revision": "1fd979a0d04d8f99c257526f42d4545343c6285f",
+    "path": "skills/strategies/launch/growth-funnel/SKILL.md",
+    "license": "MIT"
+  }
+}

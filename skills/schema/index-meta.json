@@ -1,0 +1,29 @@
+{
+  "name": "Schema",
+  "category": "Search",
+  "subcategory": "Technical SEO",
+  "difficulty": "Advanced",
+  "description": "Add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, recipe, FAQ, rich result eligibility (FAQ no longer earns…",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use Schema for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply Schema to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Search Console"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "coreyhaines31",
+  "source": {
+    "repository": "coreyhaines31/marketingskills",
+    "revision": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "path": "skills/schema/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Directory submissions",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Advanced",
+  "description": "List a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether listings are working: Product Hunt, G2, Capterra, AlternativeTo, MCP…",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use Directory submissions for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply Directory submissions to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "HubSpot",
+    "Notion",
+    "Slack",
+    "Zapier",
+    "MCP connector",
+    "API access",
+    "CLI"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "coreyhaines31",
+  "source": {
+    "repository": "coreyhaines31/marketingskills",
+    "revision": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "path": "skills/directory-submissions/SKILL.md",
+    "license": "MIT"
+  }
+}

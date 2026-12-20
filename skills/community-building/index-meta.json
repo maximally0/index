@@ -1,0 +1,29 @@
+{
+  "name": "Community building",
+  "category": "Social",
+  "subcategory": "Communities and creators",
+  "difficulty": "Advanced",
+  "description": "Build and grow online communities across all platforms and contexts — from developer/B2B communities (Discord, Slack, Circle, Discourse) to social communities (Twitter/X, Reddit,…",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use Community building for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply Community building to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "manojbajaj95",
+  "source": {
+    "repository": "manojbajaj95/claude-gtm-plugin",
+    "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+    "path": "skills/community-building/SKILL.md",
+    "license": "MIT"
+  }
+}

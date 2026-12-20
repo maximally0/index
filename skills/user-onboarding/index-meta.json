@@ -1,0 +1,27 @@
+{
+  "name": "User onboarding",
+  "category": "Lifecycle",
+  "subcategory": "Messaging",
+  "difficulty": "Intermediate",
+  "description": "Design and improve product user onboarding (first-time user experience) to drive activation and early retention.",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use User onboarding for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply User onboarding to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "manojbajaj95",
+  "source": {
+    "repository": "manojbajaj95/claude-gtm-plugin",
+    "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+    "path": "skills/user-onboarding/SKILL.md",
+    "license": "MIT"
+  }
+}

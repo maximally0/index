@@ -1,0 +1,29 @@
+{
+  "name": "Competitor discovery",
+  "category": "Research",
+  "subcategory": "Competition",
+  "difficulty": "Advanced",
+  "description": "Use this skill to find, verify, classify, and rank direct, adjacent, and tangential competitors from public web evidence.",
+  "inputs": [
+    "your offer, two alternatives and public evidence"
+  ],
+  "outputs": [
+    "a competitive comparison with evidence gaps"
+  ],
+  "prompts": [
+    "Use Competitor discovery for a small team selling scheduling software to dental clinics. I can share your offer, two alternatives and public evidence. Ask for missing facts. Draft only.",
+    "Apply Competitor discovery to my brief and prepare a competitive comparison with evidence gaps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Web access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "superamped",
+  "source": {
+    "repository": "superamped/ai-marketing-skills",
+    "revision": "5d01d5428862c4d2c2ffb86338088886c6b0f97f",
+    "path": "skills/research/competitor-discovery/SKILL.md",
+    "license": "MIT"
+  }
+}

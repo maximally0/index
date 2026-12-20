@@ -1,0 +1,31 @@
+{
+  "name": "Affiliate marketing",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Advanced",
+  "description": "Designs SaaS and ecommerce affiliate programs, covering commissions, S2S tracking, brand-bidding guards, partner activation, and FTC disclosures.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Affiliate marketing for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Affiliate marketing to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Google Ads",
+    "Stripe",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "kostja94",
+  "source": {
+    "repository": "kostja94/marketing-skills",
+    "revision": "1fd979a0d04d8f99c257526f42d4545343c6285f",
+    "path": "skills/channels/partnerships/affiliate-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

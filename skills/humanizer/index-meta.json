@@ -1,0 +1,27 @@
+{
+  "name": "Humanizer",
+  "category": "Writing",
+  "subcategory": "Copy",
+  "difficulty": "Intermediate",
+  "description": "Humanize AI-sounding writing and remove common AI-generated writing tells while preserving meaning, audience, and brand voice.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Humanizer for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Humanizer to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "manojbajaj95",
+  "source": {
+    "repository": "manojbajaj95/claude-gtm-plugin",
+    "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+    "path": "skills/humanizer/SKILL.md",
+    "license": "MIT"
+  }
+}

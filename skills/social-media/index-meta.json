@@ -1,0 +1,30 @@
+{
+  "name": "Social media",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Advanced",
+  "description": "Social media strategy, content creation, and platform optimization.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use Social media for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply Social media to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "MCP connector",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "aitytech",
+  "source": {
+    "repository": "aitytech/agentkits-marketing",
+    "revision": "651201edf940a4ce78d36258347835f0bb8f1b9e",
+    "path": "skills/social-media/SKILL.md",
+    "license": "MIT"
+  }
+}

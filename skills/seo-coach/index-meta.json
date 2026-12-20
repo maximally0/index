@@ -1,0 +1,32 @@
+{
+  "name": "SEO coach",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Advanced",
+  "description": "Enter a friendly OpenSEO coach mode that explains workflows, recommends next steps, and helps users use agents, web search, scraping, and MCP data effectively.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use SEO coach for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply SEO coach to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Google Analytics",
+    "Search Console",
+    "MCP connector",
+    "OpenSEO"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "every-app",
+  "source": {
+    "repository": "every-app/open-seo",
+    "revision": "90ec204eea64ac7ee6347f01ddd50f3c8edbd246",
+    "path": ".agents/skills/seo-coach/SKILL.md",
+    "license": "MIT"
+  }
+}

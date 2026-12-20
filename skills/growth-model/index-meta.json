@@ -1,0 +1,29 @@
+{
+  "name": "Growth model",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Advanced",
+  "description": "Help users transition from linear funnel thinking to a loop-based growth model that identifies and optimizes the core engines of their business.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Growth model for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Growth model to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Shopify"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "refoundai",
+  "source": {
+    "repository": "refoundai/lenny-skills",
+    "revision": "13598cc54e09399bc1bc1398b0fca284110efb2f",
+    "path": "skills/growth-model/SKILL.md",
+    "license": "MIT"
+  }
+}

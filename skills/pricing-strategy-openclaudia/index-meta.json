@@ -1,0 +1,29 @@
+{
+  "name": "Pricing strategy · openclaudia",
+  "category": "Strategy",
+  "subcategory": "Pricing",
+  "difficulty": "Advanced",
+  "description": "Optimize pricing pages, pricing models, and pricing strategy.",
+  "inputs": [
+    "your offer, margins, buyer segments and prices"
+  ],
+  "outputs": [
+    "pricing options with risks"
+  ],
+  "prompts": [
+    "Use Pricing strategy · openclaudia for a small team selling scheduling software to dental clinics. I can share your offer, margins, buyer segments and prices. Ask for missing facts. Draft only.",
+    "Apply Pricing strategy · openclaudia to my brief and prepare pricing options with risks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "openclaudia",
+  "source": {
+    "repository": "openclaudia/openclaudia-skills",
+    "revision": "673e282fedfd03a644c3ee57c7fa3e64be270d18",
+    "path": "skills/pricing-strategy/SKILL.md",
+    "license": "MIT"
+  }
+}

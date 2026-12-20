@@ -1,0 +1,27 @@
+{
+  "name": "Landing page",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "difficulty": "Intermediate",
+  "description": "Creates landing page copy using modular section templates.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Landing page for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Landing page to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "realjaymes",
+  "source": {
+    "repository": "realjaymes/marketingagentskills",
+    "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+    "path": "skills/landing-page/SKILL.md",
+    "license": "MIT"
+  }
+}

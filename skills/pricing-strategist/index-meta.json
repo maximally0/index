@@ -1,0 +1,30 @@
+{
+  "name": "Pricing strategist",
+  "category": "Strategy",
+  "subcategory": "Pricing",
+  "difficulty": "Advanced",
+  "description": "Use when choosing or revisiting pricing: seat, usage, value-based, freemium or hybrid, Van Westendorp willingness-to-pay analysis, or Good/Better/Best tiers.",
+  "inputs": [
+    "your offer, margins, buyer segments and prices"
+  ],
+  "outputs": [
+    "pricing options with risks"
+  ],
+  "prompts": [
+    "Use Pricing strategist for a small team selling scheduling software to dental clinics. I can share your offer, margins, buyer segments and prices. Ask for missing facts. Draft only.",
+    "Apply Pricing strategist to my brief and prepare pricing options with risks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access",
+    "Python 3.11+"
+  ],
+  "cost": "Check provider",
+  "mode": "Scripts",
+  "author": "alirezarezvani",
+  "source": {
+    "repository": "alirezarezvani/claude-skills",
+    "revision": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "commercial/skills/pricing-strategist/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Find your buyer’s words",
+  "category": "Research",
+  "subcategory": "Interviews",
+  "difficulty": "Beginner",
+  "description": "Turn messy feedback into a message your customer recognises.",
+  "inputs": [
+    "three anonymous customer comments"
+  ],
+  "outputs": [
+    "a quote table, one useful promise and a follow-up question"
+  ],
+  "prompts": [
+    "I run a Saturday bread class. Three different beginners said “I waste flour every weekend”, “My dough never rises” and “Another bag of flour wasted.” What should I say on the class page?",
+    "Use my own example instead. Ask for three anonymous customer comments and help me produce a quote table, one useful promise and a follow-up question."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Custom product pages",
+  "category": "Search",
+  "subcategory": "App store discovery",
+  "difficulty": "Intermediate",
+  "description": "Design, deploy, or measure Apple Custom Product Pages (CPP) — the alternate App Store product pages with different screenshots, preview videos, and promo text shown to users coming from…",
+  "inputs": [
+    "an app listing, target store and locale"
+  ],
+  "outputs": [
+    "a store listing review and suggested tests"
+  ],
+  "prompts": [
+    "Use Custom product pages for a habit tracker for people working irregular shifts. I can share an app listing, target store and locale. Ask for missing facts. Draft only.",
+    "Apply Custom product pages to my brief and prepare a store listing review and suggested tests. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "eronred",
+  "source": {
+    "repository": "eronred/aso-skills",
+    "revision": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+    "path": "plugin/skills/custom-product-pages/SKILL.md",
+    "license": "MIT"
+  }
+}

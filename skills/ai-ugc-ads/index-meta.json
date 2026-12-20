@@ -1,0 +1,30 @@
+{
+  "name": "AI UGC ads",
+  "category": "Paid media",
+  "subcategory": "Advertising",
+  "difficulty": "Advanced",
+  "description": "Create UGC ad campaigns, recruit UGC creators, generate AI UGC content, or scale with user-generated content.",
+  "inputs": [
+    "a campaign brief, spend limit and conversion goal"
+  ],
+  "outputs": [
+    "a media recommendation with checks before spending"
+  ],
+  "prompts": [
+    "Use AI UGC ads for a local workshop launching online bookings. I can share a campaign brief, spend limit and conversion goal. Ask for missing facts. Draft only.",
+    "Apply AI UGC ads to my brief and prepare a media recommendation with checks before spending. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "TikTok Ads",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "tech-leads-club",
+  "source": {
+    "repository": "tech-leads-club/agent-skills",
+    "revision": "790fa0e270b08398d381de1d759c1883d7daf810",
+    "path": "packages/skills-catalog/skills/(gtm)/ai-ugc-ads/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Email retention sequences",
+  "category": "Lifecycle",
+  "subcategory": "Retention",
+  "difficulty": "Intermediate",
+  "description": "Generate retention/nurture email sequences (5-7 emails) to reduce churn, reinforce purchase decisions, and increase customer lifetime value using RMBC principles.",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use Email retention sequences for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply Email retention sequences to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "coleschaffer",
+  "source": {
+    "repository": "coleschaffer/copywritingskills-rmbc",
+    "revision": "7bb0f238fd3abd42a23cc597c966351f72a239b2",
+    "path": "skills/email-retention-sequences/SKILL.md",
+    "license": "MIT"
+  }
+}

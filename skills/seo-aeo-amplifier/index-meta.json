@@ -1,0 +1,30 @@
+{
+  "name": "SEO AEO amplifier",
+  "category": "Search",
+  "subcategory": "AI search",
+  "difficulty": "Advanced",
+  "description": "Use when the user says 'run an seo aeo audit', 'improve my search visibility', 'optimize my site for search engines', or wants the site cited by AI answer engines.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use SEO AEO amplifier for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply SEO AEO amplifier to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "MCP connector",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "respira-press",
+  "source": {
+    "repository": "respira-press/agent-skills-wordpress",
+    "revision": "5f76d7c369cc4f1637d5a05961aafe478f968ed9",
+    "path": "skills/seo-aeo-amplifier/SKILL.md",
+    "license": "MIT"
+  }
+}

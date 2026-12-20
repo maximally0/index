@@ -1,0 +1,29 @@
+{
+  "name": "Newsletter publishing",
+  "category": "Writing",
+  "subcategory": "Newsletters",
+  "difficulty": "Advanced",
+  "description": "Email newsletter workflows.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Newsletter publishing for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Newsletter publishing to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Mailchimp"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "jamditis",
+  "source": {
+    "repository": "jamditis/claude-skills-journalism",
+    "revision": "a3571988d7be4e9d70e677006e313e72fe4e8328",
+    "path": "journalism-core/skills/newsletter-publishing/SKILL.md",
+    "license": "MIT"
+  }
+}

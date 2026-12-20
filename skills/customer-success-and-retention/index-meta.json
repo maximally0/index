@@ -1,0 +1,27 @@
+{
+  "name": "Customer success and retention",
+  "category": "Lifecycle",
+  "subcategory": "Retention",
+  "difficulty": "Intermediate",
+  "description": "Comprehensive customer success and retention expertise combining onboarding, health scoring, churn prevention, retention strategies, and LTV maximization.",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use Customer success and retention for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply Customer success and retention to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "manojbajaj95",
+  "source": {
+    "repository": "manojbajaj95/claude-gtm-plugin",
+    "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+    "path": "skills/customer-success-and-retention/SKILL.md",
+    "license": "MIT"
+  }
+}

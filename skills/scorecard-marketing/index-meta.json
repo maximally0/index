@@ -1,0 +1,27 @@
+{
+  "name": "Scorecard marketing",
+  "category": "Strategy",
+  "subcategory": "Go to market",
+  "difficulty": "Intermediate",
+  "description": "Build quiz and assessment funnels that generate qualified leads at 30-50% conversion.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Scorecard marketing for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Scorecard marketing to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "wondelai",
+  "source": {
+    "repository": "wondelai/skills",
+    "revision": "a060189f9381540537d899f44761ed08e5e7fa53",
+    "path": "scorecard-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

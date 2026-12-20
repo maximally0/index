@@ -1,0 +1,29 @@
+{
+  "name": "GTM 0 to 1 launch",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Advanced",
+  "description": "Launch new products from idea to first customers.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use GTM 0 to 1 launch for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply GTM 0 to 1 launch to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "github",
+  "source": {
+    "repository": "github/awesome-copilot",
+    "revision": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b",
+    "path": "skills/gtm-0-to-1-launch/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Landing page · shawnpang",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "difficulty": "Intermediate",
+  "description": "Create, critique, or optimize a landing page for conversion -- including headline rewrites, CTA placement, layout restructuring, or full page copy drafts.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Landing page · shawnpang for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Landing page · shawnpang to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "shawnpang",
+  "source": {
+    "repository": "shawnpang/startup-founder-skills",
+    "revision": "4ad31b43eef3ae3755cc57ec7e435dab4699ab44",
+    "path": "skills/landing-page/SKILL.md",
+    "license": "MIT"
+  }
+}

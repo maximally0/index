@@ -1,0 +1,27 @@
+{
+  "name": "Product onboarding activation",
+  "category": "Lifecycle",
+  "subcategory": "Messaging",
+  "difficulty": "Intermediate",
+  "description": "Designs complete onboarding, activation, retention, and expansion lifecycles for SaaS products.",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use Product onboarding activation for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply Product onboarding activation to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "realjaymes",
+  "source": {
+    "repository": "realjaymes/marketingagentskills",
+    "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+    "path": "skills/product-onboarding-activation/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Funnel audit",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "difficulty": "Intermediate",
+  "description": "Audit existing sales funnels against RMBC and CRO best practices — score each step, identify conversion leaks, and output a prioritized fix matrix.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Funnel audit for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Funnel audit to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "coleschaffer",
+  "source": {
+    "repository": "coleschaffer/copywritingskills-rmbc",
+    "revision": "7bb0f238fd3abd42a23cc597c966351f72a239b2",
+    "path": "skills/funnel-audit/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Marketing campaign management",
+  "category": "Strategy",
+  "subcategory": "Go to market",
+  "difficulty": "Advanced",
+  "description": "Comprehensive marketing expertise combining campaign execution, strategy frameworks, psychological principles, and 140+ marketing tactics.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Marketing campaign management for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Marketing campaign management to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Google Ads",
+    "LinkedIn Ads",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "manojbajaj95",
+  "source": {
+    "repository": "manojbajaj95/claude-gtm-plugin",
+    "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+    "path": "skills/marketing-campaign-management/SKILL.md",
+    "license": "MIT"
+  }
+}

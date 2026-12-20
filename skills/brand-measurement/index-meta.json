@@ -1,0 +1,29 @@
+{
+  "name": "Brand measurement",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Advanced",
+  "description": "Define KPIs, metrics, and tracking systems to measure brand health, awareness, perception, and equity over time.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Brand measurement for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Brand measurement to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Search Console"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "arnabbagxd",
+  "source": {
+    "repository": "arnabbagxd/brand-building-skills",
+    "revision": "4a0a8b5b7a0f64bf0fc551978a18a591670a5223",
+    "path": "skills/brand-measurement/SKILL.md",
+    "license": "MIT"
+  }
+}

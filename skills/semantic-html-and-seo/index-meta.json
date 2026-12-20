@@ -1,0 +1,30 @@
+{
+  "name": "Semantic html and SEO",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Advanced",
+  "description": "Semantic HTML5, SEO basics, alt text, progressive enhancement and SPA concerns.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use Semantic html and SEO for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply Semantic html and SEO to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Slack",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "dembrandt",
+  "source": {
+    "repository": "dembrandt/dembrandt-skills",
+    "revision": "28a409aedbcc02eb0aed4931d4bee0004fd3560d",
+    "path": "skills/semantic-html-and-seo/SKILL.md",
+    "license": "MIT"
+  }
+}

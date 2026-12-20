@@ -1,0 +1,30 @@
+{
+  "name": "ASO audit",
+  "category": "Search",
+  "subcategory": "App store discovery",
+  "difficulty": "Advanced",
+  "description": "When the user wants a full ASO health audit, review their App Store listing quality, or diagnose why their app isn't ranking.",
+  "inputs": [
+    "an app listing, target store and locale"
+  ],
+  "outputs": [
+    "a store listing review and suggested tests"
+  ],
+  "prompts": [
+    "Use ASO audit for a habit tracker for people working irregular shifts. I can share an app listing, target store and locale. Ask for missing facts. Draft only.",
+    "Apply ASO audit to my brief and prepare a store listing review and suggested tests. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "MCP connector",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "eronred",
+  "source": {
+    "repository": "eronred/aso-skills",
+    "revision": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+    "path": "plugin/skills/aso-audit/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Brandalf",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Intermediate",
+  "description": "Guides creation, revision, and review of Warp- or Oz-branded assets.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Brandalf for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Brandalf to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "warpdotdev",
+  "source": {
+    "repository": "warpdotdev/common-skills",
+    "revision": "9b5c6382de5459fcb7aeb9a8de4aa9bb9a821e9d",
+    "path": ".agents/skills/brandalf/SKILL.md",
+    "license": "MIT"
+  }
+}

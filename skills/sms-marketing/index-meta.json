@@ -1,0 +1,32 @@
+{
+  "name": "SMS marketing",
+  "category": "Lifecycle",
+  "subcategory": "Messaging",
+  "difficulty": "Advanced",
+  "description": "Launch SMS marketing campaigns with opt-in flows, audience segmentation, and full TCPA/GDPR compliance to drive revenue through text messaging",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use SMS marketing for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply SMS marketing to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Klaviyo",
+    "Shopify",
+    "TWILIO_AUTH_TOKEN",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "finsilabs",
+  "source": {
+    "repository": "finsilabs/awesome-ecommerce-skills",
+    "revision": "fa38550a7fa27626246146dd856a5c4775fb3254",
+    "path": "skills/marketing-growth/sms-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Viral TikTok content",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Intermediate",
+  "description": "Write a tiktok script, a tiktok hook, or a fresh tiktok video idea shaped for how the FYP actually ranks content.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use Viral TikTok content for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply Viral TikTok content to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "vyralcontent",
+  "source": {
+    "repository": "vyralcontent/content-skills",
+    "revision": "349e495d97029a3e6303a7510e3f39c73f36d8fe",
+    "path": "skills/viral-tiktok-content/SKILL.md",
+    "license": "MIT"
+  }
+}

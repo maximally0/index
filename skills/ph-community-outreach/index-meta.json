@@ -1,0 +1,29 @@
+{
+  "name": "Ph community outreach",
+  "category": "Sales",
+  "subcategory": "Prospecting",
+  "difficulty": "Advanced",
+  "description": "Engage Reddit, Indie Hackers, Hacker News and other communities for Product Hunt launches.",
+  "inputs": [
+    "an offer and anonymous account notes"
+  ],
+  "outputs": [
+    "a sales recommendation and next steps"
+  ],
+  "prompts": [
+    "Use Ph community outreach for a small team selling scheduling software to dental clinics. I can share an offer and anonymous account notes. Ask for missing facts. Draft only.",
+    "Apply Ph community outreach to my brief and prepare a sales recommendation and next steps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "manojbajaj95",
+  "source": {
+    "repository": "manojbajaj95/claude-gtm-plugin",
+    "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+    "path": "skills/ph-community-outreach/SKILL.md",
+    "license": "MIT"
+  }
+}

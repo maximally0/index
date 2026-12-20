@@ -1,0 +1,30 @@
+{
+  "name": "Community marketing",
+  "category": "Social",
+  "subcategory": "Communities and creators",
+  "difficulty": "Advanced",
+  "description": "Build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay quiet: Discord, Slack, forums, participation, community-led growth, advocates.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use Community marketing for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply Community marketing to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Notion",
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "coreyhaines31",
+  "source": {
+    "repository": "coreyhaines31/marketingskills",
+    "revision": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "path": "skills/community-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

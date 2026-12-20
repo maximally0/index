@@ -1,0 +1,21 @@
+{
+  "name": "Pick one growth channel",
+  "category": "Strategy",
+  "subcategory": "Planning",
+  "difficulty": "Intermediate",
+  "description": "Choose where to spend the next two weeks and what to stop doing.",
+  "inputs": [
+    "buyer habits, team capacity, budget and success metric"
+  ],
+  "outputs": [
+    "a ranked shortlist and a two-week campaign"
+  ],
+  "prompts": [
+    "I have five hours a week, no ad budget and access to a bakers’ newsletter and a local market. I want 10 class bookings.",
+    "Use my own example instead. Ask for buyer habits, team capacity, budget and success metric and help me produce a ranked shortlist and a two-week campaign."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

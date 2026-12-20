@@ -1,0 +1,29 @@
+{
+  "name": "Storybrand messaging",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Advanced",
+  "description": "Clarify brand messaging using narrative structure that positions the customer as hero.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Storybrand messaging for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Storybrand messaging to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "wondelai",
+  "source": {
+    "repository": "wondelai/skills",
+    "revision": "a060189f9381540537d899f44761ed08e5e7fa53",
+    "path": "storybrand-messaging/SKILL.md",
+    "license": "MIT"
+  }
+}

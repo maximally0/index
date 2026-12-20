@@ -1,0 +1,27 @@
+{
+  "name": "Social publisher",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Intermediate",
+  "description": "Multi-platform social media publishing automation - schedule, post, and track content across TikTok, Instagram, YouTube, LinkedIn, and more",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use Social publisher for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply Social publisher to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "claude-office-skills",
+  "source": {
+    "repository": "claude-office-skills/skills",
+    "revision": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+    "path": "social-publisher/SKILL.md",
+    "license": "MIT"
+  }
+}

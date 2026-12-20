@@ -1,0 +1,32 @@
+{
+  "name": "Rawugc API",
+  "category": "Social",
+  "subcategory": "Communities and creators",
+  "difficulty": "Advanced",
+  "description": "Call the RawUGC API to generate AI videos/images/music, manage content (personas, products, styles, characters), schedule social media posts, research TikTok content, and analyze viral videos.",
+  "inputs": [
+    "A creative brief and authorised account"
+  ],
+  "outputs": [
+    "An API request plan and asset status"
+  ],
+  "prompts": [
+    "Use Rawugc API for a local workshop launching online bookings. I can share A creative brief and authorised account. Ask for missing facts. Draft only.",
+    "Apply Rawugc API to my brief and prepare An API request plan and asset status. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "RAWUGC_API_KEY",
+    "API access",
+    "Web access",
+    "RawUGC account"
+  ],
+  "cost": "Provider usage may be billed",
+  "mode": "Check tools",
+  "author": "tfcbot",
+  "source": {
+    "repository": "tfcbot/rawugc-skills",
+    "revision": "8ee7549587c4a2056ed8aaf5fd1d3c682b5a89aa",
+    "path": "skills/rawugc-api/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

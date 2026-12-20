@@ -1,0 +1,27 @@
+{
+  "name": "Monetization strategy",
+  "category": "Strategy",
+  "subcategory": "Pricing",
+  "difficulty": "Intermediate",
+  "description": "Design or optimize their app's monetization — pricing, paywalls, subscriptions, or in-app purchases.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Monetization strategy for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Monetization strategy to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "eronred",
+  "source": {
+    "repository": "eronred/aso-skills",
+    "revision": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+    "path": "plugin/skills/monetization-strategy/SKILL.md",
+    "license": "MIT"
+  }
+}

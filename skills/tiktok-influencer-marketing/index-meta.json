@@ -1,0 +1,27 @@
+{
+  "name": "TikTok influencer marketing",
+  "category": "Social",
+  "subcategory": "Communities and creators",
+  "difficulty": "Intermediate",
+  "description": "TikTok creator campaigns and influencer marketing strategy.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use TikTok influencer marketing for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply TikTok influencer marketing to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "nexscope-ai",
+  "source": {
+    "repository": "nexscope-ai/ecommerce-skills",
+    "revision": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+    "path": "tiktok-influencer-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

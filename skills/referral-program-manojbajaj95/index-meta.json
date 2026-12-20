@@ -1,0 +1,27 @@
+{
+  "name": "Referral program · manojbajaj95",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Intermediate",
+  "description": "Create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Referral program · manojbajaj95 for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Referral program · manojbajaj95 to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "manojbajaj95",
+  "source": {
+    "repository": "manojbajaj95/claude-gtm-plugin",
+    "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+    "path": "skills/referral-program/SKILL.md",
+    "license": "MIT"
+  }
+}

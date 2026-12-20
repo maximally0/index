@@ -1,0 +1,27 @@
+{
+  "name": "LinkedIn ghostwriting",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Intermediate",
+  "description": "B2B LinkedIn ghostwriting — hooks, post structures, and copywriting frameworks for conversion-focused posts.",
+  "inputs": [
+    "a LinkedIn audience, goal and sample copy"
+  ],
+  "outputs": [
+    "recommendations for LinkedIn with example text"
+  ],
+  "prompts": [
+    "Use LinkedIn ghostwriting for a local workshop launching online bookings. I can share a LinkedIn audience, goal and sample copy. Ask for missing facts. Draft only.",
+    "Apply LinkedIn ghostwriting to my brief and prepare recommendations for LinkedIn with example text. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "samber",
+  "source": {
+    "repository": "samber/cc-skills",
+    "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+    "path": "skills/linkedin-ghostwriting/SKILL.md",
+    "license": "MIT"
+  }
+}

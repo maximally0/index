@@ -1,0 +1,27 @@
+{
+  "name": "PR social copywriting",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Intermediate",
+  "description": "Write platform-optimized social media copy for Instagram, Facebook, LinkedIn, and X/Twitter with hooks, CTAs, and hashtag strategies.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use PR social copywriting for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply PR social copywriting to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "asgard-ai-platform",
+  "source": {
+    "repository": "asgard-ai-platform/skills",
+    "revision": "4e7f4f8e389847757a5a4236c2f1ed9813359179",
+    "path": "pr-social-copywriting/SKILL.md",
+    "license": "MIT"
+  }
+}

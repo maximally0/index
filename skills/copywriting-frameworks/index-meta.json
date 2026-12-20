@@ -1,0 +1,30 @@
+{
+  "name": "Copywriting frameworks",
+  "category": "Writing",
+  "subcategory": "Copy",
+  "difficulty": "Advanced",
+  "description": "Framework-driven copywriting for ads, landing pages, emails, sales pages, and CTAs.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Copywriting frameworks for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Copywriting frameworks to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Klaviyo",
+    "Mailchimp"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "thatrebeccarae",
+  "source": {
+    "repository": "thatrebeccarae/claude-marketing",
+    "revision": "eda04b5b19f3631df1660345aa24ff49dd709651",
+    "path": "skills/copywriting-frameworks/SKILL.md",
+    "license": "MIT"
+  }
+}

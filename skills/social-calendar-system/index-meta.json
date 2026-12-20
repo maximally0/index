@@ -1,0 +1,27 @@
+{
+  "name": "Social calendar system",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Intermediate",
+  "description": "Operational template for building social content calendars with approvals and publishing workflows.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use Social calendar system for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply Social calendar system to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "gtmagents",
+  "source": {
+    "repository": "gtmagents/gtm-agents",
+    "revision": "78e0419f4440bcb43bc80127e174ecf5adef1753",
+    "path": "plugins/social-media-marketing/skills/social-calendar-system/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

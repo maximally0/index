@@ -1,0 +1,29 @@
+{
+  "name": "Programmatic SEO · rampstackco",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Advanced",
+  "description": "How to design and run a programmatic SEO program that produces durable traffic instead of penalty-bait.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use Programmatic SEO · rampstackco for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply Programmatic SEO · rampstackco to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Search Console"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "rampstackco",
+  "source": {
+    "repository": "rampstackco/claude-skills",
+    "revision": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b",
+    "path": "skills/programmatic-seo/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Expansion retention",
+  "category": "Lifecycle",
+  "subcategory": "Retention",
+  "difficulty": "Advanced",
+  "description": "Reduce churn, build expansion revenue, automate customer success, or optimize net revenue retention.",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use Expansion retention for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply Expansion retention to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Mixpanel",
+    "Stripe",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "tech-leads-club",
+  "source": {
+    "repository": "tech-leads-club/agent-skills",
+    "revision": "790fa0e270b08398d381de1d759c1883d7daf810",
+    "path": "packages/skills-catalog/skills/(gtm)/expansion-retention/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "LinkedIn authority builder",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Intermediate",
+  "description": "Build a LinkedIn content system for thought leadership.",
+  "inputs": [
+    "a LinkedIn audience, goal and sample copy"
+  ],
+  "outputs": [
+    "recommendations for LinkedIn with example text"
+  ],
+  "prompts": [
+    "Use LinkedIn authority builder for a local workshop launching online bookings. I can share a LinkedIn audience, goal and sample copy. Ask for missing facts. Draft only.",
+    "Apply LinkedIn authority builder to my brief and prepare recommendations for LinkedIn with example text. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "brianrwagner",
+  "source": {
+    "repository": "brianrwagner/ai-marketing-claude-code-skills",
+    "revision": "4925f84454348cb756d979d30239b0db967d239c",
+    "path": "linkedin-authority-builder/SKILL.md",
+    "license": "MIT"
+  }
+}

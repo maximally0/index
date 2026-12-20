@@ -1,0 +1,31 @@
+{
+  "name": "Referral program",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Advanced",
+  "description": "Create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Referral program for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Referral program to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "HubSpot",
+    "Notion",
+    "Stripe"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "aitytech",
+  "source": {
+    "repository": "aitytech/agentkits-marketing",
+    "revision": "651201edf940a4ce78d36258347835f0bb8f1b9e",
+    "path": "skills/referral-program/SKILL.md",
+    "license": "MIT"
+  }
+}

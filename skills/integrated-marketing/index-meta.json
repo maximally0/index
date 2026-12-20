@@ -1,0 +1,29 @@
+{
+  "name": "Integrated marketing",
+  "category": "Strategy",
+  "subcategory": "Go to market",
+  "difficulty": "Advanced",
+  "description": "Plan integrated marketing, coordinate channels, or clarify program vs channel vs campaign.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Integrated marketing for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Integrated marketing to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "GA4"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "kostja94",
+  "source": {
+    "repository": "kostja94/marketing-skills",
+    "revision": "1fd979a0d04d8f99c257526f42d4545343c6285f",
+    "path": "skills/strategies/brand/integrated-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

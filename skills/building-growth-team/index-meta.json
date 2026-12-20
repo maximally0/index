@@ -1,0 +1,27 @@
+{
+  "name": "Building growth team",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Intermediate",
+  "description": "Help users determine when to hire growth talent, which profiles to prioritize, and how to structure the team for maximum leverage across the user journey.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Building growth team for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Building growth team to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "refoundai",
+  "source": {
+    "repository": "refoundai/lenny-skills",
+    "revision": "13598cc54e09399bc1bc1398b0fca284110efb2f",
+    "path": "skills/building-growth-team/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Apple search ads",
+  "category": "Search",
+  "subcategory": "App store discovery",
+  "difficulty": "Intermediate",
+  "description": "Set up, optimize, or scale Apple Search Ads (ASA) campaigns — including keyword bidding, match types, campaign structure, Creative Product Sets, CPP routing, and ROAS optimization.",
+  "inputs": [
+    "an app listing, target store and locale"
+  ],
+  "outputs": [
+    "a store listing review and suggested tests"
+  ],
+  "prompts": [
+    "Use Apple search ads for a habit tracker for people working irregular shifts. I can share an app listing, target store and locale. Ask for missing facts. Draft only.",
+    "Apply Apple search ads to my brief and prepare a store listing review and suggested tests. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "eronred",
+  "source": {
+    "repository": "eronred/aso-skills",
+    "revision": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+    "path": "plugin/skills/apple-search-ads/SKILL.md",
+    "license": "MIT"
+  }
+}

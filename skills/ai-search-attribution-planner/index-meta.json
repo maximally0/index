@@ -1,0 +1,27 @@
+{
+  "name": "AI search attribution planner",
+  "category": "Analytics",
+  "subcategory": "Measurement",
+  "difficulty": "Intermediate",
+  "description": "Designs measurement for AI mentions, delayed brand visits, assisted conversions, and business outcomes beyond direct referral clicks.",
+  "inputs": [
+    "a metric definition and dated sample data"
+  ],
+  "outputs": [
+    "a breakdown with limitations and next checks"
+  ],
+  "prompts": [
+    "Use AI search attribution planner for a local workshop launching online bookings. I can share a metric definition and dated sample data. Ask for missing facts. Draft only.",
+    "Apply AI search attribution planner to my brief and prepare a breakdown with limitations and next checks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "retieedra-profound",
+  "source": {
+    "repository": "retieedra-profound/skills-marketing-library",
+    "revision": "0c52eaafdf001ff5f82f3194615d056c12260e49",
+    "path": "profound/ai-search-attribution-planner/SKILL.md",
+    "license": "MIT"
+  }
+}

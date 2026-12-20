@@ -1,0 +1,31 @@
+{
+  "name": "TikTok shop integration",
+  "category": "Commerce",
+  "subcategory": "Retail",
+  "difficulty": "Advanced",
+  "description": "Sync your product catalog to TikTok Shop, manage orders and inventory, and enable shoppable content with live shopping and affiliate creator programs",
+  "inputs": [
+    "a product, store and sales context"
+  ],
+  "outputs": [
+    "store recommendations and next steps"
+  ],
+  "prompts": [
+    "Use TikTok shop integration for an online store launching a refillable water bottle. I can share a product, store and sales context. Ask for missing facts. Draft only.",
+    "Apply TikTok shop integration to my brief and prepare store recommendations and next steps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Shopify",
+    "TIKTOK_WAREHOUSE_ID",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "finsilabs",
+  "source": {
+    "repository": "finsilabs/awesome-ecommerce-skills",
+    "revision": "fa38550a7fa27626246146dd856a5c4775fb3254",
+    "path": "skills/marketing-growth/tiktok-shop-integration/SKILL.md",
+    "license": "MIT"
+  }
+}

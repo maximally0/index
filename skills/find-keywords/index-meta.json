@@ -1,0 +1,35 @@
+{
+  "name": "Find keywords",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Advanced",
+  "description": "Build a prioritized keyword list for a website, topic, or campaign.",
+  "inputs": [
+    "seed keywords, locale and target customers"
+  ],
+  "outputs": [
+    "a keyword shortlist with search intent"
+  ],
+  "prompts": [
+    "Use Find keywords for a local workshop launching online bookings. I can share seed keywords, locale and target customers. Ask for missing facts. Draft only.",
+    "Apply Find keywords to my brief and prepare a keyword shortlist with search intent. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Ahrefs",
+    "GA4",
+    "HubSpot",
+    "SEMrush",
+    "Search Console",
+    "MCP connector",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "calm-north",
+  "source": {
+    "repository": "calm-north/seojuice-skills",
+    "revision": "c1f633bea512365ba04477076369e418ecc82ffd",
+    "path": "skills/find-keywords/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Brand messaging and positioning",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Advanced",
+  "description": "Comprehensive brand messaging, positioning, and value proposition development using proven frameworks including Peep Laja Message Layers, Osterwalder Value Proposition Canvas, Geoffrey…",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Brand messaging and positioning for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Brand messaging and positioning to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Shopify"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "manojbajaj95",
+  "source": {
+    "repository": "manojbajaj95/claude-gtm-plugin",
+    "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+    "path": "skills/brand-messaging-and-positioning/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "LinkedIn writer",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Intermediate",
+  "description": "Creates viral LinkedIn posts using proven formats, post templates, and voice matching.",
+  "inputs": [
+    "a LinkedIn audience, goal and sample copy"
+  ],
+  "outputs": [
+    "recommendations for LinkedIn with example text"
+  ],
+  "prompts": [
+    "Use LinkedIn writer for a local workshop launching online bookings. I can share a LinkedIn audience, goal and sample copy. Ask for missing facts. Draft only.",
+    "Apply LinkedIn writer to my brief and prepare recommendations for LinkedIn with example text. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "ognjengt",
+  "source": {
+    "repository": "ognjengt/founder-skills",
+    "revision": "a45931cad934dc6243a68f905485467935a4ad9a",
+    "path": "skills/linkedin-writer/SKILL.md",
+    "license": "MIT"
+  }
+}

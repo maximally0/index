@@ -1,0 +1,36 @@
+{
+  "name": "Neo4j aura graph analytics skill",
+  "category": "Analytics",
+  "subcategory": "Measurement",
+  "difficulty": "Advanced",
+  "description": "Serverless Aura Graph Analytics (AGA) GDS Sessions — covers GdsSessions, AuraGraphDataScience, AuraAPICredentials, DbmsConnectionInfo, SessionMemory, get_or_create, remote graph…",
+  "inputs": [
+    "a metric definition and dated sample data"
+  ],
+  "outputs": [
+    "a breakdown with limitations and next checks"
+  ],
+  "prompts": [
+    "Use Neo4j aura graph analytics skill for a local workshop launching online bookings. I can share a metric definition and dated sample data. Ask for missing facts. Draft only.",
+    "Apply Neo4j aura graph analytics skill to my brief and prepare a breakdown with limitations and next checks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "AURA_CLIENT_ID",
+    "AURA_CLIENT_SECRET",
+    "AURA_PROJECT_ID",
+    "CLIENT_ID",
+    "CLIENT_SECRET",
+    "PROJECT_ID",
+    "API access",
+    "Web access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "neo4j-contrib",
+  "source": {
+    "repository": "neo4j-contrib/neo4j-skills",
+    "revision": "a2e03cdfd21361e2e424555603d29ac894aaeb8f",
+    "path": "neo4j-aura-graph-analytics-skill/SKILL.md",
+    "license": "MIT"
+  }
+}

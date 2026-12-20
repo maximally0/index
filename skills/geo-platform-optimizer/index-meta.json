@@ -1,0 +1,30 @@
+{
+  "name": "GEO platform optimizer",
+  "category": "Search",
+  "subcategory": "AI search",
+  "difficulty": "Advanced",
+  "description": "Platform-specific AI search optimization — audit and optimize for Google AI Overviews, ChatGPT, Perplexity, Gemini, and Bing Copilot individually",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use GEO platform optimizer for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply GEO platform optimizer to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access",
+    "Web access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "zubair-trabzada",
+  "source": {
+    "repository": "zubair-trabzada/geo-seo-claude",
+    "revision": "989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c",
+    "path": "skills/geo-platform-optimizer/SKILL.md",
+    "license": "MIT"
+  }
+}

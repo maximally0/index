@@ -1,0 +1,27 @@
+{
+  "name": "Brand positioning theory",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Intermediate",
+  "description": "Use when defining how a brand is positioned against competitors, writing a positioning or onliness statement, mapping a market to find an open position, or deciding which category to own.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Brand positioning theory for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Brand positioning theory to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "mike-coulbourn",
+  "source": {
+    "repository": "mike-coulbourn/claude-vibes",
+    "revision": "1f8b5083ab2406d71b16fbc06e80c21f4b1f1235",
+    "path": "plugins/vibes/skills/brand-positioning-theory/SKILL.md",
+    "license": "MIT"
+  }
+}

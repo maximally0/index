@@ -1,0 +1,27 @@
+{
+  "name": "Cold email sequence generator",
+  "category": "Sales",
+  "subcategory": "Prospecting",
+  "difficulty": "Intermediate",
+  "description": "Generate personalized cold email sequences (7-14 emails) with A/B test subject lines, follow-up timing recommendations, and integrated social proof.",
+  "inputs": [
+    "a verified business signal and a relevant offer"
+  ],
+  "outputs": [
+    "a draft and a relevance check"
+  ],
+  "prompts": [
+    "Use Cold email sequence generator for a small team selling scheduling software to dental clinics. I can share a verified business signal and a relevant offer. Ask for missing facts. Draft only.",
+    "Apply Cold email sequence generator to my brief and prepare a draft and a relevance check. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "onewave-ai",
+  "source": {
+    "repository": "onewave-ai/claude-skills",
+    "revision": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+    "path": "cold-email-sequence-generator/SKILL.md",
+    "license": "MIT"
+  }
+}

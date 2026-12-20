@@ -1,0 +1,34 @@
+{
+  "name": "Sequenzy email marketing",
+  "category": "Lifecycle",
+  "subcategory": "Messaging",
+  "difficulty": "Advanced",
+  "description": "Agent guide for operating Sequenzy.",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use Sequenzy email marketing for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply Sequenzy email marketing to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "SEQUENZY_API_KEY",
+    "Stripe",
+    "MCP connector",
+    "API access",
+    "CLI",
+    "Sequenzy"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "davepoon",
+  "source": {
+    "repository": "davepoon/buildwithclaude",
+    "revision": "492a1efedd3fea67d3412e30597501cab5d92aa6",
+    "path": "plugins/all-skills/skills/sequenzy-email-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

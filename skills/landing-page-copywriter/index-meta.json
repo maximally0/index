@@ -1,0 +1,27 @@
+{
+  "name": "Landing page copywriter",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "difficulty": "Intermediate",
+  "description": "Writes conversion-focused landing page copy - headlines, subheads, value propositions, feature and benefit blocks, social proof, FAQs, and CTA button text - using PAS, AIDA, or StoryBrand.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Landing page copywriter for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Landing page copywriter to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "onewave-ai",
+  "source": {
+    "repository": "onewave-ai/claude-skills",
+    "revision": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+    "path": "landing-page-copywriter/SKILL.md",
+    "license": "MIT"
+  }
+}

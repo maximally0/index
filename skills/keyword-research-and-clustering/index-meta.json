@@ -1,0 +1,29 @@
+{
+  "name": "Keyword research and clustering",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Advanced",
+  "description": "Research, expand, and cluster keywords for content strategy.",
+  "inputs": [
+    "seed keywords, locale and target customers"
+  ],
+  "outputs": [
+    "a keyword shortlist with search intent"
+  ],
+  "prompts": [
+    "Use Keyword research and clustering for a local workshop launching online bookings. I can share seed keywords, locale and target customers. Ask for missing facts. Draft only.",
+    "Apply Keyword research and clustering to my brief and prepare a keyword shortlist with search intent. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Ahrefs"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "manojbajaj95",
+  "source": {
+    "repository": "manojbajaj95/claude-gtm-plugin",
+    "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+    "path": "skills/keyword-research-and-clustering/SKILL.md",
+    "license": "MIT"
+  }
+}

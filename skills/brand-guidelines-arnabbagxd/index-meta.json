@@ -1,0 +1,27 @@
+{
+  "name": "Brand guidelines · arnabbagxd",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Intermediate",
+  "description": "Create a comprehensive brand standards document — covering logo usage, color, typography, voice, messaging, and application rules.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Brand guidelines · arnabbagxd for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Brand guidelines · arnabbagxd to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "arnabbagxd",
+  "source": {
+    "repository": "arnabbagxd/brand-building-skills",
+    "revision": "4a0a8b5b7a0f64bf0fc551978a18a591670a5223",
+    "path": "skills/brand-guidelines/SKILL.md",
+    "license": "MIT"
+  }
+}

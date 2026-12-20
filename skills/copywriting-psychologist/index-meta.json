@@ -1,0 +1,27 @@
+{
+  "name": "Copywriting psychologist",
+  "category": "Writing",
+  "subcategory": "Copy",
+  "difficulty": "Intermediate",
+  "description": "Write or revise conversion copy using audience awareness, motivations, and credible proof when ads, landing pages, or sales messages feel generic.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Copywriting psychologist for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Copywriting psychologist to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "sickn33",
+  "source": {
+    "repository": "sickn33/agentic-awesome-skills",
+    "revision": "8d8669e867541f05c3f4de63ccd7d3a15f497452",
+    "path": "skills/copywriting-psychologist/SKILL.md",
+    "license": "MIT"
+  }
+}

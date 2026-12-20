@@ -1,0 +1,27 @@
+{
+  "name": "Brand positioning",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Intermediate",
+  "description": "Define and sharpen a brand's market positioning — where it sits relative to competitors, what it owns, and how it differentiates.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Brand positioning for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Brand positioning to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "arnabbagxd",
+  "source": {
+    "repository": "arnabbagxd/brand-building-skills",
+    "revision": "4a0a8b5b7a0f64bf0fc551978a18a591670a5223",
+    "path": "skills/brand-positioning/SKILL.md",
+    "license": "MIT"
+  }
+}

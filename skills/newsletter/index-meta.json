@@ -1,0 +1,27 @@
+{
+  "name": "Newsletter",
+  "category": "Writing",
+  "subcategory": "Newsletters",
+  "difficulty": "Intermediate",
+  "description": "Plan and grow an email newsletter.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Newsletter for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Newsletter to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "openclaudia",
+  "source": {
+    "repository": "openclaudia/openclaudia-skills",
+    "revision": "673e282fedfd03a644c3ee57c7fa3e64be270d18",
+    "path": "skills/newsletter/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Amazon sales estimator",
+  "category": "Commerce",
+  "subcategory": "Marketplaces",
+  "difficulty": "Advanced",
+  "description": "Amazon sales volume estimator for sellers and product researchers.",
+  "inputs": [
+    "a product, store and sales context"
+  ],
+  "outputs": [
+    "store recommendations and next steps"
+  ],
+  "prompts": [
+    "Use Amazon sales estimator for an online store launching a refillable water bottle. I can share a product, store and sales context. Ask for missing facts. Draft only.",
+    "Apply Amazon sales estimator to my brief and prepare store recommendations and next steps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access",
+    "Web access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "nexscope-ai",
+  "source": {
+    "repository": "nexscope-ai/amazon-skills",
+    "revision": "2bcb8cb019cfac6a1e420b11f86209df5ea47686",
+    "path": "amazon-sales-estimator/SKILL.md",
+    "license": "MIT"
+  }
+}

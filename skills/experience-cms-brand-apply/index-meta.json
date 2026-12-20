@@ -1,0 +1,29 @@
+{
+  "name": "Experience cms brand apply",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Advanced",
+  "description": "Extracts, retrieves, and applies CMS brand guidelines (voice, tone, style, colors, typography) to generated content.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Experience cms brand apply for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Experience cms brand apply to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Salesforce"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "forcedotcom",
+  "source": {
+    "repository": "forcedotcom/sf-skills",
+    "revision": "fab973be4785b7f18d776479b74636c62490bb04",
+    "path": "skills/experience-cms-brand-apply/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

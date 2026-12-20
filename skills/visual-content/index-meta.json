@@ -1,0 +1,29 @@
+{
+  "name": "Visual content",
+  "category": "Writing",
+  "subcategory": "Content production",
+  "difficulty": "Advanced",
+  "description": "Plan cross-channel visual systems—UI annotations, comparison diagrams, carousels, aspect ratios, and safe zones—for web, social, and email.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Visual content for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Visual content to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "kostja94",
+  "source": {
+    "repository": "kostja94/marketing-skills",
+    "revision": "1fd979a0d04d8f99c257526f42d4545343c6285f",
+    "path": "skills/content/visual-content/SKILL.md",
+    "license": "MIT"
+  }
+}

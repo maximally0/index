@@ -1,0 +1,27 @@
+{
+  "name": "Brand consistency",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Intermediate",
+  "description": "Use when animation doesn't match brand personality, feels generic, or clashes with design language",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Brand consistency for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Brand consistency to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "dylantarre",
+  "source": {
+    "repository": "dylantarre/animation-principles",
+    "revision": "83597134ba8ff59838270f94d7ac7282ffa3b54d",
+    "path": "skills/12-by-problem-type/brand-consistency/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Lead magnet generator",
+  "category": "Sales",
+  "subcategory": "Prospecting",
+  "difficulty": "Intermediate",
+  "description": "Creates viral lead magnet posts that drive comments and DMs.",
+  "inputs": [
+    "an offer and anonymous account notes"
+  ],
+  "outputs": [
+    "a sales recommendation and next steps"
+  ],
+  "prompts": [
+    "Use Lead magnet generator for a small team selling scheduling software to dental clinics. I can share an offer and anonymous account notes. Ask for missing facts. Draft only.",
+    "Apply Lead magnet generator to my brief and prepare a sales recommendation and next steps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "ognjengt",
+  "source": {
+    "repository": "ognjengt/founder-skills",
+    "revision": "a45931cad934dc6243a68f905485467935a4ad9a",
+    "path": "skills/lead-magnet-generator/SKILL.md",
+    "license": "MIT"
+  }
+}

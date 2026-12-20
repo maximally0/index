@@ -1,0 +1,30 @@
+{
+  "name": "Aa conversion funnel analysis",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "difficulty": "Advanced",
+  "description": "Analyzes a multi-step conversion funnel to find where visitors drop off and which steps have the worst leakage.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Aa conversion funnel analysis for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Aa conversion funnel analysis to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "MCP connector",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "adobe",
+  "source": {
+    "repository": "adobe/skills",
+    "revision": "220006d902a17c499d79254d29dd3bf997f90b94",
+    "path": "plugins/adobe-analytics/skills/aa-conversion-funnel-analysis/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

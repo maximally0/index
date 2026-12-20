@@ -1,0 +1,31 @@
+{
+  "name": "Meta ads",
+  "category": "Paid media",
+  "subcategory": "Advertising",
+  "difficulty": "Advanced",
+  "description": "Audits, structures, and optimizes Meta (Facebook and Instagram) Ads campaigns.",
+  "inputs": [
+    "a campaign brief, spend limit and conversion goal"
+  ],
+  "outputs": [
+    "a media recommendation with checks before spending"
+  ],
+  "prompts": [
+    "Use Meta ads for a local workshop launching online bookings. I can share a campaign brief, spend limit and conversion goal. Ask for missing facts. Draft only.",
+    "Apply Meta ads to my brief and prepare a media recommendation with checks before spending. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "GA4",
+    "Meta Ads",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "kostja94",
+  "source": {
+    "repository": "kostja94/marketing-skills",
+    "revision": "1fd979a0d04d8f99c257526f42d4545343c6285f",
+    "path": "skills/paid-ads/platforms/meta-ads/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Social media organic",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Intermediate",
+  "description": "This skill transforms Claude into a specialist in organic social media marketing.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use Social media organic for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply Social media organic to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "dmend3z",
+  "source": {
+    "repository": "dmend3z/tribo-skills",
+    "revision": "b57ca81df4b2a6f70a90975bf80539b5e886c5da",
+    "path": "plugins/social-media-organic/skills/social-media-organic/SKILL.md",
+    "license": "MIT"
+  }
+}

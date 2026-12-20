@@ -1,0 +1,30 @@
+{
+  "name": "LinkedIn ads",
+  "category": "Paid media",
+  "subcategory": "Advertising",
+  "difficulty": "Advanced",
+  "description": "Plans, audits, and optimizes LinkedIn Ads for B2B lead generation and ABM using Thought Leader Ads, Lead Gen Forms, Matched Audiences, Insight Tag, and Conversions API.",
+  "inputs": [
+    "a LinkedIn audience, goal and sample copy"
+  ],
+  "outputs": [
+    "recommendations for LinkedIn with example text"
+  ],
+  "prompts": [
+    "Use LinkedIn ads for a local workshop launching online bookings. I can share a LinkedIn audience, goal and sample copy. Ask for missing facts. Draft only.",
+    "Apply LinkedIn ads to my brief and prepare recommendations for LinkedIn with example text. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "LinkedIn Ads",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "kostja94",
+  "source": {
+    "repository": "kostja94/marketing-skills",
+    "revision": "1fd979a0d04d8f99c257526f42d4545343c6285f",
+    "path": "skills/paid-ads/platforms/linkedin-ads/SKILL.md",
+    "license": "MIT"
+  }
+}

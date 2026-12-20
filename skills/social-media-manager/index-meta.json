@@ -1,0 +1,30 @@
+{
+  "name": "Social media manager",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Advanced",
+  "description": "Plan social media: strategy, content calendar, community management, follower growth.",
+  "inputs": [
+    "Audience, channels, dates and goals"
+  ],
+  "outputs": [
+    "A channel calendar with publishing cadence"
+  ],
+  "prompts": [
+    "Use Social media manager for a local workshop launching online bookings. I can share Audience, channels, dates and goals. Ask for missing facts. Draft only.",
+    "Apply Social media manager to my brief and prepare A channel calendar with publishing cadence. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Slack",
+    "Python 3.11+"
+  ],
+  "cost": "Check provider",
+  "mode": "Scripts",
+  "author": "alirezarezvani",
+  "source": {
+    "repository": "alirezarezvani/claude-skills",
+    "revision": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "marketing-skill/skills/social-media-manager/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Marketing advantages",
+  "category": "Strategy",
+  "subcategory": "Go to market",
+  "difficulty": "Advanced",
+  "description": "Identifies a product's marketing advantages and develops strategies to leverage them for growth.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Marketing advantages for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Marketing advantages to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Notion",
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "realjaymes",
+  "source": {
+    "repository": "realjaymes/marketingagentskills",
+    "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+    "path": "skills/marketing-advantages/SKILL.md",
+    "license": "MIT"
+  }
+}

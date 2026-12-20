@@ -1,0 +1,29 @@
+{
+  "name": "Launch runbook",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Advanced",
+  "description": "Plan and execute a launch runbook covering pre-launch verification, go-live procedures, DNS cutover, post-launch monitoring, and rollback procedures.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Launch runbook for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Launch runbook to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Search Console"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "rampstackco",
+  "source": {
+    "repository": "rampstackco/claude-skills",
+    "revision": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b",
+    "path": "skills/launch-runbook/SKILL.md",
+    "license": "MIT"
+  }
+}

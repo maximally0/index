@@ -1,0 +1,27 @@
+{
+  "name": "Review management",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Intermediate",
+  "description": "Analyze, respond to, or improve their app reviews and ratings.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Review management for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Review management to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "eronred",
+  "source": {
+    "repository": "eronred/aso-skills",
+    "revision": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+    "path": "plugin/skills/review-management/SKILL.md",
+    "license": "MIT"
+  }
+}

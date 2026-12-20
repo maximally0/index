@@ -1,0 +1,21 @@
+{
+  "name": "Build a voice guide",
+  "category": "Brand",
+  "subcategory": "Editorial voice",
+  "difficulty": "Intermediate",
+  "description": "Turn real writing samples into repeatable editing decisions.",
+  "inputs": [
+    "three approved passages and a rough draft"
+  ],
+  "outputs": [
+    "a short style guide and a before-and-after edit"
+  ],
+  "prompts": [
+    "Our signs say “Come in for a loaf”, “Bring a friend” and “Take home a starter”. Edit “Enjoy our premium culinary experience.”",
+    "Use my own example instead. Ask for three approved passages and a rough draft and help me produce a short style guide and a before-and-after edit."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Copywriting core",
+  "category": "Writing",
+  "subcategory": "Copy",
+  "difficulty": "Advanced",
+  "description": "Expert copywriter and copy editor combining David Ogilvy's clarity, Ann Handley's warmth, and modern conversion science.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Copywriting core for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Copywriting core to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Mailchimp",
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "manojbajaj95",
+  "source": {
+    "repository": "manojbajaj95/claude-gtm-plugin",
+    "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+    "path": "skills/copywriting-core/SKILL.md",
+    "license": "MIT"
+  }
+}

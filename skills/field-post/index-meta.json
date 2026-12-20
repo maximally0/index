@@ -1,0 +1,21 @@
+{
+  "name": "Write a founder post",
+  "category": "Social",
+  "subcategory": "Organic publishing",
+  "difficulty": "Beginner",
+  "description": "Turn one firsthand observation into a useful public post.",
+  "inputs": [
+    "a moment, what changed and evidence you can share"
+  ],
+  "outputs": [
+    "two opening lines and one short post"
+  ],
+  "prompts": [
+    "I replaced a ten-minute explanation of proofing with a line on a mixing bowl. Three students tried it. Write a founder post without claiming it worked.",
+    "Use my own example instead. Ask for a moment, what changed and evidence you can share and help me produce two opening lines and one short post."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

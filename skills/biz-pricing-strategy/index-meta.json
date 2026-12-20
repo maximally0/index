@@ -1,0 +1,29 @@
+{
+  "name": "Biz pricing strategy",
+  "category": "Strategy",
+  "subcategory": "Pricing",
+  "difficulty": "Advanced",
+  "description": "Analyze and design pricing strategies including cost-plus, value-based, competitive, penetration, and skimming approaches with psychological pricing techniques.",
+  "inputs": [
+    "your offer, margins, buyer segments and prices"
+  ],
+  "outputs": [
+    "pricing options with risks"
+  ],
+  "prompts": [
+    "Use Biz pricing strategy for a small team selling scheduling software to dental clinics. I can share your offer, margins, buyer segments and prices. Ask for missing facts. Draft only.",
+    "Apply Biz pricing strategy to my brief and prepare pricing options with risks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Notion"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "asgard-ai-platform",
+  "source": {
+    "repository": "asgard-ai-platform/skills",
+    "revision": "4e7f4f8e389847757a5a4236c2f1ed9813359179",
+    "path": "biz-pricing-strategy/SKILL.md",
+    "license": "MIT"
+  }
+}

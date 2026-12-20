@@ -1,0 +1,29 @@
+{
+  "name": "Copywriting",
+  "category": "Writing",
+  "subcategory": "Copy",
+  "difficulty": "Advanced",
+  "description": "Write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Copywriting for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Copywriting to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "coreyhaines31",
+  "source": {
+    "repository": "coreyhaines31/marketingskills",
+    "revision": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "path": "skills/copywriting/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Run a launch rehearsal",
+  "category": "Strategy",
+  "subcategory": "Launches",
+  "difficulty": "Intermediate",
+  "description": "Find the weakest step between an announcement and the first customer win.",
+  "inputs": [
+    "offer, date, channels, owners and first action"
+  ],
+  "outputs": [
+    "a countdown, launch checklist and fallback plan"
+  ],
+  "prompts": [
+    "Rehearse a Friday launch for our online class with one founder, a signup form and an email list.",
+    "Use my own example instead. Ask for offer, date, channels, owners and first action and help me produce a countdown, launch checklist and fallback plan."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

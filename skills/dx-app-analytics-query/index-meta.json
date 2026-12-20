@@ -1,0 +1,29 @@
+{
+  "name": "Dx app analytics query",
+  "category": "Analytics",
+  "subcategory": "Measurement",
+  "difficulty": "Advanced",
+  "description": "ISV App Analytics metadata types — AppAnalyticsQueryRequest and AppAnalyticsSettings.",
+  "inputs": [
+    "a metric definition and dated sample data"
+  ],
+  "outputs": [
+    "a breakdown with limitations and next checks"
+  ],
+  "prompts": [
+    "Use Dx app analytics query for a local workshop launching online bookings. I can share a metric definition and dated sample data. Ask for missing facts. Draft only.",
+    "Apply Dx app analytics query to my brief and prepare a breakdown with limitations and next checks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "forcedotcom",
+  "source": {
+    "repository": "forcedotcom/sf-skills",
+    "revision": "fab973be4785b7f18d776479b74636c62490bb04",
+    "path": "skills/dx-app-analytics-query/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

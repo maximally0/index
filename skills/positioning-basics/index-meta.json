@@ -1,0 +1,29 @@
+{
+  "name": "Positioning basics",
+  "category": "Brand",
+  "subcategory": "Positioning",
+  "difficulty": "Advanced",
+  "description": "Help founders and marketers nail their positioning.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Positioning basics for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Positioning basics to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Web access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "brianrwagner",
+  "source": {
+    "repository": "brianrwagner/ai-marketing-claude-code-skills",
+    "revision": "4925f84454348cb756d979d30239b0db967d239c",
+    "path": "positioning-basics/SKILL.md",
+    "license": "MIT"
+  }
+}

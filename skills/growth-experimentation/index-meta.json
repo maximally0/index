@@ -1,0 +1,27 @@
+{
+  "name": "Growth experimentation",
+  "category": "Conversion",
+  "subcategory": "Testing",
+  "difficulty": "Intermediate",
+  "description": "Help users build and scale a high-velocity growth experimentation engine that prioritizes impact and fosters a culture of rapid learning.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Growth experimentation for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Growth experimentation to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "refoundai",
+  "source": {
+    "repository": "refoundai/lenny-skills",
+    "revision": "13598cc54e09399bc1bc1398b0fca284110efb2f",
+    "path": "skills/growth-experimentation/SKILL.md",
+    "license": "MIT"
+  }
+}

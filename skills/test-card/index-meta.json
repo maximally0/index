@@ -1,0 +1,21 @@
+{
+  "name": "Plan a conversion test",
+  "category": "Conversion",
+  "subcategory": "Experiment design",
+  "difficulty": "Advanced",
+  "description": "Decide whether an experiment can answer a real business question.",
+  "inputs": [
+    "baseline, traffic, meaningful lift and decision deadline"
+  ],
+  "outputs": [
+    "a test plan with a feasibility calculation and decision rules"
+  ],
+  "prompts": [
+    "We have 500 visitors per week, 4% signup and want 5% within a month. Should we split traffic?",
+    "Use my own example instead. Ask for baseline, traffic, meaningful lift and decision deadline and help me produce a test plan with a feasibility calculation and decision rules."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

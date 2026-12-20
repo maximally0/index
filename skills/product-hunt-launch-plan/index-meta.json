@@ -1,0 +1,29 @@
+{
+  "name": "Product hunt launch plan",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Advanced",
+  "description": "Creates a comprehensive, personalized Product Hunt launch plan to rank",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Product hunt launch plan for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Product hunt launch plan to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "ognjengt",
+  "source": {
+    "repository": "ognjengt/founder-skills",
+    "revision": "a45931cad934dc6243a68f905485467935a4ad9a",
+    "path": "skills/product-hunt-launch-plan/SKILL.md",
+    "license": "MIT"
+  }
+}

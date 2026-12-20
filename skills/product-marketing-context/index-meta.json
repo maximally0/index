@@ -1,0 +1,27 @@
+{
+  "name": "Product marketing context",
+  "category": "Strategy",
+  "subcategory": "Go to market",
+  "difficulty": "Intermediate",
+  "description": "Create or update their product marketing context document.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Product marketing context for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Product marketing context to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "ayrshare",
+  "source": {
+    "repository": "ayrshare/marketingskills",
+    "revision": "a04cb61a577a20d9ab0f3da2a2d99c17a0476ded",
+    "path": "skills/product-marketing-context/SKILL.md",
+    "license": "MIT"
+  }
+}

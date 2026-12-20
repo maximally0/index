@@ -1,0 +1,21 @@
+{
+  "name": "Draft a relevant introduction",
+  "category": "Sales",
+  "subcategory": "Outbound",
+  "difficulty": "Intermediate",
+  "description": "Write a short outreach message grounded in a verified business need.",
+  "inputs": [
+    "one public business signal, relevance and a useful offer"
+  ],
+  "outputs": [
+    "two subject lines, one message and a stop rule"
+  ],
+  "prompts": [
+    "A company announced 15 openings this week. We have an onboarding checklist for hiring managers. Draft an email offering it.",
+    "Use my own example instead. Ask for one public business signal, relevance and a useful offer and help me produce two subject lines, one message and a stop rule."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

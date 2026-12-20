@@ -1,0 +1,27 @@
+{
+  "name": "Retention analysis",
+  "category": "Lifecycle",
+  "subcategory": "Retention",
+  "difficulty": "Intermediate",
+  "description": "Structure a retention analysis, churn investigation, or engagement deep-dive for any product team.",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use Retention analysis for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply Retention analysis to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "mohitagw15856",
+  "source": {
+    "repository": "mohitagw15856/pm-claude-skills",
+    "revision": "f9cee40042d92508aa5812ecc6c1e8851db92b9b",
+    "path": "skills/retention-analysis/SKILL.md",
+    "license": "MIT"
+  }
+}

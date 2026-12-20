@@ -1,0 +1,29 @@
+{
+  "name": "Conversion copywriting",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "difficulty": "Advanced",
+  "description": "Write copy that gets a \"yes\" using Joanna Wiebe's research-first, Voice of Customer methodology Use when: Writing landing pages, emails, or sales pages that need measurable conversion…",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Conversion copywriting for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Conversion copywriting to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "guia-matthieu",
+  "source": {
+    "repository": "guia-matthieu/clawfu-skills",
+    "revision": "4108f5c010ccaa8b5707fa05ca1d888ae167e548",
+    "path": "skills/content/conversion-copywriting/SKILL.md",
+    "license": "MIT"
+  }
+}

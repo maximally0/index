@@ -1,0 +1,21 @@
+{
+  "name": "Audit a landing page",
+  "category": "Conversion",
+  "subcategory": "Page audits",
+  "difficulty": "Beginner",
+  "description": "Spot where a visitor might hesitate before signing up.",
+  "inputs": [
+    "page text or screenshot and desired action"
+  ],
+  "outputs": [
+    "three prioritised edits with a way to test each"
+  ],
+  "prompts": [
+    "My page says “Unlock potential. Enrol.” The course costs $40 and runs Saturday. Visitors must book a seat. Audit it.",
+    "Use my own example instead. Ask for page text or screenshot and desired action and help me produce three prioritised edits with a way to test each."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

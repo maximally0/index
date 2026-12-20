@@ -1,0 +1,27 @@
+{
+  "name": "Cold email · syntax-syndicate",
+  "category": "Sales",
+  "subcategory": "Prospecting",
+  "difficulty": "Intermediate",
+  "description": "Write B2B cold emails and follow-up sequences that get replies.",
+  "inputs": [
+    "a verified business signal and a relevant offer"
+  ],
+  "outputs": [
+    "a draft and a relevance check"
+  ],
+  "prompts": [
+    "Use Cold email · syntax-syndicate for a small team selling scheduling software to dental clinics. I can share a verified business signal and a relevant offer. Ask for missing facts. Draft only.",
+    "Apply Cold email · syntax-syndicate to my brief and prepare a draft and a relevance check. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "syntax-syndicate",
+  "source": {
+    "repository": "syntax-syndicate/marketing-skills",
+    "revision": "1bcff9fc79c64fd7886c3c7aa583f4bd63916ff2",
+    "path": "skills/cold-email/SKILL.md",
+    "license": "MIT"
+  }
+}

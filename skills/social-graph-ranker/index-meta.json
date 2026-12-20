@@ -1,0 +1,29 @@
+{
+  "name": "Social graph ranker",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Advanced",
+  "description": "Weighted social-graph ranking for warm intro discovery, bridge scoring, and network gap analysis across X and LinkedIn.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use Social graph ranker for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply Social graph ranker to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "affaan-m",
+  "source": {
+    "repository": "affaan-m/ecc",
+    "revision": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
+    "path": "skills/social-graph-ranker/SKILL.md",
+    "license": "MIT"
+  }
+}

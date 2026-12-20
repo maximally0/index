@@ -1,0 +1,29 @@
+{
+  "name": "Product positioning doc",
+  "category": "Brand",
+  "subcategory": "Positioning",
+  "difficulty": "Advanced",
+  "description": "Write a product positioning document and messaging framework.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Product positioning doc for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Product positioning doc to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Salesforce"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "mohitagw15856",
+  "source": {
+    "repository": "mohitagw15856/pm-claude-skills",
+    "revision": "f9cee40042d92508aa5812ecc6c1e8851db92b9b",
+    "path": "skills/product-positioning-doc/SKILL.md",
+    "license": "MIT"
+  }
+}

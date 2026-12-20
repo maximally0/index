@@ -1,0 +1,27 @@
+{
+  "name": "Brand marketing",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Intermediate",
+  "description": "Use when creating commercial animations, advertising motion, brand identity animation, logo reveals, or marketing video content.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Brand marketing for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Brand marketing to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "dylantarre",
+  "source": {
+    "repository": "dylantarre/animation-principles",
+    "revision": "83597134ba8ff59838270f94d7ac7282ffa3b54d",
+    "path": "skills/01-by-domain/brand-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

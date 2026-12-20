@@ -1,0 +1,27 @@
+{
+  "name": "Brand color psychology",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Intermediate",
+  "description": "Use when selecting or evaluating brand colors, building a palette with primary, secondary, neutral, and accent roles, differentiating from competitor colors, or checking color contrast…",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Brand color psychology for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Brand color psychology to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "mike-coulbourn",
+  "source": {
+    "repository": "mike-coulbourn/claude-vibes",
+    "revision": "1f8b5083ab2406d71b16fbc06e80c21f4b1f1235",
+    "path": "plugins/vibes/skills/brand-color-psychology/SKILL.md",
+    "license": "MIT"
+  }
+}

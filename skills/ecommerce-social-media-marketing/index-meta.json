@@ -1,0 +1,29 @@
+{
+  "name": "eCommerce social media marketing",
+  "category": "Commerce",
+  "subcategory": "Retail",
+  "difficulty": "Advanced",
+  "description": "Social media marketing strategy for ecommerce brands.",
+  "inputs": [
+    "a product, store and sales context"
+  ],
+  "outputs": [
+    "store recommendations and next steps"
+  ],
+  "prompts": [
+    "Use eCommerce social media marketing for an online store launching a refillable water bottle. I can share a product, store and sales context. Ask for missing facts. Draft only.",
+    "Apply eCommerce social media marketing to my brief and prepare store recommendations and next steps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "TikTok Ads"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "nexscope-ai",
+  "source": {
+    "repository": "nexscope-ai/ecommerce-skills",
+    "revision": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+    "path": "ecommerce-social-media-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

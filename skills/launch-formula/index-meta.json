@@ -1,0 +1,27 @@
+{
+  "name": "Launch formula",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Intermediate",
+  "description": "Turn your marketing into an event that makes people beg to buy before you even release the product Use when: Launching a new product or course and want to maximize first-day sales;…",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Launch formula for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Launch formula to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "guia-matthieu",
+  "source": {
+    "repository": "guia-matthieu/clawfu-skills",
+    "revision": "4108f5c010ccaa8b5707fa05ca1d888ae167e548",
+    "path": "skills/funnels/launch-formula/SKILL.md",
+    "license": "MIT"
+  }
+}

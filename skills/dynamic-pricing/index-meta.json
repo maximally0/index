@@ -1,0 +1,31 @@
+{
+  "name": "Dynamic pricing",
+  "category": "Strategy",
+  "subcategory": "Pricing",
+  "difficulty": "Advanced",
+  "description": "Automatically adjust prices based on demand signals, competitor prices, and inventory levels to maximize revenue and stay competitive",
+  "inputs": [
+    "your offer, margins, buyer segments and prices"
+  ],
+  "outputs": [
+    "pricing options with risks"
+  ],
+  "prompts": [
+    "Use Dynamic pricing for a small team selling scheduling software to dental clinics. I can share your offer, margins, buyer segments and prices. Ask for missing facts. Draft only.",
+    "Apply Dynamic pricing to my brief and prepare pricing options with risks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Shopify",
+    "Slack",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "finsilabs",
+  "source": {
+    "repository": "finsilabs/awesome-ecommerce-skills",
+    "revision": "fa38550a7fa27626246146dd856a5c4775fb3254",
+    "path": "skills/pricing-promotions/dynamic-pricing/SKILL.md",
+    "license": "MIT"
+  }
+}

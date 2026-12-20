@@ -1,0 +1,29 @@
+{
+  "name": "Brand messaging architecture",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Advanced",
+  "description": "Use when building a messaging framework, writing a value proposition, defining brand pillars or key messages, or organizing a messaging hierarchy across audiences.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Brand messaging architecture for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Brand messaging architecture to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Shopify"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "mike-coulbourn",
+  "source": {
+    "repository": "mike-coulbourn/claude-vibes",
+    "revision": "1f8b5083ab2406d71b16fbc06e80c21f4b1f1235",
+    "path": "plugins/vibes/skills/brand-messaging-architecture/SKILL.md",
+    "license": "MIT"
+  }
+}

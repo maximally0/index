@@ -1,0 +1,29 @@
+{
+  "name": "App analytics",
+  "category": "Analytics",
+  "subcategory": "Measurement",
+  "difficulty": "Advanced",
+  "description": "Set up, interpret, or improve their app analytics and tracking.",
+  "inputs": [
+    "a metric definition and dated sample data"
+  ],
+  "outputs": [
+    "a breakdown with limitations and next checks"
+  ],
+  "prompts": [
+    "Use App analytics for a local workshop launching online bookings. I can share a metric definition and dated sample data. Ask for missing facts. Draft only.",
+    "Apply App analytics to my brief and prepare a breakdown with limitations and next checks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Mixpanel"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "eronred",
+  "source": {
+    "repository": "eronred/aso-skills",
+    "revision": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+    "path": "plugin/skills/app-analytics/SKILL.md",
+    "license": "MIT"
+  }
+}

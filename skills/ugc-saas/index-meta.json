@@ -1,0 +1,29 @@
+{
+  "name": "UGC SaaS",
+  "category": "Social",
+  "subcategory": "Communities and creators",
+  "difficulty": "Advanced",
+  "description": "UGC video format templates for SaaS products.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use UGC SaaS for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply UGC SaaS to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "tfcbot",
+  "source": {
+    "repository": "tfcbot/rawugc-skills",
+    "revision": "8ee7549587c4a2056ed8aaf5fd1d3c682b5a89aa",
+    "path": "skills/ugc-saas/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

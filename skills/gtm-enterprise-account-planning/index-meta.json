@@ -1,0 +1,27 @@
+{
+  "name": "GTM enterprise account planning",
+  "category": "Strategy",
+  "subcategory": "Go to market",
+  "difficulty": "Intermediate",
+  "description": "Strategic account planning and execution for enterprise deals.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use GTM enterprise account planning for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply GTM enterprise account planning to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "github",
+  "source": {
+    "repository": "github/awesome-copilot",
+    "revision": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b",
+    "path": "skills/gtm-enterprise-account-planning/SKILL.md",
+    "license": "MIT"
+  }
+}

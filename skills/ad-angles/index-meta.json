@@ -1,0 +1,21 @@
+{
+  "name": "Develop ad concepts",
+  "category": "Paid media",
+  "subcategory": "Creative",
+  "difficulty": "Intermediate",
+  "description": "Turn one offer into three testable reasons to click.",
+  "inputs": [
+    "audience, proof, offer and channel"
+  ],
+  "outputs": [
+    "three creative briefs and a controlled comparison"
+  ],
+  "prompts": [
+    "Develop three feed ads for a $40 bread class. Everyone takes home a loaf and gets hands-on feedback.",
+    "Use my own example instead. Ask for audience, proof, offer and channel and help me produce three creative briefs and a controlled comparison."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

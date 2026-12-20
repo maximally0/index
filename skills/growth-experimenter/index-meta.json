@@ -1,0 +1,34 @@
+{
+  "name": "Growth experimenter",
+  "category": "Conversion",
+  "subcategory": "Testing",
+  "difficulty": "Advanced",
+  "description": "Run systematic growth experiments to increase acquisition, activation, retention, and revenue.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Growth experimenter for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Growth experimenter to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "GA4",
+    "Google Ads",
+    "Google Analytics",
+    "Mixpanel",
+    "Shopify",
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "daffy0208",
+  "source": {
+    "repository": "daffy0208/ai-dev-standards",
+    "revision": "32c3241e48f9fe2c3de611ad9168503ea41f28fd",
+    "path": "skills/growth-experimenter/SKILL.md",
+    "license": "MIT"
+  }
+}

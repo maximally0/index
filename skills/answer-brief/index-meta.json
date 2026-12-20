@@ -1,0 +1,21 @@
+{
+  "name": "Write an answer-first SEO brief",
+  "category": "Search",
+  "subcategory": "SEO and AEO",
+  "difficulty": "Intermediate",
+  "description": "Design a page that answers a specific search question clearly.",
+  "inputs": [
+    "query, reader, verified facts and sources"
+  ],
+  "outputs": [
+    "an answer paragraph, outline and citation plan"
+  ],
+  "prompts": [
+    "People ask how to tell if dough has risen. Our class teaches a marked bowl test. Brief a page without inventing times.",
+    "Use my own example instead. Ask for query, reader, verified facts and sources and help me produce an answer paragraph, outline and citation plan."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

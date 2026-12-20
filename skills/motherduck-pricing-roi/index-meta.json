@@ -1,0 +1,29 @@
+{
+  "name": "Motherduck pricing roi",
+  "category": "Strategy",
+  "subcategory": "Pricing",
+  "difficulty": "Advanced",
+  "description": "Estimate MotherDuck costs and ROI, attribute Flight hours, Duckling and AI usage, and size read-scaling pools against a budget.",
+  "inputs": [
+    "your offer, margins, buyer segments and prices"
+  ],
+  "outputs": [
+    "pricing options with risks"
+  ],
+  "prompts": [
+    "Use Motherduck pricing roi for a small team selling scheduling software to dental clinics. I can share your offer, margins, buyer segments and prices. Ask for missing facts. Draft only.",
+    "Apply Motherduck pricing roi to my brief and prepare pricing options with risks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "MCP connector"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "motherduckdb",
+  "source": {
+    "repository": "motherduckdb/agent-skills",
+    "revision": "894b2f1542f4d18fa1744bb79d28f426e6a4ba8e",
+    "path": "skills/motherduck-pricing-roi/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Asb positioning",
+  "category": "Brand",
+  "subcategory": "Positioning",
+  "difficulty": "Advanced",
+  "description": "Converts marketing copy — headlines, ads, homepage claims, pitches, positioning statements — into value-first, vivid language: reframes save-time/save-money pitches as create-more-value…",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Asb positioning for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Asb positioning to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "asmartbear",
+  "source": {
+    "repository": "asmartbear/asb-skills",
+    "revision": "fe5c300fb92a36e541ff059ff89e9fe2085c1a88",
+    "path": ".claude/skills/asb-positioning/SKILL.md",
+    "license": "CC0-1.0"
+  }
+}

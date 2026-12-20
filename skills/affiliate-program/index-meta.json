@@ -1,0 +1,30 @@
+{
+  "name": "Affiliate program",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Advanced",
+  "description": "Track affiliate sales with unique links, manage commission tiers, automate payouts, and detect fraudulent referrals to protect your margins",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Affiliate program for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Affiliate program to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Shopify",
+    "Stripe"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "finsilabs",
+  "source": {
+    "repository": "finsilabs/awesome-ecommerce-skills",
+    "revision": "fa38550a7fa27626246146dd856a5c4775fb3254",
+    "path": "skills/marketing-growth/affiliate-program/SKILL.md",
+    "license": "MIT"
+  }
+}

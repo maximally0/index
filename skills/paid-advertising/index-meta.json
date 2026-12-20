@@ -1,0 +1,31 @@
+{
+  "name": "Paid advertising",
+  "category": "Paid media",
+  "subcategory": "Advertising",
+  "difficulty": "Advanced",
+  "description": "Paid media strategy and optimization across platforms.",
+  "inputs": [
+    "a campaign brief, spend limit and conversion goal"
+  ],
+  "outputs": [
+    "a media recommendation with checks before spending"
+  ],
+  "prompts": [
+    "Use Paid advertising for a local workshop launching online bookings. I can share a campaign brief, spend limit and conversion goal. Ask for missing facts. Draft only.",
+    "Apply Paid advertising to my brief and prepare a media recommendation with checks before spending. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Google Ads",
+    "LinkedIn Ads",
+    "Meta Ads"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "aitytech",
+  "source": {
+    "repository": "aitytech/agentkits-marketing",
+    "revision": "651201edf940a4ce78d36258347835f0bb8f1b9e",
+    "path": "skills/paid-advertising/SKILL.md",
+    "license": "MIT"
+  }
+}

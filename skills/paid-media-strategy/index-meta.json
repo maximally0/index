@@ -1,0 +1,30 @@
+{
+  "name": "Paid media strategy",
+  "category": "Paid media",
+  "subcategory": "Advertising",
+  "difficulty": "Advanced",
+  "description": "A discipline for running paid media that does not light money on fire.",
+  "inputs": [
+    "a campaign brief, spend limit and conversion goal"
+  ],
+  "outputs": [
+    "a media recommendation with checks before spending"
+  ],
+  "prompts": [
+    "Use Paid media strategy for a local workshop launching online bookings. I can share a campaign brief, spend limit and conversion goal. Ask for missing facts. Draft only.",
+    "Apply Paid media strategy to my brief and prepare a media recommendation with checks before spending. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Google Ads",
+    "MCP connector"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "rampstackco",
+  "source": {
+    "repository": "rampstackco/claude-skills",
+    "revision": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b",
+    "path": "skills/paid-media-strategy/SKILL.md",
+    "license": "MIT"
+  }
+}

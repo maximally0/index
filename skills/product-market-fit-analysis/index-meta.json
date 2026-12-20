@@ -1,0 +1,27 @@
+{
+  "name": "Product market fit analysis",
+  "category": "Analytics",
+  "subcategory": "Measurement",
+  "difficulty": "Intermediate",
+  "description": "Expert framework for assessing and achieving product-market fit.",
+  "inputs": [
+    "a metric definition and dated sample data"
+  ],
+  "outputs": [
+    "a breakdown with limitations and next checks"
+  ],
+  "prompts": [
+    "Use Product market fit analysis for a local workshop launching online bookings. I can share a metric definition and dated sample data. Ask for missing facts. Draft only.",
+    "Apply Product market fit analysis to my brief and prepare a breakdown with limitations and next checks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "manojbajaj95",
+  "source": {
+    "repository": "manojbajaj95/claude-gtm-plugin",
+    "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+    "path": "skills/product-market-fit-analysis/SKILL.md",
+    "license": "MIT"
+  }
+}

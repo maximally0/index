@@ -1,0 +1,34 @@
+{
+  "name": "Marketing demand acquisition",
+  "category": "Strategy",
+  "subcategory": "Go to market",
+  "difficulty": "Advanced",
+  "description": "Use when planning demand generation, paid acquisition across Google, LinkedIn and Meta, or a marketing budget, before allocating spend.",
+  "inputs": [
+    "Channel spend and attributed customer counts"
+  ],
+  "outputs": [
+    "Channel and blended acquisition costs"
+  ],
+  "prompts": [
+    "Use Marketing demand acquisition for a small team selling scheduling software to dental clinics. I can share Channel spend and attributed customer counts. Ask for missing facts. Draft only.",
+    "Apply Marketing demand acquisition to my brief and prepare Channel and blended acquisition costs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Google Ads",
+    "HubSpot",
+    "LinkedIn Ads",
+    "Meta Ads",
+    "Search Console",
+    "Python 3.11+"
+  ],
+  "cost": "Check provider",
+  "mode": "Scripts",
+  "author": "alirezarezvani",
+  "source": {
+    "repository": "alirezarezvani/claude-skills",
+    "revision": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "marketing-skill/skills/marketing-demand-acquisition/SKILL.md",
+    "license": "MIT"
+  }
+}

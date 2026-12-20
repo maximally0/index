@@ -1,0 +1,27 @@
+{
+  "name": "TikTok shop analytics",
+  "category": "Analytics",
+  "subcategory": "Measurement",
+  "difficulty": "Intermediate",
+  "description": "TikTok Shop analytics and performance tracking.",
+  "inputs": [
+    "a metric definition and dated sample data"
+  ],
+  "outputs": [
+    "a breakdown with limitations and next checks"
+  ],
+  "prompts": [
+    "Use TikTok shop analytics for a local workshop launching online bookings. I can share a metric definition and dated sample data. Ask for missing facts. Draft only.",
+    "Apply TikTok shop analytics to my brief and prepare a breakdown with limitations and next checks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "nexscope-ai",
+  "source": {
+    "repository": "nexscope-ai/ecommerce-skills",
+    "revision": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+    "path": "tiktok-shop-analytics/SKILL.md",
+    "license": "MIT"
+  }
+}

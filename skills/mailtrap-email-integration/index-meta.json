@@ -1,0 +1,32 @@
+{
+  "name": "Mailtrap email integration",
+  "category": "Lifecycle",
+  "subcategory": "Messaging",
+  "difficulty": "Advanced",
+  "description": "Guides agents through integrating transactional email sending via Mailtrap's Email API, including sandbox testing, domain verification, and API authentication.",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use Mailtrap email integration for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply Mailtrap email integration to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "MAILTRAP_API_TOKEN",
+    "MAILTRAP_INBOX_ID",
+    "API access",
+    "Mailtrap"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "affaan-m",
+  "source": {
+    "repository": "affaan-m/ecc",
+    "revision": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
+    "path": "skills/mailtrap-email-integration/SKILL.md",
+    "license": "MIT"
+  }
+}

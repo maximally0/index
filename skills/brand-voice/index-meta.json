@@ -1,0 +1,29 @@
+{
+  "name": "Brand voice",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Advanced",
+  "description": "Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse that profile across content, outreach, and social workflows.",
+  "inputs": [
+    "approved writing samples and audience notes"
+  ],
+  "outputs": [
+    "voice rules with worked examples"
+  ],
+  "prompts": [
+    "Use Brand voice for a small team selling scheduling software to dental clinics. I can share approved writing samples and audience notes. Ask for missing facts. Draft only.",
+    "Apply Brand voice to my brief and prepare voice rules with worked examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "affaan-m",
+  "source": {
+    "repository": "affaan-m/ecc",
+    "revision": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
+    "path": "skills/brand-voice/SKILL.md",
+    "license": "MIT"
+  }
+}

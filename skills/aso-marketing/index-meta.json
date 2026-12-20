@@ -1,0 +1,29 @@
+{
+  "name": "ASO marketing",
+  "category": "Search",
+  "subcategory": "App store discovery",
+  "difficulty": "Advanced",
+  "description": "Optimize App Store and Google Play listings via a 7-phase, plan-approval-gated ASO workflow: keywords and rank tracking, metadata, screenshot captions, localization.",
+  "inputs": [
+    "an app listing, target store and locale"
+  ],
+  "outputs": [
+    "a store listing review and suggested tests"
+  ],
+  "prompts": [
+    "Use ASO marketing for a habit tracker for people working irregular shifts. I can share an app listing, target store and locale. Ask for missing facts. Draft only.",
+    "Apply ASO marketing to my brief and prepare a store listing review and suggested tests. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Agent delegation"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "luongnv89",
+  "source": {
+    "repository": "luongnv89/skills",
+    "revision": "455f5527068a684055b0dbd7d26c0f4c66d581d6",
+    "path": "skills/aso-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

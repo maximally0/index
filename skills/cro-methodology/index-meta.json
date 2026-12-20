@@ -1,0 +1,29 @@
+{
+  "name": "CRO methodology",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "difficulty": "Advanced",
+  "description": "Audit websites and landing pages for conversion issues and design evidence-based A/B tests.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use CRO methodology for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply CRO methodology to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "wondelai",
+  "source": {
+    "repository": "wondelai/skills",
+    "revision": "a060189f9381540537d899f44761ed08e5e7fa53",
+    "path": "cro-methodology/SKILL.md",
+    "license": "MIT"
+  }
+}

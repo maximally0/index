@@ -1,0 +1,27 @@
+{
+  "name": "Growth experimentation · skenetechnologies",
+  "category": "Conversion",
+  "subcategory": "Testing",
+  "difficulty": "Intermediate",
+  "description": "Design, prioritize, or analyze growth experiments -- including A/B tests, hypothesis frameworks, ICE/RICE scoring, or growth sprints.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "A completed document using the template above: hypothesis, variants, metrics, sample size, expected duration"
+  ],
+  "prompts": [
+    "Use Growth experimentation · skenetechnologies for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Growth experimentation · skenetechnologies to my brief and prepare A completed document using the template above: hypothesis, variants, metrics, sample size, expected duration. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "skenetechnologies",
+  "source": {
+    "repository": "skenetechnologies/plg-skills",
+    "revision": "29e3b803c1742d048fecd95450b8d09d17298f09",
+    "path": "skills/growth-experimentation/SKILL.md",
+    "license": "MIT"
+  }
+}

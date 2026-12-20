@@ -1,0 +1,30 @@
+{
+  "name": "Lead magnets",
+  "category": "Sales",
+  "subcategory": "Prospecting",
+  "difficulty": "Advanced",
+  "description": "Plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): checklists, templates, ebooks, gated guides, content upgrades.",
+  "inputs": [
+    "an offer and anonymous account notes"
+  ],
+  "outputs": [
+    "a sales recommendation and next steps"
+  ],
+  "prompts": [
+    "Use Lead magnets for a small team selling scheduling software to dental clinics. I can share an offer and anonymous account notes. Ask for missing facts. Draft only.",
+    "Apply Lead magnets to my brief and prepare a sales recommendation and next steps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Google Ads",
+    "Notion"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "coreyhaines31",
+  "source": {
+    "repository": "coreyhaines31/marketingskills",
+    "revision": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "path": "skills/lead-magnets/SKILL.md",
+    "license": "MIT"
+  }
+}

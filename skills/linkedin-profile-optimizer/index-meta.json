@@ -1,0 +1,27 @@
+{
+  "name": "LinkedIn profile optimizer",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Intermediate",
+  "description": "Audit and rewrite your LinkedIn profile to attract the right people.",
+  "inputs": [
+    "a LinkedIn audience, goal and sample copy"
+  ],
+  "outputs": [
+    "recommendations for LinkedIn with example text"
+  ],
+  "prompts": [
+    "Use LinkedIn profile optimizer for a local workshop launching online bookings. I can share a LinkedIn audience, goal and sample copy. Ask for missing facts. Draft only.",
+    "Apply LinkedIn profile optimizer to my brief and prepare recommendations for LinkedIn with example text. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "brianrwagner",
+  "source": {
+    "repository": "brianrwagner/ai-marketing-claude-code-skills",
+    "revision": "4925f84454348cb756d979d30239b0db967d239c",
+    "path": "linkedin-profile-optimizer/SKILL.md",
+    "license": "MIT"
+  }
+}

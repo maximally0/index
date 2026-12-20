@@ -1,0 +1,29 @@
+{
+  "name": "Brand messaging",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Advanced",
+  "description": "Build a brand's messaging hierarchy — taglines, value propositions, key messages, and proof points for each audience.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Brand messaging for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Brand messaging to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "arnabbagxd",
+  "source": {
+    "repository": "arnabbagxd/brand-building-skills",
+    "revision": "4a0a8b5b7a0f64bf0fc551978a18a591670a5223",
+    "path": "skills/brand-messaging/SKILL.md",
+    "license": "MIT"
+  }
+}

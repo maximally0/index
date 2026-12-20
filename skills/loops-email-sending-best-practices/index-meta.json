@@ -1,0 +1,31 @@
+{
+  "name": "Loops email sending best practices",
+  "category": "Lifecycle",
+  "subcategory": "Messaging",
+  "difficulty": "Advanced",
+  "description": "Review, audit, improve, or plan email sending best practices.",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use Loops email sending best practices for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply Loops email sending best practices to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "LOOPS_API_KEY",
+    "LOOPS_PASSWORD_RESET_ID",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "loops-so",
+  "source": {
+    "repository": "loops-so/skills",
+    "revision": "4f0aba09426da2edcf9dc8ccf21bfa86de557eda",
+    "path": "skills/loops-email-sending-best-practices/SKILL.md",
+    "license": "MIT"
+  }
+}

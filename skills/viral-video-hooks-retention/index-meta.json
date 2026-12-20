@@ -1,0 +1,27 @@
+{
+  "name": "Viral video hooks retention",
+  "category": "Writing",
+  "subcategory": "Video editing",
+  "difficulty": "Intermediate",
+  "description": "Master hook creation and audience retention for viral video success.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Viral video hooks retention for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Viral video hooks retention to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "josiahsiegel",
+  "source": {
+    "repository": "josiahsiegel/claude-plugin-marketplace",
+    "revision": "5a1b1123b9e50aa9a66a61005ca6fe012cc7442d",
+    "path": "plugins/viral-video-master/skills/viral-video-hooks-retention/SKILL.md",
+    "license": "MIT"
+  }
+}

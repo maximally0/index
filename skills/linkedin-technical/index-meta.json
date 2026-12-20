@@ -1,0 +1,30 @@
+{
+  "name": "LinkedIn technical",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Advanced",
+  "description": "Reach developers on LinkedIn, create technical content for B2B audiences, or understand when LinkedIn beats Twitter.",
+  "inputs": [
+    "a LinkedIn audience, goal and sample copy"
+  ],
+  "outputs": [
+    "recommendations for LinkedIn with example text"
+  ],
+  "prompts": [
+    "Use LinkedIn technical for a local workshop launching online bookings. I can share a LinkedIn audience, goal and sample copy. Ask for missing facts. Draft only.",
+    "Apply LinkedIn technical to my brief and prepare recommendations for LinkedIn with example text. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Stripe",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "jonathimer",
+  "source": {
+    "repository": "jonathimer/devmarketing-skills",
+    "revision": "500b44b53220292879223a807ce0d349aafe2537",
+    "path": "skills/linkedin-technical/SKILL.md",
+    "license": "MIT"
+  }
+}

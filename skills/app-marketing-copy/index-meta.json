@@ -1,0 +1,29 @@
+{
+  "name": "App marketing copy",
+  "category": "Search",
+  "subcategory": "App store discovery",
+  "difficulty": "Advanced",
+  "description": "Write marketing copy and App Store / Google Play listings (ASO keywords, titles, subtitles, short+long descriptions, feature bullets, release notes), plus screenshot caption sets and…",
+  "inputs": [
+    "App name, value and target app store"
+  ],
+  "outputs": [
+    "Listing copy with character limits"
+  ],
+  "prompts": [
+    "Use App marketing copy for a habit tracker for people working irregular shifts. I can share App name, value and target app store. Ask for missing facts. Draft only.",
+    "Apply App marketing copy to my brief and prepare Listing copy with character limits. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Python 3.11+"
+  ],
+  "cost": "Free local runtime",
+  "mode": "Scripts",
+  "author": "ckorhonen",
+  "source": {
+    "repository": "ckorhonen/claude-skills",
+    "revision": "68d57b8bad690a5fc26245d7bcd670bc535503be",
+    "path": "skills/app-marketing-copy/SKILL.md",
+    "license": "MIT"
+  }
+}

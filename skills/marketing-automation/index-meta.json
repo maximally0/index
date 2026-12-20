@@ -1,0 +1,32 @@
+{
+  "name": "Marketing automation",
+  "category": "Operations",
+  "subcategory": "Automation",
+  "difficulty": "Advanced",
+  "description": "Use this skill when setting up marketing automation in HubSpot, Marketo, email sequences, lead scoring, and workflows.",
+  "inputs": [
+    "a process and sample records with names removed"
+  ],
+  "outputs": [
+    "a workflow specification and failure checks"
+  ],
+  "prompts": [
+    "Use Marketing automation for a small team selling scheduling software to dental clinics. I can share a process and sample records with names removed. Ask for missing facts. Draft only.",
+    "Apply Marketing automation to my brief and prepare a workflow specification and failure checks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "HubSpot",
+    "Mailchimp",
+    "Salesforce",
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "manojbajaj95",
+  "source": {
+    "repository": "manojbajaj95/claude-gtm-plugin",
+    "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+    "path": "skills/marketing-automation/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "TikTok",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Advanced",
+  "description": "Publish organic TikTok content (videos, photos, carousels) through the TikTok-compliant consent card via the Hyper MCP.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use TikTok for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply TikTok to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "MCP connector",
+    "API access",
+    "CLI"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "hyperfx-ai",
+  "source": {
+    "repository": "hyperfx-ai/marketing-skills",
+    "revision": "c8c4f5d478b6778d4e89c5f2e2f449d81f09b006",
+    "path": "skills/tiktok/SKILL.md",
+    "license": "MIT"
+  }
+}

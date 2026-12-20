@@ -1,0 +1,29 @@
+{
+  "name": "Brand guidelines · getsentry",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Advanced",
+  "description": "Write copy following Sentry brand guidelines.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Brand guidelines · getsentry for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Brand guidelines · getsentry to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "getsentry",
+  "source": {
+    "repository": "getsentry/skills",
+    "revision": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+    "path": "skills/brand-guidelines/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Funnel architecture",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "difficulty": "Intermediate",
+  "description": "Design complete DTC sales funnel architecture — maps the full customer journey from ad to email follow-up with RMBC-aligned copy approach, conversion goals, and KPI targets per step.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Funnel architecture for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Funnel architecture to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "coleschaffer",
+  "source": {
+    "repository": "coleschaffer/copywritingskills-rmbc",
+    "revision": "7bb0f238fd3abd42a23cc597c966351f72a239b2",
+    "path": "skills/funnel-architecture/SKILL.md",
+    "license": "MIT"
+  }
+}

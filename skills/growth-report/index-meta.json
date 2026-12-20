@@ -1,0 +1,30 @@
+{
+  "name": "Growth report",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Advanced",
+  "description": "Generates a 3-month SEO performance HTML report for any domain using DataForSEO data.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Growth report for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Growth report to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "DataForSEO",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "infrasity-labs",
+  "source": {
+    "repository": "infrasity-labs/dev-gtm-claude-skills",
+    "revision": "a9fe6aa9de4c86a64d9d2a216b42bdba74c2aa30",
+    "path": "skills/growth-report/SKILL.md",
+    "license": "MIT"
+  }
+}

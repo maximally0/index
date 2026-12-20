@@ -1,0 +1,32 @@
+{
+  "name": "GEO technical",
+  "category": "Search",
+  "subcategory": "AI search",
+  "difficulty": "Advanced",
+  "description": "Technical SEO audit with GEO-specific checks — crawlability, indexability, security, performance, SSR, and AI crawler access",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use GEO technical for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply GEO technical to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Search Console",
+    "MCP connector",
+    "API access",
+    "Web access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "zubair-trabzada",
+  "source": {
+    "repository": "zubair-trabzada/geo-seo-claude",
+    "revision": "989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c",
+    "path": "skills/geo-technical/SKILL.md",
+    "license": "MIT"
+  }
+}

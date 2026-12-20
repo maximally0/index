@@ -1,0 +1,27 @@
+{
+  "name": "Growth engine",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Intermediate",
+  "description": "Motor de crescimento para produtos digitais -- growth hacking, SEO, ASO, viral loops, email marketing, CRM, referral programs e aquisicao organica.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Growth engine for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Growth engine to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "sickn33",
+  "source": {
+    "repository": "sickn33/antigravity-awesome-skills",
+    "revision": "8d8669e867541f05c3f4de63ccd7d3a15f497452",
+    "path": "skills/growth-engine/SKILL.md",
+    "license": "MIT"
+  }
+}

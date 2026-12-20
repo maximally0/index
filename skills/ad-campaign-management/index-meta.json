@@ -1,0 +1,30 @@
+{
+  "name": "Ad campaign management",
+  "category": "Paid media",
+  "subcategory": "Advertising",
+  "difficulty": "Advanced",
+  "description": "Use when creating, managing, or optimizing paid advertising campaigns across any platform.",
+  "inputs": [
+    "a campaign brief, spend limit and conversion goal"
+  ],
+  "outputs": [
+    "a media recommendation with checks before spending"
+  ],
+  "prompts": [
+    "Use Ad campaign management for a local workshop launching online bookings. I can share a campaign brief, spend limit and conversion goal. Ask for missing facts. Draft only.",
+    "Apply Ad campaign management to my brief and prepare a media recommendation with checks before spending. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Google Ads",
+    "Meta Ads"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "manojbajaj95",
+  "source": {
+    "repository": "manojbajaj95/claude-gtm-plugin",
+    "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+    "path": "skills/ad-campaign-management/SKILL.md",
+    "license": "MIT"
+  }
+}

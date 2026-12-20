@@ -1,0 +1,31 @@
+{
+  "name": "Email marketing",
+  "category": "Lifecycle",
+  "subcategory": "Messaging",
+  "difficulty": "Advanced",
+  "description": "Build and run a full email marketing channel — list building, deliverability, segmentation, newsletter strategy, campaign types, A/B testing, and email design.",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use Email marketing for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply Email marketing to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "HubSpot",
+    "Klaviyo",
+    "Mailchimp"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "arnabbagxd",
+  "source": {
+    "repository": "arnabbagxd/brand-building-skills",
+    "revision": "4a0a8b5b7a0f64bf0fc551978a18a591670a5223",
+    "path": "skills/email-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

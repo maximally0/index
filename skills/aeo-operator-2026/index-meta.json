@@ -1,0 +1,30 @@
+{
+  "name": "AEO operator 2026",
+  "category": "Search",
+  "subcategory": "AI search",
+  "difficulty": "Advanced",
+  "description": "Operate AEO as an evidence-driven system across demand, access, retrieval, citation, brand visibility, narrative, and business outcome.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use AEO operator 2026 for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply AEO operator 2026 to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Search Console",
+    "MCP connector"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "retieedra-profound",
+  "source": {
+    "repository": "retieedra-profound/skills-marketing-library",
+    "revision": "0c52eaafdf001ff5f82f3194615d056c12260e49",
+    "path": "profound/aeo-operator-2026/SKILL.md",
+    "license": "MIT"
+  }
+}

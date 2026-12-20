@@ -1,0 +1,27 @@
+{
+  "name": "Competitor landscape",
+  "category": "Research",
+  "subcategory": "Competition",
+  "difficulty": "Intermediate",
+  "description": "Use this skill to synthesize research on two or more competitors into feature and pricing comparisons, positioning, SWOT, moat analysis, and strategic recommendations.",
+  "inputs": [
+    "your offer, two alternatives and public evidence"
+  ],
+  "outputs": [
+    "a competitive comparison with evidence gaps"
+  ],
+  "prompts": [
+    "Use Competitor landscape for a small team selling scheduling software to dental clinics. I can share your offer, two alternatives and public evidence. Ask for missing facts. Draft only.",
+    "Apply Competitor landscape to my brief and prepare a competitive comparison with evidence gaps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "superamped",
+  "source": {
+    "repository": "superamped/ai-marketing-skills",
+    "revision": "5d01d5428862c4d2c2ffb86338088886c6b0f97f",
+    "path": "skills/research/competitor-landscape/SKILL.md",
+    "license": "MIT"
+  }
+}

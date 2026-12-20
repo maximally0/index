@@ -1,0 +1,27 @@
+{
+  "name": "Metadata optimization",
+  "category": "Search",
+  "subcategory": "Technical SEO",
+  "difficulty": "Intermediate",
+  "description": "Optimize App Store metadata — title, subtitle, keyword field, or description.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use Metadata optimization for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply Metadata optimization to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "eronred",
+  "source": {
+    "repository": "eronred/aso-skills",
+    "revision": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+    "path": "plugin/skills/metadata-optimization/SKILL.md",
+    "license": "MIT"
+  }
+}

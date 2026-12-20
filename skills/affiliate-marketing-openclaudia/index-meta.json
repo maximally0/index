@@ -1,0 +1,29 @@
+{
+  "name": "Affiliate marketing · openclaudia",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Advanced",
+  "description": "Build and manage an affiliate marketing program.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Affiliate marketing · openclaudia for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Affiliate marketing · openclaudia to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Stripe"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "openclaudia",
+  "source": {
+    "repository": "openclaudia/openclaudia-skills",
+    "revision": "673e282fedfd03a644c3ee57c7fa3e64be270d18",
+    "path": "skills/affiliate-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

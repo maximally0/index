@@ -1,0 +1,21 @@
+{
+  "name": "Write a welcome email",
+  "category": "Lifecycle",
+  "subcategory": "Onboarding",
+  "difficulty": "Beginner",
+  "description": "Help someone reach their first useful result after signup.",
+  "inputs": [
+    "what they joined, next action and common obstacle"
+  ],
+  "outputs": [
+    "a subject line, welcome note and fallback"
+  ],
+  "prompts": [
+    "Students booked a Saturday bread class. Ask them to bring a bowl or borrow one at the studio. Write the welcome note.",
+    "Use my own example instead. Ask for what they joined, next action and common obstacle and help me produce a subject line, welcome note and fallback."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

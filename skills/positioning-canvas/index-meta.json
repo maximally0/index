@@ -1,0 +1,27 @@
+{
+  "name": "Positioning canvas",
+  "category": "Brand",
+  "subcategory": "Positioning",
+  "difficulty": "Intermediate",
+  "description": "Use when asked to \"position my product\", \"positioning canvas\", \"differentiate from competitors\", \"figure out our category\", \"repositioning\", or \"why customers should pick us\".",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Positioning canvas for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Positioning canvas to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "pmprompt",
+  "source": {
+    "repository": "pmprompt/claude-plugin-product-management",
+    "revision": "9b9a4929de8ce23617719402b43fe3e75be23c02",
+    "path": "skills/positioning-canvas/SKILL.md",
+    "license": "MIT"
+  }
+}

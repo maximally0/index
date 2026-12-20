@@ -1,0 +1,27 @@
+{
+  "name": "Personal brand",
+  "category": "Research",
+  "subcategory": "Customer evidence",
+  "difficulty": "Intermediate",
+  "description": "Build a personal brand strategy for founders, executives, creators, and consultants.",
+  "inputs": [
+    "a market question and anonymised evidence"
+  ],
+  "outputs": [
+    "a synthesis with evidence gaps"
+  ],
+  "prompts": [
+    "Use Personal brand for a small team selling scheduling software to dental clinics. I can share a market question and anonymised evidence. Ask for missing facts. Draft only.",
+    "Apply Personal brand to my brief and prepare a synthesis with evidence gaps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "arnabbagxd",
+  "source": {
+    "repository": "arnabbagxd/brand-building-skills",
+    "revision": "4a0a8b5b7a0f64bf0fc551978a18a591670a5223",
+    "path": "skills/personal-brand/SKILL.md",
+    "license": "MIT"
+  }
+}

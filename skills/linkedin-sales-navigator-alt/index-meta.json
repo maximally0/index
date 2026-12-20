@@ -1,0 +1,27 @@
+{
+  "name": "LinkedIn sales navigator alt",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Intermediate",
+  "description": "Build targeted prospect lists by analyzing LinkedIn profiles, extracting job titles, companies, locations, and recent activity.",
+  "inputs": [
+    "a LinkedIn audience, goal and sample copy"
+  ],
+  "outputs": [
+    "recommendations for LinkedIn with example text"
+  ],
+  "prompts": [
+    "Use LinkedIn sales navigator alt for a local workshop launching online bookings. I can share a LinkedIn audience, goal and sample copy. Ask for missing facts. Draft only.",
+    "Apply LinkedIn sales navigator alt to my brief and prepare recommendations for LinkedIn with example text. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "onewave-ai",
+  "source": {
+    "repository": "onewave-ai/claude-skills",
+    "revision": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+    "path": "linkedin-sales-navigator-alt/SKILL.md",
+    "license": "MIT"
+  }
+}

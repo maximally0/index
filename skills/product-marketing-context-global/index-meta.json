@@ -1,0 +1,27 @@
+{
+  "name": "Product marketing context global",
+  "category": "Strategy",
+  "subcategory": "Go to market",
+  "difficulty": "Intermediate",
+  "description": "Use when starting work on a new product, client, or market — this skill creates the file .agents/product-marketing-context-global.md that 60+ other global skills read before they write…",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Product marketing context global for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Product marketing context global to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "minhnv0807",
+  "source": {
+    "repository": "minhnv0807/fullstack-mkt-skills",
+    "revision": "4ef06ff9aa8bf5b6d065da9547e486991acab54d",
+    "path": "skills/en/product-marketing-context-global/SKILL.md",
+    "license": "MIT"
+  }
+}

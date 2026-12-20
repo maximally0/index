@@ -1,0 +1,29 @@
+{
+  "name": "GEO compare",
+  "category": "Search",
+  "subcategory": "AI search",
+  "difficulty": "Advanced",
+  "description": "Monthly delta tracking and progress reporting for GEO clients.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use GEO compare for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply GEO compare to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Web access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "zubair-trabzada",
+  "source": {
+    "repository": "zubair-trabzada/geo-seo-claude",
+    "revision": "989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c",
+    "path": "skills/geo-compare/SKILL.md",
+    "license": "MIT"
+  }
+}

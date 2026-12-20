@@ -1,0 +1,34 @@
+{
+  "name": "Programmatic SEO",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Advanced",
+  "description": "Create SEO-optimized pages at scale using programmatic/template-based approaches.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use Programmatic SEO for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply Programmatic SEO to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Notion",
+    "Salesforce",
+    "Search Console",
+    "Slack",
+    "Zapier",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "openclaudia",
+  "source": {
+    "repository": "openclaudia/openclaudia-skills",
+    "revision": "673e282fedfd03a644c3ee57c7fa3e64be270d18",
+    "path": "skills/programmatic-seo/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Analytics dashboard",
+  "category": "Analytics",
+  "subcategory": "Measurement",
+  "difficulty": "Advanced",
+  "description": "Turn a LinkedIn Analytics export into an interactive dark-themed React dashboard plus a written strategic analysis with 5 data-backed content recommendations.",
+  "inputs": [
+    "a metric definition and dated sample data"
+  ],
+  "outputs": [
+    "a breakdown with limitations and next checks"
+  ],
+  "prompts": [
+    "Use Analytics dashboard for a local workshop launching online bookings. I can share a metric definition and dated sample data. Ask for missing facts. Draft only.",
+    "Apply Analytics dashboard to my brief and prepare a breakdown with limitations and next checks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "charlie947",
+  "source": {
+    "repository": "charlie947/social-media-skills",
+    "revision": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b",
+    "path": "skills/analytics-dashboard/SKILL.md",
+    "license": "MIT"
+  }
+}

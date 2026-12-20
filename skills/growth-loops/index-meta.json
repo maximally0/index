@@ -1,0 +1,30 @@
+{
+  "name": "Growth loops",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Advanced",
+  "description": "Identify growth loops (flywheels) for sustainable traction.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "A growth loops analysis including:"
+  ],
+  "prompts": [
+    "Use Growth loops for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Growth loops to my brief and prepare A growth loops analysis including:. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Notion",
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "phuryn",
+  "source": {
+    "repository": "phuryn/pm-skills",
+    "revision": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "path": "pm-go-to-market/skills/growth-loops/SKILL.md",
+    "license": "MIT"
+  }
+}

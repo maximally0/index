@@ -1,0 +1,29 @@
+{
+  "name": "Competitor keyword analysis",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Advanced",
+  "description": "Use this skill to map a competitor's organic search footprint with Keywords Everywhere ranking keywords, traffic estimates, and content-theme clusters.",
+  "inputs": [
+    "seed keywords, locale and target customers"
+  ],
+  "outputs": [
+    "a keyword shortlist with search intent"
+  ],
+  "prompts": [
+    "Use Competitor keyword analysis for a local workshop launching online bookings. I can share seed keywords, locale and target customers. Ask for missing facts. Draft only.",
+    "Apply Competitor keyword analysis to my brief and prepare a keyword shortlist with search intent. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "MCP connector"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "superamped",
+  "source": {
+    "repository": "superamped/ai-marketing-skills",
+    "revision": "5d01d5428862c4d2c2ffb86338088886c6b0f97f",
+    "path": "skills/research/competitor-keyword-analysis/SKILL.md",
+    "license": "MIT"
+  }
+}

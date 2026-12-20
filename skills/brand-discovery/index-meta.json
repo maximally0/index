@@ -1,0 +1,27 @@
+{
+  "name": "Brand discovery",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Intermediate",
+  "description": "Run a structured, resumable multi-session brand identity interview across 8 modules (purpose, positioning, audience, personality, voice, narrative, founder tension) using laddering, 5…",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Brand discovery for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Brand discovery to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "affaan-m",
+  "source": {
+    "repository": "affaan-m/ecc",
+    "revision": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
+    "path": "skills/brand-discovery/SKILL.md",
+    "license": "MIT"
+  }
+}

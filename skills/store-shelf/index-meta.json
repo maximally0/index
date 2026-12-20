@@ -1,0 +1,21 @@
+{
+  "name": "Improve a product page",
+  "category": "Commerce",
+  "subcategory": "Merchandising",
+  "difficulty": "Intermediate",
+  "description": "Give shoppers enough information to choose the right variant.",
+  "inputs": [
+    "product specs, variants, shipping, returns and buyer questions"
+  ],
+  "outputs": [
+    "a product page rewrite and missing information list"
+  ],
+  "prompts": [
+    "We sell 500g and 1kg flour bags. Delivery takes two days. Shoppers ask how many loaves each makes. We use 250g per loaf.",
+    "Use my own example instead. Ask for product specs, variants, shipping, returns and buyer questions and help me produce a product page rewrite and missing information list."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Biz brand positioning",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Intermediate",
+  "description": "Develop brand positioning strategy including positioning statements, perceptual maps, and brand personality/archetype analysis.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Biz brand positioning for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Biz brand positioning to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "asgard-ai-platform",
+  "source": {
+    "repository": "asgard-ai-platform/skills",
+    "revision": "4e7f4f8e389847757a5a4236c2f1ed9813359179",
+    "path": "biz-brand-positioning/SKILL.md",
+    "license": "MIT"
+  }
+}

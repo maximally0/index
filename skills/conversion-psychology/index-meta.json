@@ -1,0 +1,27 @@
+{
+  "name": "Conversion psychology",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "difficulty": "Intermediate",
+  "description": "Use when optimizing sponsored or affiliate video scripts to convert, diagnosing why content is not driving action, or choosing which persuasion lever fits an offer.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Conversion psychology for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Conversion psychology to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "mike-coulbourn",
+  "source": {
+    "repository": "mike-coulbourn/claude-vibes",
+    "revision": "1f8b5083ab2406d71b16fbc06e80c21f4b1f1235",
+    "path": "plugins/vibes/skills/conversion-psychology/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Competitor positioning",
+  "category": "Research",
+  "subcategory": "Competition",
+  "difficulty": "Advanced",
+  "description": "Tracks how competitors position themselves online — scrapes homepages, features, pricing, and blogs to extract messaging, value props, CTAs, and pricing models.",
+  "inputs": [
+    "your offer, two alternatives and public evidence"
+  ],
+  "outputs": [
+    "a competitive comparison with evidence gaps"
+  ],
+  "prompts": [
+    "Use Competitor positioning for a small team selling scheduling software to dental clinics. I can share your offer, two alternatives and public evidence. Ask for missing facts. Draft only.",
+    "Apply Competitor positioning to my brief and prepare a competitive comparison with evidence gaps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Notion",
+    "MCP connector",
+    "API access",
+    "CLI"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "nimbleway",
+  "source": {
+    "repository": "nimbleway/agent-skills",
+    "revision": "d7b750a4877dca4717fdcfaf1b5dce59cec9e8c7",
+    "path": "skills/competitor-positioning/SKILL.md",
+    "license": "MIT"
+  }
+}

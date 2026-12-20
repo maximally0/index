@@ -1,0 +1,27 @@
+{
+  "name": "SEO AEO internal linking",
+  "category": "Search",
+  "subcategory": "AI search",
+  "difficulty": "Intermediate",
+  "description": "Maps internal link opportunities between pages with relevant anchor text, placement instructions, orphan-page detection, and cannibalisation checks.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use SEO AEO internal linking for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply SEO AEO internal linking to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "sickn33",
+  "source": {
+    "repository": "sickn33/agentic-awesome-skills",
+    "revision": "8d8669e867541f05c3f4de63ccd7d3a15f497452",
+    "path": "plugins/agentic-awesome-skills/skills/seo-aeo-internal-linking/SKILL.md",
+    "license": "MIT"
+  }
+}

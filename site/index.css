@@ -1,0 +1,86 @@
+body[data-page=index] .trail{display:none}
+.ix{font-size:18px;overflow-wrap:anywhere}
+.ixhero,.ix .split{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:4%}
+.ixhero{padding:42px 0 68px;gap:0;grid-template-columns:54% 46%}
+.ixhero h1{font-size:clamp(50px,6.7vw,94px);line-height:1.01}
+.ixhero h1 em{white-space:nowrap}
+.ixhero p{max-width:480px;margin-top:25px;font-size:clamp(18px,1.55vw,22px);line-height:1.43}
+.ixhero img{width:100%}
+.ixnav{border-block:1px solid var(--line);background:#f6f3e9}
+.ixnav .wrap,.ix .status,.ixlinks{display:flex;gap:clamp(12px,3vw,48px);align-items:center;flex-wrap:wrap}
+.ixnav a{font-size:16px;padding:20px 0;font-weight:550}
+.ixnav a:last-child{margin-left:auto;color:var(--link)}
+.ixnav a:hover,.ix button:hover:not(.primary),.ix summary:hover{color:var(--link)}
+.ixsection{padding-block:clamp(62px,7vw,108px)}
+.ix h2{font-size:clamp(50px,5.2vw,80px);margin-bottom:24px}
+.ix .split{gap:9%;grid-template-columns:1fr 1fr}
+.ix ol{margin-top:22px;font-size:16px;padding-left:22px}
+.ix li::marker{color:var(--link);font-weight:600}
+.ix .sample{background:white;border:1px solid var(--line);padding:clamp(21px,3vw,44px);box-shadow:5px 6px 0 #e5edfb,6px 7px 0 #acbfdc;transform:rotate(-.45deg)}
+.ix label,.ix small{display:block;font-size:15px;font-weight:550}
+.ix small{font:12px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--link);margin:22px 0 8px}
+.ix select,.ix input,.ix textarea{border:1px solid #9daabc;background:white;width:100%;padding:11px;border-radius:7px;font-size:16px;margin-top:6px;min-height:50px;line-height:1.45;font-weight:400}
+.ix textarea{resize:vertical;font-size:15px}
+.ix .sample p,.ix dialog p,.ix details p{font-size:17px}
+.ix .sample .btn,.ix dialog .btn,#more{margin-top:22px}
+.ix summary{cursor:pointer;font-size:16px;font-weight:550;padding-block:14px}
+.ixlead{max-width:670px}
+.ixlinks{gap:10px;margin-top:20px}
+.ixlinks a,.ix .minor{color:var(--link);font-size:15px;border:1px solid #acbfdc;padding:8px 14px;border-radius:24px;text-decoration:none;display:inline-block}
+.ixlinks a:hover,.ix .minor:hover{background:white;border-color:var(--link)}
+.ixfilters{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:14px;margin-top:34px}
+.ix .status{justify-content:space-between;font-size:15px;padding-block:24px 15px}
+.ix .status button{color:var(--link);text-decoration:underline;text-underline-offset:4px}
+.ixrow,.packlist a{display:grid;align-items:center;grid-template-columns:1.15fr 2fr .8fr 20px;gap:4%;text-decoration:none;padding:24px 4px;border-top:1px solid #b6c6db;font-size:16px}
+.ixrow b,.packlist b{font-size:21px;font-weight:520;letter-spacing:-.02em;line-height:1.25}
+.ixrow span{color:#38485e}
+.ixrow span:nth-last-child(2){font-size:14px}
+.ixrow:hover b,.packlist a:hover b,.ixrow strong,.packlist strong{color:var(--link)}
+.ixrow strong,.packlist strong{font-size:22px;font-weight:400}
+.packlist{display:grid;grid-template-columns:1fr 1fr;column-gap:5%;margin-top:38px}
+.packlist a{grid-template-columns:28px 1fr 24px;padding:18px 0;border-color:var(--line)}
+.packlist span{font:13px var(--mono);color:var(--link)}
+.ixinstall,.ixend{background:#f3f2e9}
+.ixinstall .inline,#learn>.inline{margin-top:26px;color:var(--link)}
+.ixinstall details,#stages details{border-top:1px solid #b8bebf;padding:5px 0 10px}
+.ixinstall summary,#stages summary{font-size:21px;font-weight:500}
+.ix .command{display:flex;align-items:center;gap:15px;padding:13px 18px;border-radius:6px;color:white;background:var(--navy);margin:14px 0;justify-content:space-between}
+.ix code{font:14px/1.6 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+.ix .command button{flex:none;padding:8px;background:white;border-radius:30px;font-size:14px;color:var(--link);min-width:62px;text-align:center}
+.ix details a{color:var(--link);display:inline-block;margin:10px 0}
+#stages p{max-width:790px}
+.ix dialog{position:fixed;width:min(650px,95%);max-height:90dvh;color:var(--ink);background:var(--paper);border:0;border-radius:14px;padding:0;overscroll-behavior:contain}
+.ix dialog::backdrop{background:#061d40a6}
+body:has(#preview[open]){overflow:hidden}
+#detail{padding:5px clamp(20px,4vw,44px) 45px}
+.ix dialog h2{font-size:clamp(40px,4vw,58px)}
+.ix .dismiss{position:sticky;top:12px;float:right;border-radius:50%;margin:12px;background:var(--navy);color:white!important;font-size:28px;text-align:center;width:44px;height:44px;z-index:2}
+.ix dialog .inline{color:var(--link);margin-top:16px}
+.ix dialog ol{margin-top:12px}
+#toast:not(:empty){position:fixed;bottom:18px;left:50%;transform:translateX(-50%);padding:12px 22px;background:var(--navy);color:white;border-radius:13px;z-index:10;font-size:15px;width:max-content;max-width:90vw}
+@media(max-width:900px){
+ .ix .split{gap:6%}.ixfilters{grid-template-columns:1fr 1fr}
+ .ixhero .btn{padding:11px 15px;font-size:14px}.ixhero .actions{gap:9px}
+}
+@media(max-width:760px){
+ .ixhero,.ix .split,.packlist{grid-template-columns:1fr;gap:0}
+ .ixhero{padding:30px 0 20px;text-align:center}
+ .ixhero h1{font-size:clamp(42px,12vw,78px)}
+ .ixhero .eyebrow,.ixhero .actions{justify-content:center}
+ .ixhero p{margin:18px auto 0;font-size:17px}
+ .ixhero img{max-width:390px;margin:20px auto 0;width:84%}
+ .ixnav .wrap{gap:5px 15px;justify-content:center;padding:10px 0}
+ .ixnav a{padding:5px 0;font-size:14px}.ixnav a:last-child{margin:0}.ixnav svg{display:none}
+ .ix .split{gap:32px}
+ .ixrow{grid-template-columns:1fr 22px;gap:9px;padding:19px 0}
+ .ixrow span{grid-column:1}.ixrow strong{grid-area:1/2}
+ .ixrow span br{display:none}.ixrow span br:after{content:" "}
+ .ix select{padding:10px 5px}.ixfilters{gap:12px}
+ .ixfilters label{min-width:0}
+ .ix .sample{transform:none}
+ .ix h2{font-size:48px}
+ .ixlinks{gap:7px}.ixlinks a{padding:7px 11px;font-size:14px}
+ .packlist a{gap:10px}.packlist b{font-size:19px}
+}
+@media(max-width:370px){.ixhero h1{font-size:11.6vw}.ixhero .btn{padding:10px;font-size:13px}.ixnav .wrap{gap:4px 10px}}
+

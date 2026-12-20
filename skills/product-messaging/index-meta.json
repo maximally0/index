@@ -1,0 +1,27 @@
+{
+  "name": "Product messaging",
+  "category": "Brand",
+  "subcategory": "Positioning",
+  "difficulty": "Intermediate",
+  "description": "Creates complete messaging frameworks for products.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Product messaging for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Product messaging to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "realjaymes",
+  "source": {
+    "repository": "realjaymes/marketingagentskills",
+    "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+    "path": "skills/product-messaging/SKILL.md",
+    "license": "MIT"
+  }
+}

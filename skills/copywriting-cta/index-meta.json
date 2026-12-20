@@ -1,0 +1,29 @@
+{
+  "name": "Copywriting cta",
+  "category": "Writing",
+  "subcategory": "Copy",
+  "difficulty": "Advanced",
+  "description": "Designs end-of-article CTAs — copy, layout, placement, A/B test plan, accessibility — for blog posts, newsletters, and essays.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Copywriting cta for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Copywriting cta to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "samber",
+  "source": {
+    "repository": "samber/cc-skills",
+    "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+    "path": "skills/copywriting-cta/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Design an agent workflow",
+  "category": "Operations",
+  "subcategory": "Orchestration",
+  "difficulty": "Expert",
+  "description": "Connect research, drafting and review with explicit approval points.",
+  "inputs": [
+    "objective, allowed data, tool permissions and limits"
+  ],
+  "outputs": [
+    "a dependency graph, handoff schema and dry run"
+  ],
+  "prompts": [
+    "Plan a weekly workflow that turns approved sales notes into a draft newsletter. No external actions. Budget five tool calls.",
+    "Use my own example instead. Ask for objective, allowed data, tool permissions and limits and help me produce a dependency graph, handoff schema and dry run."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

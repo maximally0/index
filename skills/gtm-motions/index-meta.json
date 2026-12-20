@@ -1,0 +1,38 @@
+{
+  "name": "GTM motions",
+  "category": "Strategy",
+  "subcategory": "Go to market",
+  "difficulty": "Advanced",
+  "description": "Identify the best GTM motions and tools across 7 motion types: Inbound, Outbound, Paid Digital, Community, Partners, ABM, and PLG.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "A comprehensive GTM motions analysis including:"
+  ],
+  "prompts": [
+    "Use GTM motions for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply GTM motions to my brief and prepare A comprehensive GTM motions analysis including:. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Apollo",
+    "Clay",
+    "Google Ads",
+    "HubSpot",
+    "LinkedIn Ads",
+    "Meta Ads",
+    "PostHog",
+    "Shopify",
+    "Slack",
+    "Stripe"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "phuryn",
+  "source": {
+    "repository": "phuryn/pm-skills",
+    "revision": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "path": "pm-go-to-market/skills/gtm-motions/SKILL.md",
+    "license": "MIT"
+  }
+}

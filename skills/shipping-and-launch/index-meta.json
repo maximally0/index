@@ -1,0 +1,29 @@
+{
+  "name": "Shipping and launch",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Advanced",
+  "description": "Prepares production launches.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Shipping and launch for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Shipping and launch to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "addyosmani",
+  "source": {
+    "repository": "addyosmani/agent-skills",
+    "revision": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "path": "skills/shipping-and-launch/SKILL.md",
+    "license": "MIT"
+  }
+}

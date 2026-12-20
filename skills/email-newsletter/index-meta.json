@@ -1,0 +1,29 @@
+{
+  "name": "Email newsletter",
+  "category": "Writing",
+  "subcategory": "Newsletters",
+  "difficulty": "Advanced",
+  "description": "Drafts and designs a complete HTML email newsletter from a topic or content brief.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Email newsletter for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Email newsletter to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Mailchimp"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "varnan-tech",
+  "source": {
+    "repository": "varnan-tech/opendirectory",
+    "revision": "caac7cda5621e289591e4e74b400e66ac72ad25b",
+    "path": "skills/email-newsletter/SKILL.md",
+    "license": "MIT"
+  }
+}

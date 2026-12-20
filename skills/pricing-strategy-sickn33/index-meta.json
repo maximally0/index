@@ -1,0 +1,27 @@
+{
+  "name": "Pricing strategy · sickn33",
+  "category": "Strategy",
+  "subcategory": "Pricing",
+  "difficulty": "Intermediate",
+  "description": "Design pricing, packaging, and monetization strategies based on value, customer willingness to pay, and growth objectives.",
+  "inputs": [
+    "your offer, margins, buyer segments and prices"
+  ],
+  "outputs": [
+    "pricing options with risks"
+  ],
+  "prompts": [
+    "Use Pricing strategy · sickn33 for a small team selling scheduling software to dental clinics. I can share your offer, margins, buyer segments and prices. Ask for missing facts. Draft only.",
+    "Apply Pricing strategy · sickn33 to my brief and prepare pricing options with risks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "sickn33",
+  "source": {
+    "repository": "sickn33/agentic-awesome-skills",
+    "revision": "8d8669e867541f05c3f4de63ccd7d3a15f497452",
+    "path": "skills/pricing-strategy/SKILL.md",
+    "license": "MIT"
+  }
+}

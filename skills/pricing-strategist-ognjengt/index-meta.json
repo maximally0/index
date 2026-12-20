@@ -1,0 +1,29 @@
+{
+  "name": "Pricing strategist · ognjengt",
+  "category": "Strategy",
+  "subcategory": "Pricing",
+  "difficulty": "Advanced",
+  "description": "Builds comprehensive pricing strategies by reading business context and asking targeted questions interactively.",
+  "inputs": [
+    "your offer, margins, buyer segments and prices"
+  ],
+  "outputs": [
+    "pricing options with risks"
+  ],
+  "prompts": [
+    "Use Pricing strategist · ognjengt for a small team selling scheduling software to dental clinics. I can share your offer, margins, buyer segments and prices. Ask for missing facts. Draft only.",
+    "Apply Pricing strategist · ognjengt to my brief and prepare pricing options with risks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "ognjengt",
+  "source": {
+    "repository": "ognjengt/founder-skills",
+    "revision": "a45931cad934dc6243a68f905485467935a4ad9a",
+    "path": "skills/pricing-strategist/SKILL.md",
+    "license": "MIT"
+  }
+}

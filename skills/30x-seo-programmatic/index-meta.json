@@ -1,0 +1,30 @@
+{
+  "name": "30x SEO programmatic",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Advanced",
+  "description": "Programmatic SEO planning and analysis for pages generated at scale from data sources.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use 30x SEO programmatic for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply 30x SEO programmatic to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Search Console",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "norahe0304-art",
+  "source": {
+    "repository": "norahe0304-art/30x-seo",
+    "revision": "bb60a061b3cad68157991ac6427dea41c3be0371",
+    "path": "skills/30x-seo-programmatic/SKILL.md",
+    "license": "MIT"
+  }
+}

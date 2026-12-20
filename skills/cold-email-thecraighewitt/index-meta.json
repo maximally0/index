@@ -1,0 +1,27 @@
+{
+  "name": "Cold email · thecraighewitt",
+  "category": "Sales",
+  "subcategory": "Prospecting",
+  "difficulty": "Advanced",
+  "description": "Write cold outbound emails, craft prospecting email copy, build follow-up sequences, or fix emails that aren't getting replies.",
+  "inputs": [
+    "a verified business signal and a relevant offer"
+  ],
+  "outputs": [
+    "a draft and a relevance check"
+  ],
+  "prompts": [
+    "Use Cold email · thecraighewitt for a small team selling scheduling software to dental clinics. I can share a verified business signal and a relevant offer. Ask for missing facts. Draft only.",
+    "Apply Cold email · thecraighewitt to my brief and prepare a draft and a relevance check. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "thecraighewitt",
+  "source": {
+    "repository": "thecraighewitt/sales-skills",
+    "revision": "75cdb8c856876986a937d4bc2c9697ea13643b8c",
+    "path": "skills/cold-email/SKILL.md",
+    "license": "MIT"
+  }
+}

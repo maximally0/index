@@ -1,0 +1,31 @@
+{
+  "name": "Generate ui from brand",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Advanced",
+  "description": "Pipeline from a URL or DESIGN.md to tokens, decisions and a UI spec.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Generate ui from brand for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Generate ui from brand to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "MCP connector",
+    "CLI",
+    "Node.js and Dembrandt"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "dembrandt",
+  "source": {
+    "repository": "dembrandt/dembrandt-skills",
+    "revision": "28a409aedbcc02eb0aed4931d4bee0004fd3560d",
+    "path": "skills/generate-ui-from-brand/SKILL.md",
+    "license": "MIT"
+  }
+}

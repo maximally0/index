@@ -1,0 +1,32 @@
+{
+  "name": "Lead generation with Exa",
+  "category": "Sales",
+  "subcategory": "Prospecting",
+  "difficulty": "Advanced",
+  "description": "Generate enriched lead lists using Exa Agent.",
+  "inputs": [
+    "Target customer criteria and geography"
+  ],
+  "outputs": [
+    "A CSV of candidate companies, signals and scores"
+  ],
+  "prompts": [
+    "Use Lead generation with Exa for a small team selling scheduling software to dental clinics. I can share Target customer criteria and geography. Ask for missing facts. Draft only.",
+    "Apply Lead generation with Exa to my brief and prepare A CSV of candidate companies, signals and scores. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "MCP connector",
+    "API access",
+    "Web access",
+    "Exa Agent account and key"
+  ],
+  "cost": "Provider usage may be billed",
+  "mode": "Check tools",
+  "author": "exa-labs",
+  "source": {
+    "repository": "exa-labs/agent-skills",
+    "revision": "0b6a56fc341be13f2f90949f27517eceae661319",
+    "path": "skills/lead-generation/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Influencer marketplace integration",
+  "category": "Commerce",
+  "subcategory": "Retail",
+  "difficulty": "Advanced",
+  "description": "Connect to influencer networks to discover creators, manage campaign briefs, track deliverables, and measure ROI across Instagram, TikTok, and YouTube",
+  "inputs": [
+    "a product, store and sales context"
+  ],
+  "outputs": [
+    "store recommendations and next steps"
+  ],
+  "prompts": [
+    "Use Influencer marketplace integration for an online store launching a refillable water bottle. I can share a product, store and sales context. Ask for missing facts. Draft only.",
+    "Apply Influencer marketplace integration to my brief and prepare store recommendations and next steps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Shopify",
+    "Stripe"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "finsilabs",
+  "source": {
+    "repository": "finsilabs/awesome-ecommerce-skills",
+    "revision": "fa38550a7fa27626246146dd856a5c4775fb3254",
+    "path": "skills/marketing-growth/influencer-marketplace-integration/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Lead scoring model",
+  "category": "Operations",
+  "subcategory": "Revenue operations",
+  "difficulty": "Intermediate",
+  "description": "Builds a custom lead scoring model for a business.",
+  "inputs": [
+    "a process and sample records with names removed"
+  ],
+  "outputs": [
+    "a workflow specification and failure checks"
+  ],
+  "prompts": [
+    "Use Lead scoring model for a small team selling scheduling software to dental clinics. I can share a process and sample records with names removed. Ask for missing facts. Draft only.",
+    "Apply Lead scoring model to my brief and prepare a workflow specification and failure checks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "onewave-ai",
+  "source": {
+    "repository": "onewave-ai/claude-skills",
+    "revision": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+    "path": "lead-scoring-model/SKILL.md",
+    "license": "MIT"
+  }
+}

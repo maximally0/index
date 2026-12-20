@@ -1,0 +1,27 @@
+{
+  "name": "Retention optimization",
+  "category": "Lifecycle",
+  "subcategory": "Retention",
+  "difficulty": "Intermediate",
+  "description": "Reduce churn, improve user engagement, or increase lifetime value.",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use Retention optimization for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply Retention optimization to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "eronred",
+  "source": {
+    "repository": "eronred/aso-skills",
+    "revision": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+    "path": "plugin/skills/retention-optimization/SKILL.md",
+    "license": "MIT"
+  }
+}

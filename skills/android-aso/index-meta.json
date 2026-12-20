@@ -1,0 +1,29 @@
+{
+  "name": "Android ASO",
+  "category": "Search",
+  "subcategory": "App store discovery",
+  "difficulty": "Advanced",
+  "description": "Optimize your Google Play Store listing — title, short description, full description, keywords, ratings, or Play Store-specific features.",
+  "inputs": [
+    "an app listing, target store and locale"
+  ],
+  "outputs": [
+    "a store listing review and suggested tests"
+  ],
+  "prompts": [
+    "Use Android ASO for a habit tracker for people working irregular shifts. I can share an app listing, target store and locale. Ask for missing facts. Draft only.",
+    "Apply Android ASO to my brief and prepare a store listing review and suggested tests. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "eronred",
+  "source": {
+    "repository": "eronred/aso-skills",
+    "revision": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+    "path": "plugin/skills/android-aso/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Marketing",
+  "category": "Strategy",
+  "subcategory": "Go to market",
+  "difficulty": "Intermediate",
+  "description": "Plan fal marketing asset matrices, hooks and channel variants.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Marketing for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Marketing to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "fal-ai-community",
+  "source": {
+    "repository": "fal-ai-community/skills",
+    "revision": "d002845b98ab6c19757cab9d73f5865407baa940",
+    "path": "skills/marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

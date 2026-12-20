@@ -1,0 +1,29 @@
+{
+  "name": "Amazon brand analytics",
+  "category": "Commerce",
+  "subcategory": "Marketplaces",
+  "difficulty": "Advanced",
+  "description": "Amazon Brand Analytics interpretation and strategic insights for Brand Registry owners.",
+  "inputs": [
+    "a metric definition and dated sample data"
+  ],
+  "outputs": [
+    "a breakdown with limitations and next checks"
+  ],
+  "prompts": [
+    "Use Amazon brand analytics for an online store launching a refillable water bottle. I can share a metric definition and dated sample data. Ask for missing facts. Draft only.",
+    "Apply Amazon brand analytics to my brief and prepare a breakdown with limitations and next checks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Amazon Brand Registry data"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "nexscope-ai",
+  "source": {
+    "repository": "nexscope-ai/amazon-skills",
+    "revision": "2bcb8cb019cfac6a1e420b11f86209df5ea47686",
+    "path": "amazon-brand-analytics/SKILL.md",
+    "license": "MIT"
+  }
+}

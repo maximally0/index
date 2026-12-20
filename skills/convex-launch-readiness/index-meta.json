@@ -1,0 +1,27 @@
+{
+  "name": "Convex launch readiness",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Intermediate",
+  "description": "Run every Convex audit (authz, reviewer, advisor, insights) into one scored, deduped readiness report with an ordered fix plan — Lighthouse for your backend.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Convex launch readiness for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Convex launch readiness to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "get-convex",
+  "source": {
+    "repository": "get-convex/agent-skills",
+    "revision": "d06f2e4ec07e4db6369b23977b979fcbc16eba62",
+    "path": "skills/convex-launch-readiness/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Programmatic SEO · thatrebeccarae",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Advanced",
+  "description": "Template-based page generation at scale for SEO.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use Programmatic SEO · thatrebeccarae for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply Programmatic SEO · thatrebeccarae to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Search Console",
+    "Zapier"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "thatrebeccarae",
+  "source": {
+    "repository": "thatrebeccarae/claude-marketing",
+    "revision": "eda04b5b19f3631df1660345aa24ff49dd709651",
+    "path": "skills/programmatic-seo/SKILL.md",
+    "license": "MIT"
+  }
+}

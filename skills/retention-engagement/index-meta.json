@@ -1,0 +1,27 @@
+{
+  "name": "Retention engagement",
+  "category": "Lifecycle",
+  "subcategory": "Retention",
+  "difficulty": "Intermediate",
+  "description": "Help users identify the drivers of long-term retention and implement behavioral mechanics that keep customers coming back.",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use Retention engagement for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply Retention engagement to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "refoundai",
+  "source": {
+    "repository": "refoundai/lenny-skills",
+    "revision": "13598cc54e09399bc1bc1398b0fca284110efb2f",
+    "path": "skills/retention-engagement/SKILL.md",
+    "license": "MIT"
+  }
+}

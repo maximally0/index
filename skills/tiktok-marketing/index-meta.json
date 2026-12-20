@@ -1,0 +1,27 @@
+{
+  "name": "TikTok marketing",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Intermediate",
+  "description": "TikTok content strategy, video creation workflows, posting optimization, and analytics.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use TikTok marketing for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply TikTok marketing to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "claude-office-skills",
+  "source": {
+    "repository": "claude-office-skills/skills",
+    "revision": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+    "path": "tiktok-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

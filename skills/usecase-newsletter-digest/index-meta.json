@@ -1,0 +1,27 @@
+{
+  "name": "Usecase newsletter digest",
+  "category": "Writing",
+  "subcategory": "Newsletters",
+  "difficulty": "Intermediate",
+  "description": "Summarize newsletter/email feed messages from the last N hours and propose follow-ups.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Usecase newsletter digest for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Usecase newsletter digest to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "cowork-os",
+  "source": {
+    "repository": "cowork-os/cowork-os",
+    "revision": "3954c47503735f1ada2d60db5ef29ac65ff3a681",
+    "path": "resources/skills/usecase-newsletter-digest/SKILL.md",
+    "license": "MIT"
+  }
+}

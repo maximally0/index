@@ -1,0 +1,21 @@
+{
+  "name": "Design a lead handoff",
+  "category": "Operations",
+  "subcategory": "Routing",
+  "difficulty": "Advanced",
+  "description": "Define what should happen to every lead, including duplicates and failures.",
+  "inputs": [
+    "sample records, ownership rules and service hours"
+  ],
+  "outputs": [
+    "a routing table, event contract and failure tests"
+  ],
+  "prompts": [
+    "Model a form that can fire twice. Existing customers go to success, new accounts to sales, missing domains to review.",
+    "Use my own example instead. Ask for sample records, ownership rules and service hours and help me produce a routing table, event contract and failure tests."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

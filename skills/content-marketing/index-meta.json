@@ -1,0 +1,27 @@
+{
+  "name": "Content marketing",
+  "category": "Writing",
+  "subcategory": "Content production",
+  "difficulty": "Intermediate",
+  "description": "Plan content marketing across channels, define content types and formats, or create a content repurposing strategy.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Content marketing for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Content marketing to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "kostja94",
+  "source": {
+    "repository": "kostja94/marketing-skills",
+    "revision": "1fd979a0d04d8f99c257526f42d4545343c6285f",
+    "path": "skills/strategies/brand/content-marketing/SKILL.md",
+    "license": "MIT"
+  }
+}

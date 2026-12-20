@@ -1,0 +1,27 @@
+{
+  "name": "Funnel flow architecture",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "difficulty": "Advanced",
+  "description": "Architecting cross-tool conversion flows that match audience and stage.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Funnel flow architecture for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Funnel flow architecture to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "rampstackco",
+  "source": {
+    "repository": "rampstackco/claude-skills",
+    "revision": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b",
+    "path": "skills/funnel-flow-architecture/SKILL.md",
+    "license": "MIT"
+  }
+}

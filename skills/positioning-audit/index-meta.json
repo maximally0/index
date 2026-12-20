@@ -1,0 +1,30 @@
+{
+  "name": "Positioning audit",
+  "category": "Brand",
+  "subcategory": "Positioning",
+  "difficulty": "Advanced",
+  "description": "Use when a PMM needs to define, audit, or fix their product positioning.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Positioning audit for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Positioning audit to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Notion",
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "fearofsnakes",
+  "source": {
+    "repository": "fearofsnakes/pmm-skillset",
+    "revision": "0273076898c9d503eebb2a41827ab9390a023fa7",
+    "path": "skills/tier-1/positioning-audit/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,3273 @@
+{
+  "discovered": 945,
+  "repositories": 224,
+  "counts": {
+    "Unbundled link": 43,
+    "Safety review": 12,
+    "Needs host repository": 30,
+    "Included": 410,
+    "Rights review": 19,
+    "Runtime review": 12,
+    "Duplicate body": 10,
+    "Binary or large resource": 10,
+    "Thin or templated content": 80,
+    "Unbundled resource": 13,
+    "Other license or additional terms": 63,
+    "Script review": 12,
+    "Missing license": 103,
+    "Nonportable file": 31,
+    "Relevance review": 38,
+    "No matching skill at HEAD": 34,
+    "Source unavailable": 7,
+    "Incomplete instructions": 9,
+    "Agent-specific execution": 8,
+    "Invalid frontmatter": 1
+  },
+  "entries": {
+    "coreyhaines31/marketingskills/ads": [
+      "Unbundled link"
+    ],
+    "coreyhaines31/marketingskills/ai-seo": [
+      "Safety review"
+    ],
+    "coreyhaines31/marketingskills/analytics": [
+      "Needs host repository"
+    ],
+    "coreyhaines31/marketingskills/aso": [
+      "Needs host repository"
+    ],
+    "coreyhaines31/marketingskills/churn-prevention": [
+      "Needs host repository"
+    ],
+    "coreyhaines31/marketingskills/co-marketing": [
+      "Needs host repository"
+    ],
+    "coreyhaines31/marketingskills/cold-email": [
+      "Needs host repository"
+    ],
+    "coreyhaines31/marketingskills/community-marketing": [
+      "Included",
+      "community-marketing"
+    ],
+    "coreyhaines31/marketingskills/competitor-profiling": [
+      "Included",
+      "competitor-profiling"
+    ],
+    "coreyhaines31/marketingskills/competitors": [
+      "Unbundled link"
+    ],
+    "coreyhaines31/marketingskills/content-strategy": [
+      "Included",
+      "content-strategy"
+    ],
+    "coreyhaines31/marketingskills/copy-editing": [
+      "Included",
+      "copy-editing"
+    ],
+    "coreyhaines31/marketingskills/copywriting": [
+      "Included",
+      "copywriting"
+    ],
+    "coreyhaines31/marketingskills/cro": [
+      "Included",
+      "cro"
+    ],
+    "coreyhaines31/marketingskills/customer-research": [
+      "Included",
+      "customer-research"
+    ],
+    "coreyhaines31/marketingskills/directory-submissions": [
+      "Included",
+      "directory-submissions"
+    ],
+    "coreyhaines31/marketingskills/emails": [
+      "Needs host repository"
+    ],
+    "coreyhaines31/marketingskills/events": [
+      "Needs host repository"
+    ],
+    "coreyhaines31/marketingskills/image": [
+      "Rights review"
+    ],
+    "coreyhaines31/marketingskills/influencer-marketing": [
+      "Needs host repository"
+    ],
+    "coreyhaines31/marketingskills/launch": [
+      "Needs host repository"
+    ],
+    "coreyhaines31/marketingskills/lead-magnets": [
+      "Included",
+      "lead-magnets"
+    ],
+    "coreyhaines31/marketingskills/marketing-council": [
+      "Included",
+      "marketing-council"
+    ],
+    "coreyhaines31/marketingskills/marketing-ideas": [
+      "Included",
+      "marketing-ideas"
+    ],
+    "coreyhaines31/marketingskills/marketing-loops": [
+      "Included",
+      "marketing-loops"
+    ],
+    "coreyhaines31/marketingskills/marketing-plan": [
+      "Safety review"
+    ],
+    "coreyhaines31/marketingskills/marketing-psychology": [
+      "Included",
+      "marketing-psychology"
+    ],
+    "coreyhaines31/marketingskills/pricing": [
+      "Unbundled link"
+    ],
+    "coreyhaines31/marketingskills/product-marketing": [
+      "Included",
+      "product-marketing"
+    ],
+    "coreyhaines31/marketingskills/programmatic-seo": [
+      "Rights review"
+    ],
+    "coreyhaines31/marketingskills/prospecting": [
+      "Safety review"
+    ],
+    "coreyhaines31/marketingskills/referrals": [
+      "Needs host repository"
+    ],
+    "coreyhaines31/marketingskills/revops": [
+      "Safety review"
+    ],
+    "coreyhaines31/marketingskills/sales-enablement": [
+      "Needs host repository"
+    ],
+    "coreyhaines31/marketingskills/schema": [
+      "Included",
+      "schema"
+    ],
+    "coreyhaines31/marketingskills/seo-audit": [
+      "Needs host repository"
+    ],
+    "coreyhaines31/marketingskills/site-architecture": [
+      "Unbundled link"
+    ],
+    "coreyhaines31/marketingskills/social": [
+      "Unbundled link"
+    ],
+    "coreyhaines31/marketingskills/video": [
+      "Needs host repository"
+    ],
+    "aaaaqwq/agi-super-team/paid-ads": [
+      "Included",
+      "paid-ads"
+    ],
+    "aaaaqwq/agi-super-team/programmatic-seo": [
+      "Rights review"
+    ],
+    "addyosmani/agent-skills/shipping-and-launch": [
+      "Included",
+      "shipping-and-launch"
+    ],
+    "adobe/skills/aa-conversion-funnel-analysis": [
+      "Included",
+      "aa-conversion-funnel-analysis"
+    ],
+    "affaan-m/ecc/brand-discovery": [
+      "Included",
+      "brand-discovery"
+    ],
+    "affaan-m/ecc/brand-voice": [
+      "Included",
+      "brand-voice"
+    ],
+    "affaan-m/ecc/email-ops": [
+      "Included",
+      "email-ops"
+    ],
+    "affaan-m/ecc/growth-log": [
+      "Unbundled link"
+    ],
+    "affaan-m/ecc/lead-intelligence": [
+      "Safety review"
+    ],
+    "affaan-m/ecc/mailtrap-email-integration": [
+      "Included",
+      "mailtrap-email-integration"
+    ],
+    "affaan-m/ecc/social-graph-ranker": [
+      "Included",
+      "social-graph-ranker"
+    ],
+    "affaan-m/ecc/social-publisher": [
+      "Runtime review"
+    ],
+    "affaan-m/everything-claude-code/brand-voice": [
+      "Duplicate body"
+    ],
+    "agentteamhq/agentteam-email/at-email-cli": [
+      "Binary or large resource"
+    ],
+    "agricidaniel/claude-ads/ads-amazon": [
+      "Thin or templated content"
+    ],
+    "agricidaniel/claude-ads/ads-apple": [
+      "Thin or templated content"
+    ],
+    "agricidaniel/claude-ads/ads-attribution": [
+      "Thin or templated content"
+    ],
+    "agricidaniel/claude-ads/ads-audit": [
+      "Unbundled resource"
+    ],
+    "agricidaniel/claude-ads/ads-competitor": [
+      "Thin or templated content"
+    ],
+    "agricidaniel/claude-ads/ads-create": [
+      "Included",
+      "ads-create"
+    ],
+    "agricidaniel/claude-ads/ads-generate": [
+      "Thin or templated content"
+    ],
+    "agricidaniel/claude-ads/ads-google": [
+      "Unbundled resource"
+    ],
+    "agricidaniel/claude-ads/ads-landing": [
+      "Unbundled resource"
+    ],
+    "agricidaniel/claude-ads/ads-linkedin": [
+      "Thin or templated content"
+    ],
+    "agricidaniel/claude-ads/ads-meta": [
+      "Unbundled resource"
+    ],
+    "agricidaniel/claude-ads/ads-microsoft": [
+      "Unbundled resource"
+    ],
+    "agricidaniel/claude-ads/ads-plan": [
+      "Thin or templated content"
+    ],
+    "agricidaniel/claude-ads/ads-tiktok": [
+      "Thin or templated content"
+    ],
+    "agricidaniel/claude-ads/ads-youtube": [
+      "Thin or templated content"
+    ],
+    "agricidaniel/claude-blog/blog-brand": [
+      "Needs host repository"
+    ],
+    "agricidaniel/claude-blog/blog-geo": [
+      "Needs host repository"
+    ],
+    "agricidaniel/claude-seo/seo": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-audit": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-backlinks": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-cluster": [
+      "Needs host repository"
+    ],
+    "agricidaniel/claude-seo/seo-competitor-pages": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-content": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-content-brief": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-dataforseo": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-drift": [
+      "Needs host repository"
+    ],
+    "agricidaniel/claude-seo/seo-ecommerce": [
+      "Needs host repository"
+    ],
+    "agricidaniel/claude-seo/seo-flow": [
+      "Binary or large resource"
+    ],
+    "agricidaniel/claude-seo/seo-geo": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-google": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-hreflang": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-image-gen": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-images": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-local": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-maps": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-page": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-plan": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-programmatic": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-schema": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-sitemap": [
+      "Other license or additional terms"
+    ],
+    "agricidaniel/claude-seo/seo-sxo": [
+      "Needs host repository"
+    ],
+    "agricidaniel/claude-seo/seo-technical": [
+      "Other license or additional terms"
+    ],
+    "aitytech/agentkits-marketing/paid-advertising": [
+      "Included",
+      "paid-advertising"
+    ],
+    "aitytech/agentkits-marketing/programmatic-seo": [
+      "Rights review"
+    ],
+    "aitytech/agentkits-marketing/referral-program": [
+      "Included",
+      "referral-program"
+    ],
+    "aitytech/agentkits-marketing/social-media": [
+      "Included",
+      "social-media"
+    ],
+    "aj-geddes/useful-ai-prompts/competitor-analysis": [
+      "Included",
+      "competitor-analysis"
+    ],
+    "aj-geddes/useful-ai-prompts/funnel-analysis": [
+      "Script review"
+    ],
+    "akcodez/higgsfield-claude-skills/ugc-video-auto": [
+      "Missing license"
+    ],
+    "alenazaharovaux/share/newsletter-publishing": [
+      "Missing license"
+    ],
+    "alinaqi/claude-bootstrap/aeo-optimization": [
+      "Included",
+      "aeo-optimization"
+    ],
+    "alirezarezvani/claude-skills/aeo": [
+      "Nonportable file"
+    ],
+    "alirezarezvani/claude-skills/marketing-demand-acquisition": [
+      "Included",
+      "marketing-demand-acquisition"
+    ],
+    "alirezarezvani/claude-skills/pricing-strategist": [
+      "Included",
+      "pricing-strategist"
+    ],
+    "alirezarezvani/claude-skills/social-media-analyzer": [
+      "Included",
+      "social-media-analyzer"
+    ],
+    "alirezarezvani/claude-skills/social-media-manager": [
+      "Included",
+      "social-media-manager"
+    ],
+    "andymccutcheon/skills/boot-up": [
+      "Relevance review"
+    ],
+    "andymccutcheon/skills/wrap-it-up": [
+      "Relevance review"
+    ],
+    "anthropics/claude-for-legal/marketing-claims-review": [
+      "Needs host repository"
+    ],
+    "anthropics/knowledge-work-plugins/brand-review": [
+      "Unbundled link"
+    ],
+    "anthropics/knowledge-work-plugins/brand-voice-enforcement": [
+      "Included",
+      "brand-voice-enforcement"
+    ],
+    "anthropics/skills/brand-guidelines": [
+      "Included",
+      "brand-guidelines"
+    ],
+    "apify/awesome-skills/apify-influencer-brand-collabs": [
+      "Runtime review"
+    ],
+    "apify/awesome-skills/apify-verified-email-finder": [
+      "Needs host repository"
+    ],
+    "archive-dot-com/creator-marketing-skills/paid-ad-copy-adapter": [
+      "Missing license"
+    ],
+    "archive-dot-com/creator-marketing-skills/paid-social-creative-brief": [
+      "Missing license"
+    ],
+    "arnabbagxd/brand-building-skills/aso": [
+      "Included",
+      "aso"
+    ],
+    "arnabbagxd/brand-building-skills/b2b-brand-marketing": [
+      "Included",
+      "b2b-brand-marketing"
+    ],
+    "arnabbagxd/brand-building-skills/brand-architecture": [
+      "Included",
+      "brand-architecture"
+    ],
+    "arnabbagxd/brand-building-skills/brand-audit": [
+      "Included",
+      "brand-audit"
+    ],
+    "arnabbagxd/brand-building-skills/brand-guidelines": [
+      "Included",
+      "brand-guidelines-arnabbagxd"
+    ],
+    "arnabbagxd/brand-building-skills/brand-identity": [
+      "Included",
+      "brand-identity"
+    ],
+    "arnabbagxd/brand-building-skills/brand-launch": [
+      "Included",
+      "brand-launch"
+    ],
+    "arnabbagxd/brand-building-skills/brand-manifesto": [
+      "Included",
+      "brand-manifesto"
+    ],
+    "arnabbagxd/brand-building-skills/brand-measurement": [
+      "Included",
+      "brand-measurement"
+    ],
+    "arnabbagxd/brand-building-skills/brand-messaging": [
+      "Included",
+      "brand-messaging"
+    ],
+    "arnabbagxd/brand-building-skills/brand-naming": [
+      "Included",
+      "brand-naming"
+    ],
+    "arnabbagxd/brand-building-skills/brand-packaging": [
+      "Included",
+      "brand-packaging"
+    ],
+    "arnabbagxd/brand-building-skills/brand-partnerships": [
+      "Included",
+      "brand-partnerships"
+    ],
+    "arnabbagxd/brand-building-skills/brand-positioning": [
+      "Included",
+      "brand-positioning"
+    ],
+    "arnabbagxd/brand-building-skills/brand-story": [
+      "Included",
+      "brand-story"
+    ],
+    "arnabbagxd/brand-building-skills/brand-strategy": [
+      "Included",
+      "brand-strategy"
+    ],
+    "arnabbagxd/brand-building-skills/brand-voice": [
+      "Rights review"
+    ],
+    "arnabbagxd/brand-building-skills/competitor-branding": [
+      "Included",
+      "competitor-branding"
+    ],
+    "arnabbagxd/brand-building-skills/email-marketing": [
+      "Included",
+      "email-marketing"
+    ],
+    "arnabbagxd/brand-building-skills/influencer-marketing": [
+      "Included",
+      "influencer-marketing"
+    ],
+    "arnabbagxd/brand-building-skills/personal-brand": [
+      "Included",
+      "personal-brand"
+    ],
+    "arnabbagxd/brand-building-skills/rebranding": [
+      "Included",
+      "rebranding"
+    ],
+    "arnabbagxd/brand-building-skills/ugc-strategy": [
+      "Included",
+      "ugc-strategy"
+    ],
+    "asgard-ai-platform/skills/biz-brand-positioning": [
+      "Included",
+      "biz-brand-positioning"
+    ],
+    "asgard-ai-platform/skills/biz-pricing-strategy": [
+      "Included",
+      "biz-pricing-strategy"
+    ],
+    "asgard-ai-platform/skills/pr-social-copywriting": [
+      "Included",
+      "pr-social-copywriting"
+    ],
+    "asmartbear/asb-skills/asb-positioning": [
+      "Included",
+      "asb-positioning"
+    ],
+    "assimovt/productskills/competitor-analysis": [
+      "Included",
+      "competitor-analysis-assimovt"
+    ],
+    "assimovt/productskills/product-positioning": [
+      "Included",
+      "product-positioning"
+    ],
+    "athina-ai/goose-skills/linkedin-job-scraper": [
+      "No matching skill at HEAD"
+    ],
+    "athina-ai/goose-skills/linkedin-outreach": [
+      "No matching skill at HEAD"
+    ],
+    "ayrshare/marketingskills/paid-ads": [
+      "Unbundled link"
+    ],
+    "ayrshare/marketingskills/product-marketing-context": [
+      "Included",
+      "product-marketing-context"
+    ],
+    "ayrshare/marketingskills/programmatic-seo": [
+      "Rights review"
+    ],
+    "bear2u/my-skills/landing-page-guide": [
+      "Missing license"
+    ],
+    "bear2u/my-skills/landing-page-guide-v2": [
+      "Missing license"
+    ],
+    "besoeasy/open-skills/send-email-programmatically": [
+      "Source unavailable"
+    ],
+    "blacktwist/social-media-skills/audience-growth-tracker-sms": [
+      "Nonportable file"
+    ],
+    "blacktwist/social-media-skills/content-calendar-sms": [
+      "Nonportable file"
+    ],
+    "blacktwist/social-media-skills/content-pattern-analyzer-sms": [
+      "Nonportable file"
+    ],
+    "blacktwist/social-media-skills/content-repurposer-sms": [
+      "Nonportable file"
+    ],
+    "blacktwist/social-media-skills/content-strategy-sms": [
+      "Nonportable file"
+    ],
+    "blacktwist/social-media-skills/hook-writer-sms": [
+      "Nonportable file"
+    ],
+    "blacktwist/social-media-skills/social-media-context-sms": [
+      "Nonportable file"
+    ],
+    "boraoztunc/skills/landing-page": [
+      "Missing license"
+    ],
+    "borghei/claude-skills/brand-strategist": [
+      "Other license or additional terms"
+    ],
+    "borghei/claude-skills/growth-marketer": [
+      "Other license or additional terms"
+    ],
+    "brianrwagner/ai-marketing-claude-code-skills/linkedin-authority-builder": [
+      "Included",
+      "linkedin-authority-builder"
+    ],
+    "brianrwagner/ai-marketing-claude-code-skills/linkedin-profile-optimizer": [
+      "Included",
+      "linkedin-profile-optimizer"
+    ],
+    "brianrwagner/ai-marketing-claude-code-skills/newsletter-creation-curation": [
+      "No matching skill at HEAD"
+    ],
+    "brianrwagner/ai-marketing-claude-code-skills/positioning-basics": [
+      "Included",
+      "positioning-basics"
+    ],
+    "browser-act/skills/reddit-competitor-analysis-api-skill": [
+      "Script review"
+    ],
+    "browser-act/skills/youtube-influencer-finder-api-skill": [
+      "Script review"
+    ],
+    "browserbase/skills/competitor-analysis": [
+      "Nonportable file"
+    ],
+    "bytedance/deer-flow/newsletter-generation": [
+      "Unbundled link"
+    ],
+    "calm-north/seojuice-skills/audit": [
+      "Relevance review"
+    ],
+    "calm-north/seojuice-skills/beat-competitors": [
+      "Included",
+      "beat-competitors"
+    ],
+    "calm-north/seojuice-skills/diagnose-seo": [
+      "Included",
+      "diagnose-seo"
+    ],
+    "calm-north/seojuice-skills/find-keywords": [
+      "Included",
+      "find-keywords"
+    ],
+    "calm-north/seojuice-skills/recover-content": [
+      "Included",
+      "recover-content"
+    ],
+    "catalystbyzoho/agent-skills/catalyst-pricing": [
+      "Thin or templated content"
+    ],
+    "chadboyda/agent-gtm-skills/ai-seo": [
+      "Missing license"
+    ],
+    "chadboyda/agent-gtm-skills/gtm-engineering": [
+      "Missing license"
+    ],
+    "chadboyda/agent-gtm-skills/lead-enrichment": [
+      "Missing license"
+    ],
+    "chadboyda/agent-gtm-skills/paid-creative-ai": [
+      "Missing license"
+    ],
+    "chadboyda/agent-gtm-skills/positioning-icp": [
+      "Missing license"
+    ],
+    "charlie947/social-media-skills/analytics-dashboard": [
+      "Included",
+      "analytics-dashboard"
+    ],
+    "charlie947/social-media-skills/newsletter-voice": [
+      "Included",
+      "newsletter-voice"
+    ],
+    "ckorhonen/claude-skills/app-marketing-copy": [
+      "Included",
+      "app-marketing-copy"
+    ],
+    "claude-office-skills/skills/email-drafter": [
+      "Incomplete instructions"
+    ],
+    "claude-office-skills/skills/email-marketing": [
+      "Unbundled link"
+    ],
+    "claude-office-skills/skills/lead-routing": [
+      "Unbundled link"
+    ],
+    "claude-office-skills/skills/social-publisher": [
+      "Included",
+      "social-publisher"
+    ],
+    "claude-office-skills/skills/tiktok-marketing": [
+      "Included",
+      "tiktok-marketing"
+    ],
+    "cofoundy/brand-skills/brand-positioning": [
+      "Agent-specific execution"
+    ],
+    "cognyai/claude-code-marketing-skills/conversion-debug": [
+      "Runtime review"
+    ],
+    "cold-iq/coldiq-s-gtm-skills/cold-email-4-sequence": [
+      "Missing license"
+    ],
+    "cold-iq/coldiq-s-gtm-skills/cold-email-templates-34": [
+      "Missing license"
+    ],
+    "cold-iq/coldiq-s-gtm-skills/email-1-variations-7": [
+      "Missing license"
+    ],
+    "cold-iq/coldiq-s-gtm-skills/email-metrics-benchmarks": [
+      "Missing license"
+    ],
+    "cold-iq/coldiq-s-gtm-skills/email-writing-frameworks": [
+      "Missing license"
+    ],
+    "cold-iq/coldiq-s-gtm-skills/josh-braun-copywriting": [
+      "Missing license"
+    ],
+    "coleschaffer/copywritingskills-rmbc/email-retention-sequences": [
+      "Included",
+      "email-retention-sequences"
+    ],
+    "coleschaffer/copywritingskills-rmbc/funnel-architecture": [
+      "Included",
+      "funnel-architecture"
+    ],
+    "coleschaffer/copywritingskills-rmbc/funnel-audit": [
+      "Included",
+      "funnel-audit"
+    ],
+    "coleschaffer/copywritingskills-rmbc/webinar-registration-copy": [
+      "Included",
+      "webinar-registration-copy"
+    ],
+    "composiohq/awesome-claude-skills/content-research-writer": [
+      "Missing license"
+    ],
+    "composiohq/awesome-claude-skills/lead-research-assistant": [
+      "Missing license"
+    ],
+    "cowork-os/cowork-os/usecase-newsletter-digest": [
+      "Included",
+      "usecase-newsletter-digest"
+    ],
+    "credyt/ai-tools/pricing-strategy": [
+      "Missing license"
+    ],
+    "daffy0208/ai-dev-standards/brand-designer": [
+      "Unbundled resource"
+    ],
+    "daffy0208/ai-dev-standards/growth-experimenter": [
+      "Included",
+      "growth-experimenter"
+    ],
+    "datadrivenconstruction/ddc_skills_for_ai_agents_in_construction/retention-tracker": [
+      "Runtime review"
+    ],
+    "dataslayer-ai/marketing-skills/ds-churn-signals": [
+      "Agent-specific execution"
+    ],
+    "davepoon/buildwithclaude/gingiris-growth-playbooks": [
+      "Thin or templated content"
+    ],
+    "davepoon/buildwithclaude/sequenzy-email-marketing": [
+      "Included",
+      "sequenzy-email-marketing"
+    ],
+    "davidpc007/openclaw-marketing-skills/revops": [
+      "Safety review"
+    ],
+    "davila7/claude-code-templates/marketing-strategy-pmm": [
+      "Needs host repository"
+    ],
+    "davila7/claude-code-templates/seo-optimizer": [
+      "Unbundled link"
+    ],
+    "dembrandt/dembrandt-skills/brand-visual-language": [
+      "Unbundled link"
+    ],
+    "dembrandt/dembrandt-skills/dembrandt": [
+      "Included",
+      "dembrandt"
+    ],
+    "dembrandt/dembrandt-skills/generate-ui-from-brand": [
+      "Included",
+      "generate-ui-from-brand"
+    ],
+    "dembrandt/dembrandt-skills/micro-interactions": [
+      "Relevance review"
+    ],
+    "dembrandt/dembrandt-skills/scroll-areas": [
+      "Relevance review"
+    ],
+    "dembrandt/dembrandt-skills/semantic-html-and-seo": [
+      "Included",
+      "semantic-html-and-seo"
+    ],
+    "dirnbauer/webconsulting-skills/churn-prevention": [
+      "Other license or additional terms"
+    ],
+    "dirnbauer/webconsulting-skills/cold-email": [
+      "Other license or additional terms"
+    ],
+    "dirnbauer/webconsulting-skills/corey-programmatic-seo": [
+      "Other license or additional terms"
+    ],
+    "dirnbauer/webconsulting-skills/cro-funnel": [
+      "Other license or additional terms"
+    ],
+    "dirnbauer/webconsulting-skills/revops": [
+      "Other license or additional terms"
+    ],
+    "dmend3z/tribo-skills/social-media-organic": [
+      "Included",
+      "social-media-organic"
+    ],
+    "dylantarre/animation-principles/brand-consistency": [
+      "Included",
+      "brand-consistency"
+    ],
+    "dylantarre/animation-principles/brand-marketing": [
+      "Included",
+      "brand-marketing"
+    ],
+    "eachlabs/skills/linkedin-content-generation": [
+      "No matching skill at HEAD"
+    ],
+    "eachlabs/skills/ugc-video-generation": [
+      "No matching skill at HEAD"
+    ],
+    "elkadrinaoufal1996/hormozi-marketing-ultimate/revops": [
+      "Safety review"
+    ],
+    "ericrisco/rsc-harness/newsletter": [
+      "Script review"
+    ],
+    "eronred/aso-skills/ab-test-store-listing": [
+      "Included",
+      "ab-test-store-listing"
+    ],
+    "eronred/aso-skills/android-aso": [
+      "Included",
+      "android-aso"
+    ],
+    "eronred/aso-skills/app-analytics": [
+      "Included",
+      "app-analytics"
+    ],
+    "eronred/aso-skills/app-icon-optimization": [
+      "Included",
+      "app-icon-optimization"
+    ],
+    "eronred/aso-skills/app-launch": [
+      "Included",
+      "app-launch"
+    ],
+    "eronred/aso-skills/app-marketing-context": [
+      "Included",
+      "app-marketing-context"
+    ],
+    "eronred/aso-skills/app-preview-video": [
+      "Included",
+      "app-preview-video"
+    ],
+    "eronred/aso-skills/app-store-featured": [
+      "Included",
+      "app-store-featured"
+    ],
+    "eronred/aso-skills/apple-search-ads": [
+      "Included",
+      "apple-search-ads"
+    ],
+    "eronred/aso-skills/aso-audit": [
+      "Included",
+      "aso-audit"
+    ],
+    "eronred/aso-skills/category-positioning": [
+      "Included",
+      "category-positioning"
+    ],
+    "eronred/aso-skills/competitor-analysis": [
+      "Included",
+      "competitor-analysis-eronred"
+    ],
+    "eronred/aso-skills/competitor-tracking": [
+      "Included",
+      "competitor-tracking"
+    ],
+    "eronred/aso-skills/crash-analytics": [
+      "Relevance review"
+    ],
+    "eronred/aso-skills/creator-ugc-marketing": [
+      "Included",
+      "creator-ugc-marketing"
+    ],
+    "eronred/aso-skills/custom-product-pages": [
+      "Included",
+      "custom-product-pages"
+    ],
+    "eronred/aso-skills/keyword-research": [
+      "Included",
+      "keyword-research"
+    ],
+    "eronred/aso-skills/localization": [
+      "Relevance review"
+    ],
+    "eronred/aso-skills/market-movers": [
+      "Relevance review"
+    ],
+    "eronred/aso-skills/market-pulse": [
+      "Relevance review"
+    ],
+    "eronred/aso-skills/metadata-optimization": [
+      "Included",
+      "metadata-optimization"
+    ],
+    "eronred/aso-skills/monetization-strategy": [
+      "Included",
+      "monetization-strategy"
+    ],
+    "eronred/aso-skills/onboarding-optimization": [
+      "Included",
+      "onboarding-optimization"
+    ],
+    "eronred/aso-skills/press-and-pr": [
+      "Included",
+      "press-and-pr"
+    ],
+    "eronred/aso-skills/rating-prompt-strategy": [
+      "Included",
+      "rating-prompt-strategy"
+    ],
+    "eronred/aso-skills/retention-optimization": [
+      "Included",
+      "retention-optimization"
+    ],
+    "eronred/aso-skills/review-management": [
+      "Included",
+      "review-management"
+    ],
+    "eronred/aso-skills/screenshot-optimization": [
+      "Included",
+      "screenshot-optimization"
+    ],
+    "eronred/aso-skills/seasonal-aso": [
+      "Included",
+      "seasonal-aso"
+    ],
+    "eronred/aso-skills/subscription-lifecycle": [
+      "Included",
+      "subscription-lifecycle"
+    ],
+    "eronred/aso-skills/ua-campaign": [
+      "Included",
+      "ua-campaign"
+    ],
+    "eronred/aso-skills/web-to-app-funnel": [
+      "Included",
+      "web-to-app-funnel"
+    ],
+    "every-app/open-seo/competitor-analysis": [
+      "Included",
+      "competitor-analysis-every-app"
+    ],
+    "every-app/open-seo/openseo-review-web-content": [
+      "Thin or templated content"
+    ],
+    "every-app/open-seo/seo-coach": [
+      "Included",
+      "seo-coach"
+    ],
+    "exa-labs/agent-skills/lead-generation": [
+      "Included",
+      "lead-generation"
+    ],
+    "fal-ai-community/skills/marketing": [
+      "Included",
+      "marketing"
+    ],
+    "fearofsnakes/pmm-skillset/messaging-hierarchy": [
+      "Included",
+      "messaging-hierarchy"
+    ],
+    "fearofsnakes/pmm-skillset/positioning-audit": [
+      "Included",
+      "positioning-audit"
+    ],
+    "ferdinandobons/startup-skill/startup-positioning": [
+      "Included",
+      "startup-positioning"
+    ],
+    "finsilabs/awesome-ecommerce-skills/affiliate-program": [
+      "Included",
+      "affiliate-program"
+    ],
+    "finsilabs/awesome-ecommerce-skills/data-retention-policies": [
+      "Relevance review"
+    ],
+    "finsilabs/awesome-ecommerce-skills/demand-forecasting": [
+      "Included",
+      "demand-forecasting"
+    ],
+    "finsilabs/awesome-ecommerce-skills/dynamic-pricing": [
+      "Included",
+      "dynamic-pricing"
+    ],
+    "finsilabs/awesome-ecommerce-skills/email-marketing-automation": [
+      "Included",
+      "email-marketing-automation"
+    ],
+    "finsilabs/awesome-ecommerce-skills/influencer-marketplace-integration": [
+      "Included",
+      "influencer-marketplace-integration"
+    ],
+    "finsilabs/awesome-ecommerce-skills/influencer-tracking": [
+      "Included",
+      "influencer-tracking"
+    ],
+    "finsilabs/awesome-ecommerce-skills/referral-viral-loops": [
+      "Included",
+      "referral-viral-loops"
+    ],
+    "finsilabs/awesome-ecommerce-skills/sms-marketing": [
+      "Included",
+      "sms-marketing"
+    ],
+    "finsilabs/awesome-ecommerce-skills/tiktok-ads-integration": [
+      "Included",
+      "tiktok-ads-integration"
+    ],
+    "finsilabs/awesome-ecommerce-skills/tiktok-shop-integration": [
+      "Included",
+      "tiktok-shop-integration"
+    ],
+    "finsilabs/awesome-ecommerce-skills/ugc-campaign-management": [
+      "Included",
+      "ugc-campaign-management"
+    ],
+    "finsilabs/awesome-ecommerce-skills/volume-pricing": [
+      "Included",
+      "volume-pricing"
+    ],
+    "firecrawl/firecrawl-workflows/firecrawl-lead-gen": [
+      "Other license or additional terms"
+    ],
+    "firecrawl/firecrawl-workflows/firecrawl-lead-research": [
+      "Other license or additional terms"
+    ],
+    "firecrawl/firecrawl-workflows/firecrawl-seo-audit": [
+      "Other license or additional terms"
+    ],
+    "forcedotcom/sf-skills/dx-app-analytics-query": [
+      "Included",
+      "dx-app-analytics-query"
+    ],
+    "forcedotcom/sf-skills/experience-cms-brand-apply": [
+      "Included",
+      "experience-cms-brand-apply"
+    ],
+    "get-convex/agent-skills/convex-launch-readiness": [
+      "Included",
+      "convex-launch-readiness"
+    ],
+    "getpaseo/paseo/paseo-advisor": [
+      "Relevance review"
+    ],
+    "getpaseo/paseo/paseo-committee": [
+      "Relevance review"
+    ],
+    "getpaseo/paseo/paseo-handoff": [
+      "Relevance review"
+    ],
+    "getsentry/skills/brand-guidelines": [
+      "Included",
+      "brand-guidelines-getsentry"
+    ],
+    "getsentry/webvitals.com/programmatic-seo": [
+      "Rights review"
+    ],
+    "gingiris-1031/gingiris-skills/b2b-marketing-playbook": [
+      "Nonportable file"
+    ],
+    "gingiris-1031/gingiris-skills/growth-hacking-playbook": [
+      "Nonportable file"
+    ],
+    "gingiris-1031/gingiris-skills/saas-growth-playbook": [
+      "Nonportable file"
+    ],
+    "gingiris-1031/gingiris-skills/startup-growth-playbook": [
+      "Nonportable file"
+    ],
+    "github/awesome-copilot/email-drafter": [
+      "Included",
+      "email-drafter"
+    ],
+    "github/awesome-copilot/gtm-0-to-1-launch": [
+      "Included",
+      "gtm-0-to-1-launch"
+    ],
+    "github/awesome-copilot/gtm-ai-gtm": [
+      "Included",
+      "gtm-ai-gtm"
+    ],
+    "github/awesome-copilot/gtm-board-and-investor-communication": [
+      "Included",
+      "gtm-board-and-investor-communication"
+    ],
+    "github/awesome-copilot/gtm-developer-ecosystem": [
+      "Included",
+      "gtm-developer-ecosystem"
+    ],
+    "github/awesome-copilot/gtm-enterprise-account-planning": [
+      "Included",
+      "gtm-enterprise-account-planning"
+    ],
+    "github/awesome-copilot/gtm-enterprise-onboarding": [
+      "Included",
+      "gtm-enterprise-onboarding"
+    ],
+    "github/awesome-copilot/gtm-operating-cadence": [
+      "Included",
+      "gtm-operating-cadence"
+    ],
+    "github/awesome-copilot/gtm-partnership-architecture": [
+      "Included",
+      "gtm-partnership-architecture"
+    ],
+    "github/awesome-copilot/gtm-positioning-strategy": [
+      "Included",
+      "gtm-positioning-strategy"
+    ],
+    "github/awesome-copilot/gtm-product-led-growth": [
+      "Included",
+      "gtm-product-led-growth"
+    ],
+    "github/awesome-copilot/gtm-technical-product-pricing": [
+      "Included",
+      "gtm-technical-product-pricing"
+    ],
+    "github/awesome-copilot/linkedin-post-formatter": [
+      "Included",
+      "linkedin-post-formatter"
+    ],
+    "gitroomhq/agent-media/make-ugc": [
+      "No matching skill at HEAD"
+    ],
+    "giulioco/skills/social-growth-engineer": [
+      "Included",
+      "social-growth-engineer"
+    ],
+    "glebis/claude-skills/brand-agency": [
+      "Nonportable file"
+    ],
+    "gnoviawan/agentic-marketing/marketing-email": [
+      "Missing license"
+    ],
+    "gnoviawan/agentic-marketing/marketing-influencer": [
+      "Missing license"
+    ],
+    "gnoviawan/agentic-marketing/marketing-paid-ads": [
+      "Missing license"
+    ],
+    "gnoviawan/agentic-marketing/marketing-referral": [
+      "Missing license"
+    ],
+    "gnoviawan/agentic-marketing/marketing-retention": [
+      "Missing license"
+    ],
+    "gnoviawan/agentic-marketing/product-marketing-context": [
+      "Missing license"
+    ],
+    "gooseworks-ai/goose-skills/ad-to-landing-page-auditor": [
+      "No matching skill at HEAD"
+    ],
+    "gooseworks-ai/goose-skills/churn-risk-detector": [
+      "No matching skill at HEAD"
+    ],
+    "gooseworks-ai/goose-skills/competitor-ad-intelligence": [
+      "Included",
+      "competitor-ad-intelligence"
+    ],
+    "gooseworks-ai/goose-skills/create-linkedin-content": [
+      "No matching skill at HEAD"
+    ],
+    "gooseworks-ai/goose-skills/landing-page-intel": [
+      "No matching skill at HEAD"
+    ],
+    "gooseworks-ai/goose-skills/launch-positioning-builder": [
+      "No matching skill at HEAD"
+    ],
+    "gooseworks-ai/goose-skills/messaging-ab-tester": [
+      "No matching skill at HEAD"
+    ],
+    "gooseworks-ai/goose-skills/newsletter-monitor": [
+      "No matching skill at HEAD"
+    ],
+    "gooseworks-ai/goose-skills/newsletter-signal-scanner": [
+      "No matching skill at HEAD"
+    ],
+    "gooseworks-ai/goose-skills/newsletter-sponsorship-finder": [
+      "No matching skill at HEAD"
+    ],
+    "gooseworks-ai/goose-skills/sponsored-newsletter-finder": [
+      "No matching skill at HEAD"
+    ],
+    "gooseworks-ai/goose-skills/tiktok-search": [
+      "No matching skill at HEAD"
+    ],
+    "growthenginenowoslawski/coldoutboundskills/cold-email-kickoff": [
+      "Included",
+      "cold-email-kickoff"
+    ],
+    "growthenginenowoslawski/coldoutboundskills/cold-email-weekly-rhythm": [
+      "Unbundled resource"
+    ],
+    "growthenginenowoslawski/coldoutboundskills/email-deliverability-audit": [
+      "Script review"
+    ],
+    "gtmagents/gtm-agents/brand-narrative-playbook": [
+      "Thin or templated content"
+    ],
+    "gtmagents/gtm-agents/campaign-planning": [
+      "Thin or templated content"
+    ],
+    "gtmagents/gtm-agents/cold-email-personalization": [
+      "Included",
+      "cold-email-personalization"
+    ],
+    "gtmagents/gtm-agents/cold-outreach": [
+      "Included",
+      "cold-outreach"
+    ],
+    "gtmagents/gtm-agents/conversion-diagnostic-kit": [
+      "Thin or templated content"
+    ],
+    "gtmagents/gtm-agents/drip-campaigns": [
+      "Thin or templated content"
+    ],
+    "gtmagents/gtm-agents/exec-dashboard-blueprint": [
+      "Included",
+      "exec-dashboard-blueprint"
+    ],
+    "gtmagents/gtm-agents/in-app-messaging-kit": [
+      "Thin or templated content"
+    ],
+    "gtmagents/gtm-agents/lead-qualification": [
+      "Thin or templated content"
+    ],
+    "gtmagents/gtm-agents/merchandising-blueprint": [
+      "Thin or templated content"
+    ],
+    "gtmagents/gtm-agents/messaging-framework": [
+      "Thin or templated content"
+    ],
+    "gtmagents/gtm-agents/messaging-frameworks": [
+      "Thin or templated content"
+    ],
+    "gtmagents/gtm-agents/procurement-playbook": [
+      "Relevance review"
+    ],
+    "gtmagents/gtm-agents/research-brief-blueprint": [
+      "Thin or templated content"
+    ],
+    "gtmagents/gtm-agents/retention-dashboard": [
+      "Thin or templated content"
+    ],
+    "gtmagents/gtm-agents/retention-ltv-playbook": [
+      "Thin or templated content"
+    ],
+    "gtmagents/gtm-agents/seo-writing": [
+      "Thin or templated content"
+    ],
+    "gtmagents/gtm-agents/social-calendar-system": [
+      "Included",
+      "social-calendar-system"
+    ],
+    "gtmagents/gtm-agents/social-selling": [
+      "Thin or templated content"
+    ],
+    "gtmagents/gtm-agents/suppression-logic": [
+      "Thin or templated content"
+    ],
+    "gtmagents/gtm-agents/thought-leadership": [
+      "Rights review"
+    ],
+    "gtmagents/gtm-agents/value-messaging": [
+      "Thin or templated content"
+    ],
+    "guia-matthieu/clawfu-skills/churn-prediction": [
+      "Included",
+      "churn-prediction"
+    ],
+    "guia-matthieu/clawfu-skills/conversion-copywriting": [
+      "Included",
+      "conversion-copywriting"
+    ],
+    "guia-matthieu/clawfu-skills/copywriting-awareness": [
+      "Unbundled link"
+    ],
+    "guia-matthieu/clawfu-skills/copywriting-classic": [
+      "Unbundled link"
+    ],
+    "guia-matthieu/clawfu-skills/funnel-analyzer": [
+      "Thin or templated content"
+    ],
+    "guia-matthieu/clawfu-skills/influencer-finder": [
+      "Thin or templated content"
+    ],
+    "guia-matthieu/clawfu-skills/landing-page-copy": [
+      "Unbundled link"
+    ],
+    "guia-matthieu/clawfu-skills/launch-formula": [
+      "Included",
+      "launch-formula"
+    ],
+    "guia-matthieu/clawfu-skills/permission-marketing": [
+      "Included",
+      "permission-marketing"
+    ],
+    "guia-matthieu/clawfu-skills/ugc-collector": [
+      "Thin or templated content"
+    ],
+    "hainrixz/claude-seo-ai/seo-ai-crawlers": [
+      "Unbundled resource"
+    ],
+    "haskaomni/serenity-skill/bayesian-intrinsic-growth-valuation": [
+      "Runtime review"
+    ],
+    "heyvhuang/ship-faster/tool-programmatic-seo": [
+      "Source unavailable"
+    ],
+    "hoodini/ai-agents-skills/parallax-landing-page": [
+      "Missing license"
+    ],
+    "hubspot/agent-cli-skills/sales-execution": [
+      "Included",
+      "sales-execution"
+    ],
+    "hubspot/agent-cli-skills/sales-reporting": [
+      "Included",
+      "sales-reporting"
+    ],
+    "humanizerai/agent-skills/cold-email": [
+      "Thin or templated content"
+    ],
+    "hyperfx-ai/marketing-skills/cold-email-outreach": [
+      "Agent-specific execution"
+    ],
+    "hyperfx-ai/marketing-skills/competitor-intel": [
+      "Unbundled link"
+    ],
+    "hyperfx-ai/marketing-skills/email-lifecycle": [
+      "Unbundled link"
+    ],
+    "hyperfx-ai/marketing-skills/tiktok": [
+      "Included",
+      "tiktok"
+    ],
+    "inbharatai/claude-skills/newsletter-writer": [
+      "Thin or templated content"
+    ],
+    "indranilbanerjee/digital-marketing-pro/aeo-audit": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/aeo-geo": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/analytics-insights": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/churn-risk": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/cohort-analysis": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/competitor-alerts": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/competitor-analysis": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/competitor-pages": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/dark-funnel": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/funnel-architect": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/funnel-audit": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/growth-engineering": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/growth-plan": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/influencer-brief": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/influencer-creator": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/landing-page-audit": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/launch-plan": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/localize-campaign": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/pricing-test": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/programmatic-seo": [
+      "Other license or additional terms"
+    ],
+    "indranilbanerjee/digital-marketing-pro/webinar-plan": [
+      "Other license or additional terms"
+    ],
+    "inference-sh/skills/newsletter-curation": [
+      "Missing license"
+    ],
+    "inference-sh/skills/social-media-carousel": [
+      "Missing license"
+    ],
+    "infrasity-labs/dev-gtm-claude-skills/ai-seo": [
+      "Unbundled link"
+    ],
+    "infrasity-labs/dev-gtm-claude-skills/cold-email": [
+      "Safety review"
+    ],
+    "infrasity-labs/dev-gtm-claude-skills/growth-report": [
+      "Included",
+      "growth-report"
+    ],
+    "infrasity-labs/dev-gtm-claude-skills/pricing": [
+      "Included",
+      "pricing"
+    ],
+    "itallstartedwithaidea/agent-skills/conversion-tracking": [
+      "Unbundled link"
+    ],
+    "itallstartedwithaidea/agent-skills/landing-page-audit": [
+      "Unbundled link"
+    ],
+    "jamditis/claude-skills-journalism/newsletter-publishing": [
+      "Included",
+      "newsletter-publishing"
+    ],
+    "jeremylongshore/claude-code-plugins-plus-skills/churn-analysis-helper": [
+      "Thin or templated content"
+    ],
+    "jezweb/claude-skills/seo-local-business": [
+      "Included",
+      "seo-local-business"
+    ],
+    "jk-0001/skills/copywriting": [
+      "Source unavailable"
+    ],
+    "jk-0001/skills/paid-advertising": [
+      "Source unavailable"
+    ],
+    "jk-0001/skills/positioning-strategy": [
+      "Source unavailable"
+    ],
+    "jk-0001/skills/sales-funnel-design": [
+      "Source unavailable"
+    ],
+    "jmsktm/claude-settings/social-media-reporter": [
+      "Missing license"
+    ],
+    "jonathimer/devmarketing-skills/competitor-tracking": [
+      "Included",
+      "competitor-tracking-jonathimer"
+    ],
+    "jonathimer/devmarketing-skills/developer-churn": [
+      "Included",
+      "developer-churn"
+    ],
+    "jonathimer/devmarketing-skills/developer-lead-gen": [
+      "Included",
+      "developer-lead-gen"
+    ],
+    "jonathimer/devmarketing-skills/developer-newsletter": [
+      "Included",
+      "developer-newsletter"
+    ],
+    "jonathimer/devmarketing-skills/linkedin-technical": [
+      "Included",
+      "linkedin-technical"
+    ],
+    "jonathimer/devmarketing-skills/usage-based-pricing": [
+      "Rights review"
+    ],
+    "josiahsiegel/claude-plugin-marketplace/viral-video-hooks-retention": [
+      "Included",
+      "viral-video-hooks-retention"
+    ],
+    "jpcaparas/skills/linkedin-speak": [
+      "No matching skill at HEAD"
+    ],
+    "karausab590-ops/clawads-marketing-skills/tiktok-dropshipping-ad-scripts": [
+      "Missing license"
+    ],
+    "kenneth-liao/ai-launchpad-marketplace/newsletter-to-video": [
+      "Missing license"
+    ],
+    "kenneth-liao/ai-launchpad-marketplace/newsletter-visuals": [
+      "Missing license"
+    ],
+    "kostja94/marketing-skills/affiliate-marketing": [
+      "Included",
+      "affiliate-marketing"
+    ],
+    "kostja94/marketing-skills/brand-monitoring": [
+      "Included",
+      "brand-monitoring"
+    ],
+    "kostja94/marketing-skills/brand-protection": [
+      "Included",
+      "brand-protection"
+    ],
+    "kostja94/marketing-skills/branding": [
+      "Included",
+      "branding"
+    ],
+    "kostja94/marketing-skills/community-forum": [
+      "Included",
+      "community-forum"
+    ],
+    "kostja94/marketing-skills/competitor-research": [
+      "Included",
+      "competitor-research"
+    ],
+    "kostja94/marketing-skills/content-marketing": [
+      "Included",
+      "content-marketing"
+    ],
+    "kostja94/marketing-skills/ctv-ads": [
+      "Included",
+      "ctv-ads"
+    ],
+    "kostja94/marketing-skills/directory-listing-ads": [
+      "Included",
+      "directory-listing-ads"
+    ],
+    "kostja94/marketing-skills/email-marketing": [
+      "Included",
+      "email-marketing-kostja94"
+    ],
+    "kostja94/marketing-skills/growth-funnel": [
+      "Included",
+      "growth-funnel"
+    ],
+    "kostja94/marketing-skills/influencer-marketing": [
+      "Included",
+      "influencer-marketing-kostja94"
+    ],
+    "kostja94/marketing-skills/integrated-marketing": [
+      "Included",
+      "integrated-marketing"
+    ],
+    "kostja94/marketing-skills/linkedin-ads": [
+      "Included",
+      "linkedin-ads"
+    ],
+    "kostja94/marketing-skills/masonry": [
+      "Relevance review"
+    ],
+    "kostja94/marketing-skills/meta-ads": [
+      "Included",
+      "meta-ads"
+    ],
+    "kostja94/marketing-skills/multi-domain-brand-seo": [
+      "Included",
+      "multi-domain-brand-seo"
+    ],
+    "kostja94/marketing-skills/product-hunt-launch": [
+      "Included",
+      "product-hunt-launch"
+    ],
+    "kostja94/marketing-skills/product-launch": [
+      "Included",
+      "product-launch"
+    ],
+    "kostja94/marketing-skills/seo-monitoring": [
+      "Incomplete instructions"
+    ],
+    "kostja94/marketing-skills/tiktok-ads": [
+      "Rights review"
+    ],
+    "kostja94/marketing-skills/visual-content": [
+      "Included",
+      "visual-content"
+    ],
+    "lagrowthmachine/gtm-system/campaign-challenger": [
+      "Runtime review"
+    ],
+    "lagrowthmachine/gtm-system/campaign-impact-analyzer": [
+      "No matching skill at HEAD"
+    ],
+    "lagrowthmachine/gtm-system/multichannel-campaign-builder": [
+      "Agent-specific execution"
+    ],
+    "lagrowthmachine/gtm-system/sales-nav-search-builder": [
+      "Script review"
+    ],
+    "launchdarkly/agent-skills/launchdarkly-experiment-setup": [
+      "Other license or additional terms"
+    ],
+    "launchdarkly/agent-skills/launchdarkly-flag-cleanup": [
+      "Other license or additional terms"
+    ],
+    "launchdarkly/agent-skills/launchdarkly-flag-command": [
+      "Other license or additional terms"
+    ],
+    "launchdarkly/agent-skills/launchdarkly-flag-create": [
+      "Other license or additional terms"
+    ],
+    "launchdarkly/agent-skills/launchdarkly-flag-discovery": [
+      "Other license or additional terms"
+    ],
+    "launchdarkly/agent-skills/launchdarkly-flag-targeting": [
+      "Other license or additional terms"
+    ],
+    "launchdarkly/agent-skills/launchdarkly-guarded-rollout": [
+      "Other license or additional terms"
+    ],
+    "launchdarkly/agent-skills/launchdarkly-metric-choose": [
+      "Other license or additional terms"
+    ],
+    "launchdarkly/agent-skills/launchdarkly-metric-create": [
+      "Other license or additional terms"
+    ],
+    "launchdarkly/agent-skills/launchdarkly-metric-instrument": [
+      "Other license or additional terms"
+    ],
+    "leonxlnx/taste-skill/brandkit": [
+      "No matching skill at HEAD"
+    ],
+    "liangdabiao/claude-data-analysis-ultra-main/funnel-analysis": [
+      "Missing license"
+    ],
+    "loops-so/skills/loops-email-sending-best-practices": [
+      "Included",
+      "loops-email-sending-best-practices"
+    ],
+    "louisblythe/sales-skills/competitive-positioning": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/competitor-alternatives": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/competitor-mention-handling": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/conversation-quality-scoring": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/copywriting": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/disqualification-messaging": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/lead-qualification": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/lead-qualification-logic": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/meeting-conversion": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/multi-turn-context-retention": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/pricing-discussion-logic": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/pricing-negotiation": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/qualifying-leads": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/sales-enablement-tools": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/sales-playbook-scaling": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/sales-presentations": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/sales-process-optimization": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/sales-psychology": [
+      "Missing license"
+    ],
+    "louisblythe/sales-skills/sales-tactics": [
+      "Missing license"
+    ],
+    "louisblythe/salesskills/competitive-positioning": [
+      "Missing license"
+    ],
+    "louisblythe/salesskills/competitor-mention-handling": [
+      "Missing license"
+    ],
+    "louisblythe/salesskills/customer-referrals": [
+      "Missing license"
+    ],
+    "louisblythe/salesskills/disqualification-messaging": [
+      "Missing license"
+    ],
+    "louisblythe/salesskills/meeting-conversion": [
+      "Missing license"
+    ],
+    "louisblythe/salesskills/multi-turn-context-retention": [
+      "Missing license"
+    ],
+    "louisblythe/salesskills/pricing-discussion-logic": [
+      "Missing license"
+    ],
+    "louisblythe/salesskills/referral-request-timing": [
+      "Missing license"
+    ],
+    "louisblythe/salesskills/sales-enablement-tools": [
+      "Missing license"
+    ],
+    "louisblythe/salesskills/sales-playbook-scaling": [
+      "Missing license"
+    ],
+    "louisblythe/salesskills/win-loss-reason-extraction": [
+      "Missing license"
+    ],
+    "luongnv89/skills/aso-marketing": [
+      "Included",
+      "aso-marketing"
+    ],
+    "manojbajaj95/claude-gtm-plugin/ab-test-setup": [
+      "Included",
+      "ab-test-setup"
+    ],
+    "manojbajaj95/claude-gtm-plugin/ad-campaign-management": [
+      "Included",
+      "ad-campaign-management"
+    ],
+    "manojbajaj95/claude-gtm-plugin/app-store-optimization": [
+      "Unbundled link"
+    ],
+    "manojbajaj95/claude-gtm-plugin/blog-writing-specialist": [
+      "Included",
+      "blog-writing-specialist"
+    ],
+    "manojbajaj95/claude-gtm-plugin/bootstrap": [
+      "Relevance review"
+    ],
+    "manojbajaj95/claude-gtm-plugin/brand-messaging-and-positioning": [
+      "Included",
+      "brand-messaging-and-positioning"
+    ],
+    "manojbajaj95/claude-gtm-plugin/challenge-funnel": [
+      "Unbundled resource"
+    ],
+    "manojbajaj95/claude-gtm-plugin/community-building": [
+      "Included",
+      "community-building"
+    ],
+    "manojbajaj95/claude-gtm-plugin/competitor-analysis": [
+      "Safety review"
+    ],
+    "manojbajaj95/claude-gtm-plugin/content-creation-and-marketing": [
+      "Included",
+      "content-creation-and-marketing"
+    ],
+    "manojbajaj95/claude-gtm-plugin/content-strategy-and-planning": [
+      "Unbundled link"
+    ],
+    "manojbajaj95/claude-gtm-plugin/conversion-rate-optimization": [
+      "Included",
+      "conversion-rate-optimization"
+    ],
+    "manojbajaj95/claude-gtm-plugin/copywriting-core": [
+      "Included",
+      "copywriting-core"
+    ],
+    "manojbajaj95/claude-gtm-plugin/crm-integration": [
+      "Unbundled resource"
+    ],
+    "manojbajaj95/claude-gtm-plugin/customer-success-and-retention": [
+      "Included",
+      "customer-success-and-retention"
+    ],
+    "manojbajaj95/claude-gtm-plugin/data-and-funnel-analytics": [
+      "Binary or large resource"
+    ],
+    "manojbajaj95/claude-gtm-plugin/executive-dashboard-generator": [
+      "Included",
+      "executive-dashboard-generator"
+    ],
+    "manojbajaj95/claude-gtm-plugin/free-tool-strategy": [
+      "Included",
+      "free-tool-strategy"
+    ],
+    "manojbajaj95/claude-gtm-plugin/go-to-market-strategy": [
+      "Unbundled resource"
+    ],
+    "manojbajaj95/claude-gtm-plugin/growth-strategy": [
+      "Included",
+      "growth-strategy"
+    ],
+    "manojbajaj95/claude-gtm-plugin/humanizer": [
+      "Included",
+      "humanizer"
+    ],
+    "manojbajaj95/claude-gtm-plugin/issue-reporting": [
+      "Relevance review"
+    ],
+    "manojbajaj95/claude-gtm-plugin/keyword-research-and-clustering": [
+      "Included",
+      "keyword-research-and-clustering"
+    ],
+    "manojbajaj95/claude-gtm-plugin/landing-page-optimization": [
+      "Included",
+      "landing-page-optimization"
+    ],
+    "manojbajaj95/claude-gtm-plugin/lead-generation-and-demand": [
+      "Unbundled link"
+    ],
+    "manojbajaj95/claude-gtm-plugin/linkedin": [
+      "Unbundled resource"
+    ],
+    "manojbajaj95/claude-gtm-plugin/market-research-analysis": [
+      "Binary or large resource"
+    ],
+    "manojbajaj95/claude-gtm-plugin/marketing-automation": [
+      "Included",
+      "marketing-automation"
+    ],
+    "manojbajaj95/claude-gtm-plugin/marketing-campaign-management": [
+      "Included",
+      "marketing-campaign-management"
+    ],
+    "manojbajaj95/claude-gtm-plugin/marketing-strategy": [
+      "Rights review"
+    ],
+    "manojbajaj95/claude-gtm-plugin/networking-outreach": [
+      "Unbundled link"
+    ],
+    "manojbajaj95/claude-gtm-plugin/newsletter-management": [
+      "Unbundled link"
+    ],
+    "manojbajaj95/claude-gtm-plugin/outbound-email-strategy": [
+      "Unbundled link"
+    ],
+    "manojbajaj95/claude-gtm-plugin/personalization-at-scale": [
+      "Unbundled link"
+    ],
+    "manojbajaj95/claude-gtm-plugin/ph-community-outreach": [
+      "Included",
+      "ph-community-outreach"
+    ],
+    "manojbajaj95/claude-gtm-plugin/ph-content-recycling": [
+      "Unbundled link"
+    ],
+    "manojbajaj95/claude-gtm-plugin/pitch-deck-creation": [
+      "Script review"
+    ],
+    "manojbajaj95/claude-gtm-plugin/pr-specialist": [
+      "Included",
+      "pr-specialist"
+    ],
+    "manojbajaj95/claude-gtm-plugin/pricing-strategy": [
+      "Included",
+      "pricing-strategy"
+    ],
+    "manojbajaj95/claude-gtm-plugin/product-hunt-launch": [
+      "Included",
+      "product-hunt-launch-manojbajaj95"
+    ],
+    "manojbajaj95/claude-gtm-plugin/product-market-fit-analysis": [
+      "Included",
+      "product-market-fit-analysis"
+    ],
+    "manojbajaj95/claude-gtm-plugin/referral-program": [
+      "Included",
+      "referral-program-manojbajaj95"
+    ],
+    "manojbajaj95/claude-gtm-plugin/sales-and-revenue-operations": [
+      "Included",
+      "sales-and-revenue-operations"
+    ],
+    "manojbajaj95/claude-gtm-plugin/seo-and-aeo-strategy": [
+      "Script review"
+    ],
+    "manojbajaj95/claude-gtm-plugin/skill-navigator": [
+      "Relevance review"
+    ],
+    "manojbajaj95/claude-gtm-plugin/slide-outline": [
+      "Relevance review"
+    ],
+    "manojbajaj95/claude-gtm-plugin/social-media-management": [
+      "Included",
+      "social-media-management"
+    ],
+    "manojbajaj95/claude-gtm-plugin/user-onboarding": [
+      "Included",
+      "user-onboarding"
+    ],
+    "manojbajaj95/claude-gtm-plugin/utm-builder": [
+      "Included",
+      "utm-builder"
+    ],
+    "manojbajaj95/claude-gtm-plugin/webinar-content-and-events": [
+      "Unbundled link"
+    ],
+    "manojbajaj95/claude-gtm-plugin/x-impact-checker": [
+      "Relevance review"
+    ],
+    "manojbajaj95/claude-gtm-plugin/youtube-content": [
+      "Included",
+      "youtube-content"
+    ],
+    "manojbajaj95/claude-gtm-plugin/youtube-research": [
+      "Script review"
+    ],
+    "mathews-tom/armory/linkedin-post-style": [
+      "Unbundled link"
+    ],
+    "mblode/agent-skills/copywriting": [
+      "No matching skill at HEAD"
+    ],
+    "membranedev/application-skills/bloom-growth": [
+      "Missing license"
+    ],
+    "membranedev/application-skills/clickfunnels-classic": [
+      "Missing license"
+    ],
+    "membranedev/application-skills/funnelcockpit": [
+      "Missing license"
+    ],
+    "membranedev/application-skills/newsletter": [
+      "Missing license"
+    ],
+    "membranedev/application-skills/resci-retention-science": [
+      "Missing license"
+    ],
+    "menkesu/awesome-pm-skills/growth-embedded": [
+      "No matching skill at HEAD"
+    ],
+    "menkesu/awesome-pm-skills/positioning-craft": [
+      "No matching skill at HEAD"
+    ],
+    "microsoft/power-platform-skills/add-datasource": [
+      "Relevance review"
+    ],
+    "mike-coulbourn/claude-vibes/brand-color-psychology": [
+      "Included",
+      "brand-color-psychology"
+    ],
+    "mike-coulbourn/claude-vibes/brand-messaging-architecture": [
+      "Included",
+      "brand-messaging-architecture"
+    ],
+    "mike-coulbourn/claude-vibes/brand-naming-strategies": [
+      "Included",
+      "brand-naming-strategies"
+    ],
+    "mike-coulbourn/claude-vibes/brand-positioning-theory": [
+      "Included",
+      "brand-positioning-theory"
+    ],
+    "mike-coulbourn/claude-vibes/conversion-psychology": [
+      "Included",
+      "conversion-psychology"
+    ],
+    "mikefluff/skills/cold-email": [
+      "Unbundled link"
+    ],
+    "mindrally/skills/analytics-data-analysis": [
+      "Included",
+      "analytics-data-analysis"
+    ],
+    "minhnv0807/fullstack-mkt-skills/product-marketing-context-global": [
+      "Included",
+      "product-marketing-context-global"
+    ],
+    "minimax-ai/minimax-h3/brand-promo-video-generator": [
+      "Missing license"
+    ],
+    "miqdadbadjuber/anti-slop/antislop-copywriting": [
+      "Included",
+      "antislop-copywriting"
+    ],
+    "mohitagw15856/pm-claude-skills/aeo-optimizer": [
+      "Included",
+      "aeo-optimizer"
+    ],
+    "mohitagw15856/pm-claude-skills/churn-analysis": [
+      "Unbundled link"
+    ],
+    "mohitagw15856/pm-claude-skills/cold-email": [
+      "Unbundled link"
+    ],
+    "mohitagw15856/pm-claude-skills/competitor-signal-tracker": [
+      "Included",
+      "competitor-signal-tracker"
+    ],
+    "mohitagw15856/pm-claude-skills/competitor-teardown": [
+      "Included",
+      "competitor-teardown"
+    ],
+    "mohitagw15856/pm-claude-skills/product-positioning-doc": [
+      "Included",
+      "product-positioning-doc"
+    ],
+    "mohitagw15856/pm-claude-skills/retention-analysis": [
+      "Included",
+      "retention-analysis"
+    ],
+    "moizibnyousaf/marketing-cli/newsletter": [
+      "Unbundled link"
+    ],
+    "motherduckdb/agent-skills/motherduck-pricing-roi": [
+      "Included",
+      "motherduck-pricing-roi"
+    ],
+    "motion-creative/skills/ugc-scriptwriter": [
+      "Included",
+      "ugc-scriptwriter"
+    ],
+    "motion-team/creative-strategy-skills/brand-intake": [
+      "Rights review"
+    ],
+    "mrpaulscrivens/boring-zoo/boring-copywriting": [
+      "Missing license"
+    ],
+    "ncklrs/startup-os-skills/growth-product-manager": [
+      "Missing license"
+    ],
+    "ncklrs/startup-os-skills/gtm-copywriter": [
+      "Missing license"
+    ],
+    "ncklrs/startup-os-skills/gtm-leader": [
+      "Missing license"
+    ],
+    "ncklrs/startup-os-skills/marketing-strategist": [
+      "Missing license"
+    ],
+    "ncklrs/startup-os-skills/pricing-strategist": [
+      "Missing license"
+    ],
+    "ncklrs/startup-os-skills/sales-leader": [
+      "Missing license"
+    ],
+    "ncklrs/startup-os-skills/sales-strategist": [
+      "Missing license"
+    ],
+    "neo4j-contrib/neo4j-skills/neo4j-aura-graph-analytics-skill": [
+      "Included",
+      "neo4j-aura-graph-analytics-skill"
+    ],
+    "nexscope-ai/amazon-skills/amazon-brand-analytics": [
+      "Included",
+      "amazon-brand-analytics"
+    ],
+    "nexscope-ai/amazon-skills/amazon-competitor-analysis": [
+      "Included",
+      "amazon-competitor-analysis"
+    ],
+    "nexscope-ai/amazon-skills/amazon-competitor-monitoring": [
+      "Included",
+      "amazon-competitor-monitoring"
+    ],
+    "nexscope-ai/amazon-skills/amazon-repricing-strategy": [
+      "Included",
+      "amazon-repricing-strategy"
+    ],
+    "nexscope-ai/amazon-skills/amazon-sales-estimator": [
+      "Included",
+      "amazon-sales-estimator"
+    ],
+    "nexscope-ai/ecommerce-skills/competitive-pricing-strategy": [
+      "Included",
+      "competitive-pricing-strategy"
+    ],
+    "nexscope-ai/ecommerce-skills/competitor-price-analysis": [
+      "Included",
+      "competitor-price-analysis"
+    ],
+    "nexscope-ai/ecommerce-skills/competitor-price-tracker": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/cross-border-ecommerce": [
+      "Included",
+      "cross-border-ecommerce"
+    ],
+    "nexscope-ai/ecommerce-skills/dynamic-pricing-ecommerce": [
+      "Included",
+      "dynamic-pricing-ecommerce"
+    ],
+    "nexscope-ai/ecommerce-skills/ecommerce-competitor-analysis": [
+      "Included",
+      "ecommerce-competitor-analysis"
+    ],
+    "nexscope-ai/ecommerce-skills/ecommerce-growth-strategy": [
+      "Included",
+      "ecommerce-growth-strategy"
+    ],
+    "nexscope-ai/ecommerce-skills/ecommerce-landing-page": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/ecommerce-social-media-marketing": [
+      "Included",
+      "ecommerce-social-media-marketing"
+    ],
+    "nexscope-ai/ecommerce-skills/etsy-competitor-analysis": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/etsy-pricing-strategy": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/etsy-seasonal-strategy": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/etsy-seo-tags": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/etsy-shop-analytics": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/etsy-social-media-marketing": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/product-launch-strategy": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/sales-tracking-tool": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/shopify-landing-page-builder": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/shopify-marketing": [
+      "Included",
+      "shopify-marketing"
+    ],
+    "nexscope-ai/ecommerce-skills/social-media-monitor": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-creator-marketplace": [
+      "Included",
+      "tiktok-creator-marketplace"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-influencer-marketing": [
+      "Included",
+      "tiktok-influencer-marketing"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-ads": [
+      "Included",
+      "tiktok-shop-ads"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-affiliate-program": [
+      "Included",
+      "tiktok-shop-affiliate-program"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-analytics": [
+      "Included",
+      "tiktok-shop-analytics"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-branding": [
+      "Included",
+      "tiktok-shop-branding"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-compliance": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-content-strategy": [
+      "Included",
+      "tiktok-shop-content-strategy"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-conversion": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-creator-management": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-cross-border": [
+      "Included",
+      "tiktok-shop-cross-border"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-customer-service": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-fulfillment": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-inventory": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-listing-optimization": [
+      "Included",
+      "tiktok-shop-listing-optimization"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-pricing": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-product-research": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-promotions": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-returns": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-reviews": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-seller-guide": [
+      "Included",
+      "tiktok-shop-seller-guide"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-shipping": [
+      "Thin or templated content"
+    ],
+    "nexscope-ai/ecommerce-skills/tiktok-shop-trending-products": [
+      "Thin or templated content"
+    ],
+    "nextlevelbuilder/ui-ux-pro-max-skill/brand": [
+      "Binary or large resource"
+    ],
+    "nexu-io/open-design/social-media-matrix-tracker-template": [
+      "Included",
+      "social-media-matrix-tracker-template"
+    ],
+    "nimbleway/agent-skills/competitor-positioning": [
+      "Included",
+      "competitor-positioning"
+    ],
+    "norahe0304-art/30x-seo/30x-seo-competitor-pages": [
+      "Included",
+      "30x-seo-competitor-pages"
+    ],
+    "norahe0304-art/30x-seo/30x-seo-programmatic": [
+      "Included",
+      "30x-seo-programmatic"
+    ],
+    "nowork-studio/notfair-plugin/paid-ads": [
+      "Thin or templated content"
+    ],
+    "nowork-studio/notfair-plugin/paid-ads-amazon": [
+      "Thin or templated content"
+    ],
+    "nowork-studio/notfair-plugin/paid-ads-chatgpt": [
+      "Thin or templated content"
+    ],
+    "nowork-studio/notfair-plugin/paid-ads-creative": [
+      "Thin or templated content"
+    ],
+    "nowork-studio/notfair-plugin/paid-ads-guide": [
+      "Thin or templated content"
+    ],
+    "nowork-studio/notfair-plugin/paid-ads-integrations": [
+      "Thin or templated content"
+    ],
+    "nowork-studio/notfair-plugin/paid-ads-launch": [
+      "Thin or templated content"
+    ],
+    "nowork-studio/notfair-plugin/paid-ads-linkedin": [
+      "Thin or templated content"
+    ],
+    "nowork-studio/notfair-plugin/paid-ads-optimize": [
+      "Thin or templated content"
+    ],
+    "nowork-studio/notfair-plugin/paid-ads-review": [
+      "Thin or templated content"
+    ],
+    "nowork-studio/notfair-plugin/paid-ads-setup": [
+      "Thin or templated content"
+    ],
+    "nowork-studio/notfair-plugin/paid-ads-tiktok": [
+      "Thin or templated content"
+    ],
+    "nowork-studio/notfair-plugin/paid-ads-x": [
+      "Thin or templated content"
+    ],
+    "nowork-studio/notfair-plugin/programmatic-seo": [
+      "Incomplete instructions"
+    ],
+    "noxinfluencer/skills/noxinfluencer": [
+      "Other license or additional terms"
+    ],
+    "octagonai/skills/balance-sheet-growth": [
+      "Relevance review"
+    ],
+    "octagonai/skills/cash-flow-growth": [
+      "Relevance review"
+    ],
+    "octagonai/skills/financial-growth": [
+      "Relevance review"
+    ],
+    "octagonai/skills/income-statement-growth": [
+      "Relevance review"
+    ],
+    "ognjengt/founder-skills/brand-copywriter": [
+      "Nonportable file"
+    ],
+    "ognjengt/founder-skills/competitor-intel": [
+      "Unbundled link"
+    ],
+    "ognjengt/founder-skills/lead-magnet-generator": [
+      "Included",
+      "lead-magnet-generator"
+    ],
+    "ognjengt/founder-skills/linkedin-writer": [
+      "Included",
+      "linkedin-writer"
+    ],
+    "ognjengt/founder-skills/pricing-strategist": [
+      "Included",
+      "pricing-strategist-ognjengt"
+    ],
+    "ognjengt/founder-skills/product-hunt-launch-plan": [
+      "Included",
+      "product-hunt-launch-plan"
+    ],
+    "ominou5/funnel-architect-plugin/evergreen-webinar-funnel": [
+      "Included",
+      "evergreen-webinar-funnel"
+    ],
+    "ominou5/funnel-architect-plugin/webinar-funnel": [
+      "Included",
+      "webinar-funnel"
+    ],
+    "onewave-ai/claude-skills/brand-consistency-checker": [
+      "Thin or templated content"
+    ],
+    "onewave-ai/claude-skills/churn-autopsy": [
+      "Thin or templated content"
+    ],
+    "onewave-ai/claude-skills/cold-email-sequence-generator": [
+      "Included",
+      "cold-email-sequence-generator"
+    ],
+    "onewave-ai/claude-skills/competitor-content-analyzer": [
+      "Thin or templated content"
+    ],
+    "onewave-ai/claude-skills/competitor-intel-agent": [
+      "Included",
+      "competitor-intel-agent"
+    ],
+    "onewave-ai/claude-skills/competitor-price-tracker": [
+      "Thin or templated content"
+    ],
+    "onewave-ai/claude-skills/inbound-lead-qualifier": [
+      "Included",
+      "inbound-lead-qualifier"
+    ],
+    "onewave-ai/claude-skills/landing-page-copywriter": [
+      "Included",
+      "landing-page-copywriter"
+    ],
+    "onewave-ai/claude-skills/landing-page-optimizer": [
+      "Thin or templated content"
+    ],
+    "onewave-ai/claude-skills/lead-scoring-model": [
+      "Included",
+      "lead-scoring-model"
+    ],
+    "onewave-ai/claude-skills/linkedin-sales-navigator-alt": [
+      "Included",
+      "linkedin-sales-navigator-alt"
+    ],
+    "onewave-ai/claude-skills/pricing-strategy": [
+      "Included",
+      "pricing-strategy-onewave-ai"
+    ],
+    "onewave-ai/claude-skills/sales-methodology-implementer": [
+      "Included",
+      "sales-methodology-implementer"
+    ],
+    "onmax/nuxt-skills/nuxt-seo": [
+      "Missing license"
+    ],
+    "onvoyage-ai/gtm-engineer-skills/audit-website-aeo": [
+      "Relevance review"
+    ],
+    "onvoyage-ai/gtm-engineer-skills/improve-aeo-geo": [
+      "Unbundled link"
+    ],
+    "openclaudia/openclaudia-skills/affiliate-marketing": [
+      "Included",
+      "affiliate-marketing-openclaudia"
+    ],
+    "openclaudia/openclaudia-skills/brand-monitor": [
+      "Runtime review"
+    ],
+    "openclaudia/openclaudia-skills/competitor-analysis": [
+      "Included",
+      "competitor-analysis-openclaudia"
+    ],
+    "openclaudia/openclaudia-skills/copywriting": [
+      "Included",
+      "copywriting-openclaudia"
+    ],
+    "openclaudia/openclaudia-skills/growth-strategy": [
+      "Included",
+      "growth-strategy-openclaudia"
+    ],
+    "openclaudia/openclaudia-skills/lead-magnet": [
+      "Included",
+      "lead-magnet"
+    ],
+    "openclaudia/openclaudia-skills/newsletter": [
+      "Included",
+      "newsletter"
+    ],
+    "openclaudia/openclaudia-skills/pricing-strategy": [
+      "Included",
+      "pricing-strategy-openclaudia"
+    ],
+    "openclaudia/openclaudia-skills/product-marketing": [
+      "Included",
+      "product-marketing-openclaudia"
+    ],
+    "openclaudia/openclaudia-skills/programmatic-seo": [
+      "Included",
+      "programmatic-seo"
+    ],
+    "openclaudia/openclaudia-skills/social-content": [
+      "Unbundled link"
+    ],
+    "ovachiever/droid-tings/marketing-strategy-pmm": [
+      "Needs host repository"
+    ],
+    "paramchoudhary/resumeskills/cold-email-writer": [
+      "Included",
+      "cold-email-writer"
+    ],
+    "patricio0312rev/skills/data-retention-archiving-planner": [
+      "Unbundled resource"
+    ],
+    "phuryn/pm-skills/growth-loops": [
+      "Included",
+      "growth-loops"
+    ],
+    "phuryn/pm-skills/gtm-motions": [
+      "Included",
+      "gtm-motions"
+    ],
+    "phuryn/pm-skills/positioning-ideas": [
+      "Included",
+      "positioning-ideas"
+    ],
+    "pika-labs/pika-plugins/build-a-brand": [
+      "Included",
+      "build-a-brand"
+    ],
+    "pika-labs/pika-plugins/ugc-ads": [
+      "Included",
+      "ugc-ads"
+    ],
+    "pmprompt/claude-plugin-product-management/positioning-canvas": [
+      "Included",
+      "positioning-canvas"
+    ],
+    "posit-dev/skills/brand-yml": [
+      "Runtime review"
+    ],
+    "postplusai/postplus-skills/tiktok-research": [
+      "No matching skill at HEAD"
+    ],
+    "postplusai/postplus-skills/ugc-flow": [
+      "No matching skill at HEAD"
+    ],
+    "pratikshadake/claude-product-management-skills/assumption-mapper": [
+      "Relevance review"
+    ],
+    "pratikshadake/claude-product-management-skills/experiment-design": [
+      "Incomplete instructions"
+    ],
+    "pratikshadake/claude-product-management-skills/feature-adoption-analyzer": [
+      "Incomplete instructions"
+    ],
+    "pratikshadake/claude-product-management-skills/jtbd-extractor": [
+      "Incomplete instructions"
+    ],
+    "pratikshadake/claude-product-management-skills/launch-readiness": [
+      "Incomplete instructions"
+    ],
+    "pratikshadake/claude-product-management-skills/outcome-definition": [
+      "Relevance review"
+    ],
+    "pratikshadake/claude-product-management-skills/post-launch-learning": [
+      "Incomplete instructions"
+    ],
+    "pratikshadake/claude-product-management-skills/problem-clarity": [
+      "Relevance review"
+    ],
+    "pratikshadake/claude-product-management-skills/roadmap-reality-checker": [
+      "Relevance review"
+    ],
+    "pratikshadake/claude-product-management-skills/stakeholder-alignment-checker": [
+      "Relevance review"
+    ],
+    "pratikshadake/claude-product-management-skills/tradeoff-articulator": [
+      "Relevance review"
+    ],
+    "pratikshadake/claude-product-management-skills/user-segment-prioritizer": [
+      "Incomplete instructions"
+    ],
+    "pratikshadake/claude-product-management-skills/value-vs-effort": [
+      "Relevance review"
+    ],
+    "preslandallan-ui/marketingskills/revops": [
+      "Safety review"
+    ],
+    "product-on-purpose/pm-skills/deliver-launch-checklist": [
+      "Unbundled link"
+    ],
+    "rampstackco/claude-skills/competitor-experience-audit": [
+      "Included",
+      "competitor-experience-audit"
+    ],
+    "rampstackco/claude-skills/feature-launch-playbook": [
+      "Included",
+      "feature-launch-playbook"
+    ],
+    "rampstackco/claude-skills/funnel-flow-architecture": [
+      "Included",
+      "funnel-flow-architecture"
+    ],
+    "rampstackco/claude-skills/landing-page-copy": [
+      "Included",
+      "landing-page-copy"
+    ],
+    "rampstackco/claude-skills/launch-runbook": [
+      "Included",
+      "launch-runbook"
+    ],
+    "rampstackco/claude-skills/lead-magnet-design": [
+      "Included",
+      "lead-magnet-design"
+    ],
+    "rampstackco/claude-skills/paid-media-strategy": [
+      "Included",
+      "paid-media-strategy"
+    ],
+    "rampstackco/claude-skills/programmatic-seo": [
+      "Included",
+      "programmatic-seo-rampstackco"
+    ],
+    "rampstackco/claude-skills/seo-aeo-geo": [
+      "Rights review"
+    ],
+    "rampstackco/claude-skills/seo-competitor": [
+      "Included",
+      "seo-competitor"
+    ],
+    "realjaymes/marketingagentskills/landing-page": [
+      "Included",
+      "landing-page"
+    ],
+    "realjaymes/marketingagentskills/marketing-advantages": [
+      "Included",
+      "marketing-advantages"
+    ],
+    "realjaymes/marketingagentskills/marketing-product-ideas": [
+      "Nonportable file"
+    ],
+    "realjaymes/marketingagentskills/product-launch-gtm": [
+      "Nonportable file"
+    ],
+    "realjaymes/marketingagentskills/product-messaging": [
+      "Included",
+      "product-messaging"
+    ],
+    "realjaymes/marketingagentskills/product-onboarding-activation": [
+      "Included",
+      "product-onboarding-activation"
+    ],
+    "realjaymes/marketingagentskills/product-positioning": [
+      "Included",
+      "product-positioning-realjaymes"
+    ],
+    "realjaymes/marketingagentskills/saas-landing-pages": [
+      "Included",
+      "saas-landing-pages"
+    ],
+    "rebyteai-template/rebyte-skills/awwwards-landing-page": [
+      "Missing license"
+    ],
+    "refoundai/lenny-skills/building-growth-team": [
+      "Included",
+      "building-growth-team"
+    ],
+    "refoundai/lenny-skills/growth-experimentation": [
+      "Included",
+      "growth-experimentation"
+    ],
+    "refoundai/lenny-skills/growth-model": [
+      "Included",
+      "growth-model"
+    ],
+    "refoundai/lenny-skills/pm-career-growth": [
+      "Relevance review"
+    ],
+    "refoundai/lenny-skills/positioning": [
+      "Included",
+      "positioning"
+    ],
+    "refoundai/lenny-skills/pricing-strategy": [
+      "Included",
+      "pricing-strategy-refoundai"
+    ],
+    "refoundai/lenny-skills/retention-engagement": [
+      "Included",
+      "retention-engagement"
+    ],
+    "resciencelab/opc-skills/seo-geo": [
+      "Nonportable file"
+    ],
+    "resend/react-email/react-email": [
+      "Runtime review"
+    ],
+    "resend/resend-skills/agent-email-inbox": [
+      "Safety review"
+    ],
+    "respira-press/agent-skills-wordpress/seo-aeo-amplifier": [
+      "Included",
+      "seo-aeo-amplifier"
+    ],
+    "retieedra-profound/skills-marketing-library/aeo-operator-2026": [
+      "Included",
+      "aeo-operator-2026"
+    ],
+    "retieedra-profound/skills-marketing-library/ai-answer-accuracy-auditor": [
+      "Included",
+      "ai-answer-accuracy-auditor"
+    ],
+    "retieedra-profound/skills-marketing-library/ai-citation-mix-strategist": [
+      "Included",
+      "ai-citation-mix-strategist"
+    ],
+    "retieedra-profound/skills-marketing-library/ai-commerce-readiness-auditor": [
+      "Included",
+      "ai-commerce-readiness-auditor"
+    ],
+    "retieedra-profound/skills-marketing-library/ai-prompt-portfolio-builder": [
+      "Included",
+      "ai-prompt-portfolio-builder"
+    ],
+    "retieedra-profound/skills-marketing-library/ai-retrieval-fanout-mapper": [
+      "Included",
+      "ai-retrieval-fanout-mapper"
+    ],
+    "retieedra-profound/skills-marketing-library/ai-search-attribution-planner": [
+      "Included",
+      "ai-search-attribution-planner"
+    ],
+    "retieedra-profound/skills-marketing-library/claude-code-discoverability-auditor": [
+      "Relevance review"
+    ],
+    "retieedra-profound/skills-marketing-library/commercial-ai-journey-mapper": [
+      "Included",
+      "commercial-ai-journey-mapper"
+    ],
+    "retieedra-profound/skills-marketing-library/humanizer": [
+      "Included",
+      "humanizer-retieedra-profo"
+    ],
+    "retieedra-profound/skills-marketing-library/improved-copywriting": [
+      "Invalid frontmatter"
+    ],
+    "retieedra-profound/skills-marketing-library/international-aeo-strategist": [
+      "Included",
+      "international-aeo-strategist"
+    ],
+    "retieedra-profound/skills-marketing-library/wispr-flow-brand-voice": [
+      "No matching skill at HEAD"
+    ],
+    "retieedra-profound/skills-marketing-library/wispr-flow-copy-editing": [
+      "No matching skill at HEAD"
+    ],
+    "retieedra-profound/skills-marketing-library/wispr-flow-link-creator": [
+      "No matching skill at HEAD"
+    ],
+    "retieedra-profound/skills-marketing-library/wispr-flow-newsletter-copy": [
+      "No matching skill at HEAD"
+    ],
+    "retieedra-profound/skills-marketing-library/wispr-flow-session-end": [
+      "No matching skill at HEAD"
+    ],
+    "retieedra-profound/skills-marketing-library/wispr-flow-session-start": [
+      "No matching skill at HEAD"
+    ],
+    "retieedra-profound/skills-marketing-library/wispr-flow-writing": [
+      "No matching skill at HEAD"
+    ],
+    "rorkai/app-store-connect-cli-skills/asc-aso-audit": [
+      "Runtime review"
+    ],
+    "rorkai/app-store-connect-cli-skills/asc-ppp-pricing": [
+      "Included",
+      "asc-ppp-pricing"
+    ],
+    "rshankras/claude-code-apple-skills/growth": [
+      "Included",
+      "growth"
+    ],
+    "rudrankriyam/asc-skills/asc-aso-audit": [
+      "Runtime review"
+    ],
+    "sachacoldiq/coldiq-s-gtm-skills/atl-btl-messaging": [
+      "Missing license"
+    ],
+    "sachacoldiq/coldiq-s-gtm-skills/coldiq-messaging-templates": [
+      "Missing license"
+    ],
+    "sachacoldiq/coldiq-s-gtm-skills/gtm-philosophy": [
+      "Missing license"
+    ],
+    "sachacoldiq/coldiq-s-gtm-skills/gtm-plays-11": [
+      "Missing license"
+    ],
+    "sachacoldiq/coldiq-s-gtm-skills/josh-braun-copywriting": [
+      "Missing license"
+    ],
+    "sachacoldiq/coldiq-s-gtm-skills/linkedin-campaign-complete": [
+      "Missing license"
+    ],
+    "sachacoldiq/coldiq-s-gtm-skills/linkedin-limits-warmup": [
+      "Missing license"
+    ],
+    "sachacoldiq/coldiq-s-gtm-skills/linkedin-success-factors": [
+      "Missing license"
+    ],
+    "samber/cc-skills/copywriting-cta": [
+      "Included",
+      "copywriting-cta"
+    ],
+    "samber/cc-skills/copywriting-hooks": [
+      "Included",
+      "copywriting-hooks"
+    ],
+    "samber/cc-skills/copywriting-prose-creator": [
+      "Included",
+      "copywriting-prose-creator"
+    ],
+    "samber/cc-skills/copywriting-tone-of-voice-creator": [
+      "Included",
+      "copywriting-tone-of-voice-creator"
+    ],
+    "samber/cc-skills/linkedin-ghostwriting": [
+      "Included",
+      "linkedin-ghostwriting"
+    ],
+    "sanity-io/agent-toolkit/seo-aeo-best-practices": [
+      "Thin or templated content"
+    ],
+    "schwepps/skills/geo-aeo-optimization": [
+      "Included",
+      "geo-aeo-optimization"
+    ],
+    "schwepps/skills/linkedin-roast": [
+      "Included",
+      "linkedin-roast"
+    ],
+    "scientiacapital/skills/linkedin-sales-navigator-alt-skill": [
+      "Source unavailable"
+    ],
+    "scrapecreators/social-media-research-skills/competitor-social-research": [
+      "Unbundled link"
+    ],
+    "scrapecreators/social-media-research-skills/influencer-prospecting": [
+      "Included",
+      "influencer-prospecting"
+    ],
+    "scrapecreators/social-media-research-skills/social-listening-brief": [
+      "Unbundled link"
+    ],
+    "shawnpang/startup-founder-skills/churn-analysis": [
+      "Included",
+      "churn-analysis"
+    ],
+    "shawnpang/startup-founder-skills/competitor-monitoring": [
+      "Included",
+      "competitor-monitoring"
+    ],
+    "shawnpang/startup-founder-skills/landing-page": [
+      "Included",
+      "landing-page-shawnpang"
+    ],
+    "shipshitdev/skills/landing-page-vercel": [
+      "No matching skill at HEAD"
+    ],
+    "sickn33/agentic-awesome-skills/ai-seo": [
+      "Included",
+      "ai-seo"
+    ],
+    "sickn33/agentic-awesome-skills/analytics-tracking": [
+      "Included",
+      "analytics-tracking"
+    ],
+    "sickn33/agentic-awesome-skills/cold-email": [
+      "Included",
+      "cold-email"
+    ],
+    "sickn33/agentic-awesome-skills/copywriting": [
+      "Included",
+      "copywriting-sickn33"
+    ],
+    "sickn33/agentic-awesome-skills/copywriting-psychologist": [
+      "Included",
+      "copywriting-psychologist"
+    ],
+    "sickn33/agentic-awesome-skills/developer-churn": [
+      "Thin or templated content"
+    ],
+    "sickn33/agentic-awesome-skills/landing-page-generator": [
+      "Script review"
+    ],
+    "sickn33/agentic-awesome-skills/pricing-strategy": [
+      "Included",
+      "pricing-strategy-sickn33"
+    ],
+    "sickn33/agentic-awesome-skills/product-marketing": [
+      "Included",
+      "product-marketing-sickn33"
+    ],
+    "sickn33/agentic-awesome-skills/programmatic-seo": [
+      "Rights review"
+    ],
+    "sickn33/agentic-awesome-skills/revops": [
+      "Safety review"
+    ],
+    "sickn33/agentic-awesome-skills/seo-aeo-blog-writer": [
+      "Included",
+      "seo-aeo-blog-writer"
+    ],
+    "sickn33/agentic-awesome-skills/seo-aeo-content-cluster": [
+      "Included",
+      "seo-aeo-content-cluster"
+    ],
+    "sickn33/agentic-awesome-skills/seo-aeo-content-quality-auditor": [
+      "Included",
+      "seo-aeo-content-quality-auditor"
+    ],
+    "sickn33/agentic-awesome-skills/seo-aeo-internal-linking": [
+      "Included",
+      "seo-aeo-internal-linking"
+    ],
+    "sickn33/agentic-awesome-skills/seo-aeo-keyword-research": [
+      "Included",
+      "seo-aeo-keyword-research"
+    ],
+    "sickn33/agentic-awesome-skills/seo-aeo-landing-page-writer": [
+      "Included",
+      "seo-aeo-landing-page-writer"
+    ],
+    "sickn33/agentic-awesome-skills/seo-aeo-meta-description-generator": [
+      "Included",
+      "seo-aeo-meta-description-generator"
+    ],
+    "sickn33/agentic-awesome-skills/seo-aeo-schema-generator": [
+      "Included",
+      "seo-aeo-schema-generator"
+    ],
+    "sickn33/antigravity-awesome-skills/apify-influencer-discovery": [
+      "Script review"
+    ],
+    "sickn33/antigravity-awesome-skills/copywriting-psychologist": [
+      "Duplicate body"
+    ],
+    "sickn33/antigravity-awesome-skills/growth-engine": [
+      "Included",
+      "growth-engine"
+    ],
+    "sickn33/antigravity-awesome-skills/micro-saas-launcher": [
+      "Thin or templated content"
+    ],
+    "sickn33/antigravity-awesome-skills/seo-aeo-blog-writer": [
+      "Duplicate body"
+    ],
+    "sickn33/antigravity-awesome-skills/seo-aeo-content-cluster": [
+      "Duplicate body"
+    ],
+    "sickn33/antigravity-awesome-skills/seo-aeo-content-quality-auditor": [
+      "Duplicate body"
+    ],
+    "sickn33/antigravity-awesome-skills/seo-aeo-internal-linking": [
+      "Duplicate body"
+    ],
+    "sickn33/antigravity-awesome-skills/seo-aeo-keyword-research": [
+      "Duplicate body"
+    ],
+    "sickn33/antigravity-awesome-skills/seo-aeo-landing-page-writer": [
+      "Duplicate body"
+    ],
+    "sickn33/antigravity-awesome-skills/seo-aeo-meta-description-generator": [
+      "Duplicate body"
+    ],
+    "sickn33/antigravity-awesome-skills/seo-aeo-schema-generator": [
+      "Duplicate body"
+    ],
+    "sickn33/antigravity-awesome-skills/seo-fundamentals": [
+      "Script review"
+    ],
+    "sickn33/antigravity-awesome-skills/social-post-writer-seo": [
+      "Included",
+      "social-post-writer-seo"
+    ],
+    "simota/agent-skills/funnel": [
+      "Nonportable file"
+    ],
+    "simota/agent-skills/growth": [
+      "Nonportable file"
+    ],
+    "skala-io/legal-skills/influencer-agreement-review": [
+      "Relevance review"
+    ],
+    "skenetechnologies/plg-skills/growth-experimentation": [
+      "Included",
+      "growth-experimentation-skenetechnologi"
+    ],
+    "skills-il/marketing-growth/israeli-social-content": [
+      "Agent-specific execution"
+    ],
+    "slavingia/skills/pricing": [
+      "Missing license"
+    ],
+    "sunnypatneedi/claude-starter-kit/ugc-content-creator": [
+      "Other license or additional terms"
+    ],
+    "supabase/supabase/copywriting": [
+      "Included",
+      "copywriting-supabase"
+    ],
+    "superamped/ai-marketing-skills/competitor-content-analysis": [
+      "Included",
+      "competitor-content-analysis"
+    ],
+    "superamped/ai-marketing-skills/competitor-discovery": [
+      "Included",
+      "competitor-discovery"
+    ],
+    "superamped/ai-marketing-skills/competitor-keyword-analysis": [
+      "Included",
+      "competitor-keyword-analysis"
+    ],
+    "superamped/ai-marketing-skills/competitor-landscape": [
+      "Included",
+      "competitor-landscape"
+    ],
+    "superamped/ai-marketing-skills/competitor-site-analysis": [
+      "Included",
+      "competitor-site-analysis"
+    ],
+    "superamped/ai-marketing-skills/conversion-audit": [
+      "Included",
+      "conversion-audit"
+    ],
+    "superamped/ai-marketing-skills/influencer-discovery": [
+      "Included",
+      "influencer-discovery"
+    ],
+    "svenja-dev/claude-code-skills/linkedin-engagement": [
+      "Runtime review"
+    ],
+    "syncfusion/maui-toolkit-ui-components-skills/syncfusion-maui-toolkit-funnel-charts": [
+      "Missing license"
+    ],
+    "syncfusion/maui-ui-components-skills/syncfusion-maui-funnel-charts": [
+      "Missing license"
+    ],
+    "syntax-syndicate/marketing-skills/ai-seo": [
+      "Unbundled link"
+    ],
+    "syntax-syndicate/marketing-skills/cold-email": [
+      "Included",
+      "cold-email-syntax-syndicat"
+    ],
+    "tabooharmony/roblox-brain/roblox-growth-design": [
+      "No matching skill at HEAD"
+    ],
+    "tamtom/gplay-cli-skills/gplay-ppp-pricing": [
+      "Rights review"
+    ],
+    "tech-leads-club/agent-skills/ai-pricing": [
+      "Included",
+      "ai-pricing"
+    ],
+    "tech-leads-club/agent-skills/ai-ugc-ads": [
+      "Included",
+      "ai-ugc-ads"
+    ],
+    "tech-leads-club/agent-skills/expansion-retention": [
+      "Included",
+      "expansion-retention"
+    ],
+    "tfcbot/rawugc-skills/rawugc-api": [
+      "Included",
+      "rawugc-api"
+    ],
+    "tfcbot/rawugc-skills/ugc-b2c": [
+      "Included",
+      "ugc-b2c"
+    ],
+    "tfcbot/rawugc-skills/ugc-fashion": [
+      "Included",
+      "ugc-fashion"
+    ],
+    "tfcbot/rawugc-skills/ugc-lifestyle-broll": [
+      "Included",
+      "ugc-lifestyle-broll"
+    ],
+    "tfcbot/rawugc-skills/ugc-saas": [
+      "Included",
+      "ugc-saas"
+    ],
+    "tfcbot/rawugc-skills/ugc-skincare": [
+      "Included",
+      "ugc-skincare"
+    ],
+    "tfcbot/rawugc-skills/ugc-supplements": [
+      "Included",
+      "ugc-supplements"
+    ],
+    "thatrebeccarae/claude-marketing/aeo-geo-optimizer": [
+      "Rights review"
+    ],
+    "thatrebeccarae/claude-marketing/cold-email-outreach": [
+      "Included",
+      "cold-email-outreach"
+    ],
+    "thatrebeccarae/claude-marketing/competitor-ads-analyst": [
+      "Included",
+      "competitor-ads-analyst"
+    ],
+    "thatrebeccarae/claude-marketing/copywriting-frameworks": [
+      "Included",
+      "copywriting-frameworks"
+    ],
+    "thatrebeccarae/claude-marketing/landing-page-optimizer": [
+      "Included",
+      "landing-page-optimizer"
+    ],
+    "thatrebeccarae/claude-marketing/programmatic-seo": [
+      "Included",
+      "programmatic-seo-thatrebeccarae"
+    ],
+    "thatrebeccarae/claude-marketing/retention-churn-prevention": [
+      "Included",
+      "retention-churn-prevention"
+    ],
+    "thecraighewitt/sales-skills/cold-email": [
+      "Included",
+      "cold-email-thecraighewitt"
+    ],
+    "thecraighewitt/skills/referral-intro": [
+      "Included",
+      "referral-intro"
+    ],
+    "thecraighewitt/skills/retention-editing": [
+      "Included",
+      "retention-editing"
+    ],
+    "travisjneuman/.claude/brand-identity": [
+      "Needs host repository"
+    ],
+    "travisjneuman/.claude/growth-engineering": [
+      "Needs host repository"
+    ],
+    "travisjneuman/.claude/newsletter-creator": [
+      "Unbundled link"
+    ],
+    "twilio/ai/twilio-messaging-channel-advisor": [
+      "Binary or large resource"
+    ],
+    "twilio/ai/twilio-messaging-overview": [
+      "Binary or large resource"
+    ],
+    "twilio/ai/twilio-messaging-services": [
+      "Binary or large resource"
+    ],
+    "twilio/ai/twilio-messaging-webhooks": [
+      "Binary or large resource"
+    ],
+    "useosint/skills/geolocate-from-pixels": [
+      "Relevance review"
+    ],
+    "useosint/skills/pattern-of-life-from-socials": [
+      "Agent-specific execution"
+    ],
+    "useosint/skills/what-an-email-reveals": [
+      "Agent-specific execution"
+    ],
+    "varnan-tech/opendirectory/email-newsletter": [
+      "Included",
+      "email-newsletter"
+    ],
+    "varnan-tech/opendirectory/linkedin-post-generator": [
+      "Nonportable file"
+    ],
+    "varnan-tech/opendirectory/newsletter-digest": [
+      "Nonportable file"
+    ],
+    "vercel-labs/json-render/react-email": [
+      "Included",
+      "react-email"
+    ],
+    "vivy-yi/xiaohongshu-skills/brand-operation": [
+      "Missing license"
+    ],
+    "vivy-yi/xiaohongshu-skills/copywriting-skills": [
+      "Missing license"
+    ],
+    "vivy-yi/xiaohongshu-skills/growth-hacking": [
+      "Missing license"
+    ],
+    "vivy-yi/xiaohongshu-skills/influencer-matrix": [
+      "Missing license"
+    ],
+    "vivy-yi/xiaohongshu-skills/referral-growth": [
+      "Missing license"
+    ],
+    "vivy-yi/xiaohongshu-skills/seeding-copywriting": [
+      "Missing license"
+    ],
+    "vm0-ai/vm0-skills/competitor-matrix": [
+      "Missing license"
+    ],
+    "vm0-ai/vm0-skills/copywriting": [
+      "Missing license"
+    ],
+    "vstorm-co/content-skills/content-linkedin": [
+      "Binary or large resource"
+    ],
+    "vtex/skills/sales-app-extensibility": [
+      "Missing license"
+    ],
+    "vyralcontent/content-skills/viral-tiktok-content": [
+      "Included",
+      "viral-tiktok-content"
+    ],
+    "warpdotdev/common-skills/brandalf": [
+      "Included",
+      "brandalf"
+    ],
+    "wdavidturner/product-skills/positioning-canvas": [
+      "Included",
+      "positioning-canvas-wdavidturner"
+    ],
+    "whawkinsiv/solo-founder-skills/landing-page": [
+      "Included",
+      "landing-page-whawkinsiv"
+    ],
+    "whyashthakker/agent-skills-marketing/affiliate-program-planner": [
+      "Nonportable file"
+    ],
+    "whyashthakker/agent-skills-marketing/conversion-rate-auditor": [
+      "Nonportable file"
+    ],
+    "whyashthakker/agent-skills-marketing/influencer-brief": [
+      "Nonportable file"
+    ],
+    "whyashthakker/agent-skills-marketing/marketing-funnel-mapper": [
+      "Nonportable file"
+    ],
+    "whyashthakker/agent-skills-marketing/newsletter-strategy-builder": [
+      "Nonportable file"
+    ],
+    "whyashthakker/agent-skills-marketing/partnership-outreach-writer": [
+      "Nonportable file"
+    ],
+    "whyashthakker/agent-skills-marketing/product-launch-marketer": [
+      "Nonportable file"
+    ],
+    "whyashthakker/agent-skills-marketing/retention-marketing-planner": [
+      "Nonportable file"
+    ],
+    "whyashthakker/agent-skills-marketing/webinar-funnel-planner": [
+      "Nonportable file"
+    ],
+    "wondelai/skills/cro-methodology": [
+      "Included",
+      "cro-methodology"
+    ],
+    "wondelai/skills/influence-psychology": [
+      "Relevance review"
+    ],
+    "wondelai/skills/one-page-marketing": [
+      "Rights review"
+    ],
+    "wondelai/skills/scorecard-marketing": [
+      "Included",
+      "scorecard-marketing"
+    ],
+    "wondelai/skills/storybrand-messaging": [
+      "Included",
+      "storybrand-messaging"
+    ],
+    "wshaddix/dotnet-skills/dotnet-messaging-patterns": [
+      "Missing license"
+    ],
+    "yashaiguy-dev/sales-page-copywriting-skill/sales-page-copywriting": [
+      "Included",
+      "sales-page-copywriting"
+    ],
+    "yoanbernabeu/producthunt-skills/ph-competitor-analysis": [
+      "Included",
+      "ph-competitor-analysis"
+    ],
+    "yoanbernabeu/producthunt-skills/ph-conversion-tracking": [
+      "Included",
+      "ph-conversion-tracking"
+    ],
+    "yoanbernabeu/producthunt-skills/ph-newsletter-pitch": [
+      "Included",
+      "ph-newsletter-pitch"
+    ],
+    "yuniorglez/gemini-elite-core/programmatic-seo-pro": [
+      "Missing license"
+    ],
+    "zubair-trabzada/geo-seo-claude/geo": [
+      "Needs host repository"
+    ],
+    "zubair-trabzada/geo-seo-claude/geo-audit": [
+      "Needs host repository"
+    ],
+    "zubair-trabzada/geo-seo-claude/geo-brand-mentions": [
+      "Included",
+      "geo-brand-mentions"
+    ],
+    "zubair-trabzada/geo-seo-claude/geo-citability": [
+      "Rights review"
+    ],
+    "zubair-trabzada/geo-seo-claude/geo-compare": [
+      "Included",
+      "geo-compare"
+    ],
+    "zubair-trabzada/geo-seo-claude/geo-content": [
+      "Rights review"
+    ],
+    "zubair-trabzada/geo-seo-claude/geo-crawlers": [
+      "Needs host repository"
+    ],
+    "zubair-trabzada/geo-seo-claude/geo-llmstxt": [
+      "Agent-specific execution"
+    ],
+    "zubair-trabzada/geo-seo-claude/geo-platform-optimizer": [
+      "Included",
+      "geo-platform-optimizer"
+    ],
+    "zubair-trabzada/geo-seo-claude/geo-proposal": [
+      "Included",
+      "geo-proposal"
+    ],
+    "zubair-trabzada/geo-seo-claude/geo-prospect": [
+      "Included",
+      "geo-prospect"
+    ],
+    "zubair-trabzada/geo-seo-claude/geo-report": [
+      "Included",
+      "geo-report"
+    ],
+    "zubair-trabzada/geo-seo-claude/geo-report-pdf": [
+      "Needs host repository"
+    ],
+    "zubair-trabzada/geo-seo-claude/geo-schema": [
+      "Needs host repository"
+    ],
+    "zubair-trabzada/geo-seo-claude/geo-technical": [
+      "Included",
+      "geo-technical"
+    ]
+  }
+}

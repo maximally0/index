@@ -1,0 +1,27 @@
+{
+  "name": "Growth",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Intermediate",
+  "description": "Growth skills for indie Apple developers — user acquisition, analytics interpretation, press/media outreach, community building, and indie business operations.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Growth for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Growth to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "rshankras",
+  "source": {
+    "repository": "rshankras/claude-code-apple-skills",
+    "revision": "b0ae414a3765452a7f16760f740e30b862ff7f30",
+    "path": "skills/growth/SKILL.md",
+    "license": "MIT"
+  }
+}

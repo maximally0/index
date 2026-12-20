@@ -1,0 +1,27 @@
+{
+  "name": "Lead magnet design",
+  "category": "Sales",
+  "subcategory": "Prospecting",
+  "difficulty": "Advanced",
+  "description": "Designing lead magnets that earn the email.",
+  "inputs": [
+    "an offer and anonymous account notes"
+  ],
+  "outputs": [
+    "a sales recommendation and next steps"
+  ],
+  "prompts": [
+    "Use Lead magnet design for a small team selling scheduling software to dental clinics. I can share an offer and anonymous account notes. Ask for missing facts. Draft only.",
+    "Apply Lead magnet design to my brief and prepare a sales recommendation and next steps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "rampstackco",
+  "source": {
+    "repository": "rampstackco/claude-skills",
+    "revision": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b",
+    "path": "skills/lead-magnet-design/SKILL.md",
+    "license": "MIT"
+  }
+}

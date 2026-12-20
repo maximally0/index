@@ -1,0 +1,36 @@
+{
+  "name": "Paid ads",
+  "category": "Paid media",
+  "subcategory": "Advertising",
+  "difficulty": "Advanced",
+  "description": "When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms.",
+  "inputs": [
+    "a campaign brief, spend limit and conversion goal"
+  ],
+  "outputs": [
+    "a media recommendation with checks before spending"
+  ],
+  "prompts": [
+    "Use Paid ads for a local workshop launching online bookings. I can share a campaign brief, spend limit and conversion goal. Ask for missing facts. Draft only.",
+    "Apply Paid ads to my brief and prepare a media recommendation with checks before spending. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "GA4",
+    "Google Ads",
+    "Google Analytics",
+    "LinkedIn Ads",
+    "Meta Ads",
+    "Slack",
+    "TikTok Ads",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "aaaaqwq",
+  "source": {
+    "repository": "aaaaqwq/agi-super-team",
+    "revision": "505d626d5b9442fc94e922e04e816ee515e6ad6b",
+    "path": "skills/paid-ads/SKILL.md",
+    "license": "MIT"
+  }
+}

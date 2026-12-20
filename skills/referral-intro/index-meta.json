@@ -1,0 +1,27 @@
+{
+  "name": "Referral intro",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Advanced",
+  "description": "Ask for a warm introduction, build a referral program, or systematize their referral channel.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Referral intro for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Referral intro to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "thecraighewitt",
+  "source": {
+    "repository": "thecraighewitt/skills",
+    "revision": "fdbf39b61fbc8cb7cea67949bfb5e8fc567bbc51",
+    "path": "sales/referral-intro/SKILL.md",
+    "license": "MIT"
+  }
+}

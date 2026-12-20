@@ -1,0 +1,30 @@
+{
+  "name": "Build a brand",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Advanced",
+  "description": "Use when the user asks for build a brand or a task matching the examples below.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Build a brand for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Build a brand to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "MCP connector",
+    "Agent delegation"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "pika-labs",
+  "source": {
+    "repository": "pika-labs/pika-plugins",
+    "revision": "f27b3ba28a7be7c5f3a74d8fdd54b770f5d8157b",
+    "path": "skills/build-a-brand/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

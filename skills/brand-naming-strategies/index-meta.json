@@ -1,0 +1,30 @@
+{
+  "name": "Brand naming strategies",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "difficulty": "Advanced",
+  "description": "Use when naming or renaming a company, product, or startup, generating or scoring name candidates, or checking domain and trademark availability for a name.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Brand naming strategies for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Brand naming strategies to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Salesforce",
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "mike-coulbourn",
+  "source": {
+    "repository": "mike-coulbourn/claude-vibes",
+    "revision": "1f8b5083ab2406d71b16fbc06e80c21f4b1f1235",
+    "path": "plugins/vibes/skills/brand-naming-strategies/SKILL.md",
+    "license": "MIT"
+  }
+}

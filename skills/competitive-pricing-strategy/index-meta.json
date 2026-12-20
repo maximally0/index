@@ -1,0 +1,29 @@
+{
+  "name": "Competitive pricing strategy",
+  "category": "Research",
+  "subcategory": "Competition",
+  "difficulty": "Advanced",
+  "description": "Build an evidence-based competitive pricing strategy for ecommerce products.",
+  "inputs": [
+    "your offer, margins, buyer segments and prices"
+  ],
+  "outputs": [
+    "pricing options with risks"
+  ],
+  "prompts": [
+    "Use Competitive pricing strategy for a small team selling scheduling software to dental clinics. I can share your offer, margins, buyer segments and prices. Ask for missing facts. Draft only.",
+    "Apply Competitive pricing strategy to my brief and prepare pricing options with risks. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Shopify"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "nexscope-ai",
+  "source": {
+    "repository": "nexscope-ai/ecommerce-skills",
+    "revision": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+    "path": "competitive-pricing-strategy/SKILL.md",
+    "license": "MIT"
+  }
+}

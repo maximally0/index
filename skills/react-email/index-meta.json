@@ -1,0 +1,27 @@
+{
+  "name": "React email",
+  "category": "Lifecycle",
+  "subcategory": "Messaging",
+  "difficulty": "Intermediate",
+  "description": "React Email renderer for json-render that turns JSON specs into HTML or plain-text emails using @react-email/components and @react-email/render.",
+  "inputs": [
+    "a customer stage, trigger and desired action"
+  ],
+  "outputs": [
+    "a customer journey and messages to review"
+  ],
+  "prompts": [
+    "Use React email for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Apply React email to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "vercel-labs",
+  "source": {
+    "repository": "vercel-labs/json-render",
+    "revision": "de53b44e40a75f3908eac3eac7aa5ef4763c415a",
+    "path": "skills/react-email/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

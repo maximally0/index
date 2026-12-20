@@ -1,0 +1,21 @@
+{
+  "name": "Map the alternatives",
+  "category": "Research",
+  "subcategory": "Competition",
+  "difficulty": "Intermediate",
+  "description": "See what your buyer would do if you disappeared.",
+  "inputs": [
+    "three competing offers, prices if known and a buying situation"
+  ],
+  "outputs": [
+    "a comparison grid and two interview hypotheses"
+  ],
+  "prompts": [
+    "Compare our $40 hands-on bread class with a free video and a $15 recipe book for beginners who failed twice.",
+    "Use my own example instead. Ask for three competing offers, prices if known and a buying situation and help me produce a comparison grid and two interview hypotheses."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

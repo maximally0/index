@@ -1,0 +1,27 @@
+{
+  "name": "AI citation mix strategist",
+  "category": "Search",
+  "subcategory": "AI search",
+  "difficulty": "Intermediate",
+  "description": "Analyzes which owned, earned, institutional, competitive, and social sources shape AI answers, benchmarks a brand against its category, and recommends channel investment.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use AI citation mix strategist for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply AI citation mix strategist to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "retieedra-profound",
+  "source": {
+    "repository": "retieedra-profound/skills-marketing-library",
+    "revision": "0c52eaafdf001ff5f82f3194615d056c12260e49",
+    "path": "profound/ai-citation-mix-strategist/SKILL.md",
+    "license": "MIT"
+  }
+}

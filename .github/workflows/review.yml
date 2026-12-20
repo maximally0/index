@@ -1,0 +1,19 @@
+name: Review sources
+on:
+  schedule:
+    - cron: "21 5 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python tools/upstream.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: python tools/links.py

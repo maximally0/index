@@ -1,0 +1,29 @@
+{
+  "name": "Social media analyzer",
+  "category": "Analytics",
+  "subcategory": "Measurement",
+  "difficulty": "Advanced",
+  "description": "Score social performance: engagement rate, reach, ROI per platform, benchmarks.",
+  "inputs": [
+    "Post impressions, engagement and campaign cost"
+  ],
+  "outputs": [
+    "Calculated engagement and performance metrics"
+  ],
+  "prompts": [
+    "Use Social media analyzer for a local workshop launching online bookings. I can share Post impressions, engagement and campaign cost. Ask for missing facts. Draft only.",
+    "Apply Social media analyzer to my brief and prepare Calculated engagement and performance metrics. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Python 3.11+"
+  ],
+  "cost": "Free local runtime",
+  "mode": "Scripts",
+  "author": "alirezarezvani",
+  "source": {
+    "repository": "alirezarezvani/claude-skills",
+    "revision": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "marketing-skill/skills/social-media-analyzer/SKILL.md",
+    "license": "MIT"
+  }
+}

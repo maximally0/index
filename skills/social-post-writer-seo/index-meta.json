@@ -1,0 +1,27 @@
+{
+  "name": "Social post writer SEO",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Intermediate",
+  "description": "Social Media Strategist and Content Writer.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use Social post writer SEO for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply Social post writer SEO to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "sickn33",
+  "source": {
+    "repository": "sickn33/antigravity-awesome-skills",
+    "revision": "8d8669e867541f05c3f4de63ccd7d3a15f497452",
+    "path": "plugins/agentic-awesome-skills/skills/social-post-writer-seo/SKILL.md",
+    "license": "MIT"
+  }
+}

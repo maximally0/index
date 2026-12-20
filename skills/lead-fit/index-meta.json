@@ -1,0 +1,21 @@
+{
+  "name": "Score a prospect list",
+  "category": "Sales",
+  "subcategory": "Qualification",
+  "difficulty": "Intermediate",
+  "description": "Prioritise accounts using buying signals you can actually verify.",
+  "inputs": [
+    "target buyer, exclusions and anonymised account notes"
+  ],
+  "outputs": [
+    "a ranked queue with missing evidence and research questions"
+  ],
+  "prompts": [
+    "We sell onboarding to teams hiring 10 people. A announced 15 openings yesterday. B has 40 employees and no hiring data. Rank them.",
+    "Use my own example instead. Ask for target buyer, exclusions and anonymised account notes and help me produce a ranked queue with missing evidence and research questions."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

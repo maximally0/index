@@ -1,0 +1,30 @@
+{
+  "name": "UGC ads",
+  "category": "Paid media",
+  "subcategory": "Advertising",
+  "difficulty": "Advanced",
+  "description": "Use when the user asks for ugc ads or a task matching the examples below.",
+  "inputs": [
+    "a campaign brief, spend limit and conversion goal"
+  ],
+  "outputs": [
+    "a media recommendation with checks before spending"
+  ],
+  "prompts": [
+    "Use UGC ads for a local workshop launching online bookings. I can share a campaign brief, spend limit and conversion goal. Ask for missing facts. Draft only.",
+    "Apply UGC ads to my brief and prepare a media recommendation with checks before spending. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "MCP connector",
+    "Web access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "pika-labs",
+  "source": {
+    "repository": "pika-labs/pika-plugins",
+    "revision": "f27b3ba28a7be7c5f3a74d8fdd54b770f5d8157b",
+    "path": "skills/ugc-ads/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

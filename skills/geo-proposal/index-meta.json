@@ -1,0 +1,32 @@
+{
+  "name": "GEO proposal",
+  "category": "Search",
+  "subcategory": "AI search",
+  "difficulty": "Advanced",
+  "description": "Auto-generate a professional, client-ready GEO service proposal from audit data.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use GEO proposal for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply GEO proposal to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Google Analytics",
+    "Search Console",
+    "Slack",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "zubair-trabzada",
+  "source": {
+    "repository": "zubair-trabzada/geo-seo-claude",
+    "revision": "989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c",
+    "path": "skills/geo-proposal/SKILL.md",
+    "license": "MIT"
+  }
+}

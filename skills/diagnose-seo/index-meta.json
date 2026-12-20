@@ -1,0 +1,31 @@
+{
+  "name": "Diagnose SEO",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Advanced",
+  "description": "Structured diagnostic for technical SEO problems.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use Diagnose SEO for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply Diagnose SEO to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Search Console",
+    "MCP connector",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "calm-north",
+  "source": {
+    "repository": "calm-north/seojuice-skills",
+    "revision": "c1f633bea512365ba04477076369e418ecc82ffd",
+    "path": "skills/diagnose-seo/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Copywriting prose creator",
+  "category": "Social",
+  "subcategory": "Communities and creators",
+  "difficulty": "Advanced",
+  "description": "Codifies how a person or brand writes — lexicon, syntax, rhythm, structure, signature moves — into a PROSE.md guide, independent of emotional tone.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use Copywriting prose creator for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply Copywriting prose creator to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Mailchimp"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "samber",
+  "source": {
+    "repository": "samber/cc-skills",
+    "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+    "path": "skills/copywriting-prose-creator/SKILL.md",
+    "license": "MIT"
+  }
+}

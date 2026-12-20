@@ -1,0 +1,27 @@
+{
+  "name": "Churn prediction",
+  "category": "Lifecycle",
+  "subcategory": "Retention",
+  "difficulty": "Intermediate",
+  "description": "Identify at-risk customers using behavioral signals, engagement patterns, and health indicators before they cancel",
+  "inputs": [
+    "retention cohorts and cancellation feedback"
+  ],
+  "outputs": [
+    "a churn assessment and intervention plan"
+  ],
+  "prompts": [
+    "Use Churn prediction for a local workshop launching online bookings. I can share retention cohorts and cancellation feedback. Ask for missing facts. Draft only.",
+    "Apply Churn prediction to my brief and prepare a churn assessment and intervention plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "guia-matthieu",
+  "source": {
+    "repository": "guia-matthieu/clawfu-skills",
+    "revision": "4108f5c010ccaa8b5707fa05ca1d888ae167e548",
+    "path": "skills/customer-success/churn-prediction/SKILL.md",
+    "license": "MIT"
+  }
+}

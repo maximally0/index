@@ -1,0 +1,31 @@
+{
+  "name": "Growth strategy · openclaudia",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "difficulty": "Advanced",
+  "description": "Build a growth strategy with frameworks, metrics, and experimentation.",
+  "inputs": [
+    "an offer, audience and business goal"
+  ],
+  "outputs": [
+    "a prioritised plan with trade-offs"
+  ],
+  "prompts": [
+    "Use Growth strategy · openclaudia for a small team selling scheduling software to dental clinics. I can share an offer, audience and business goal. Ask for missing facts. Draft only.",
+    "Apply Growth strategy · openclaudia to my brief and prepare a prioritised plan with trade-offs. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Notion",
+    "Slack",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "openclaudia",
+  "source": {
+    "repository": "openclaudia/openclaudia-skills",
+    "revision": "673e282fedfd03a644c3ee57c7fa3e64be270d18",
+    "path": "skills/growth-strategy/SKILL.md",
+    "license": "MIT"
+  }
+}

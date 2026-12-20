@@ -1,0 +1,21 @@
+{
+  "name": "Calculate an acquisition ceiling",
+  "category": "Analytics",
+  "subcategory": "Profitability",
+  "difficulty": "Advanced",
+  "description": "Find how much you can afford to pay for a customer.",
+  "inputs": [
+    "price, variable costs, refunds, conversion and profit target"
+  ],
+  "outputs": [
+    "a break-even cost, target cost and sensitivity table"
+  ],
+  "prompts": [
+    "Each seat is $40, materials cost $10, fees $2 and we need $8 profit. No refunds. Compare click conversion of 1%, 2% and 3%.",
+    "Use my own example instead. Ask for price, variable costs, refunds, conversion and profit target and help me produce a break-even cost, target cost and sensitivity table."
+  ],
+  "dependencies": [],
+  "cost": "Free",
+  "mode": "Instructions",
+  "author": "Paramam"
+}

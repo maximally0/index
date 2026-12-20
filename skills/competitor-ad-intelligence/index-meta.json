@@ -1,0 +1,34 @@
+{
+  "name": "Competitor ad intelligence",
+  "category": "Research",
+  "subcategory": "Competition",
+  "difficulty": "Advanced",
+  "description": "Scrape competitor ads from Meta, TikTok, Google, and LinkedIn ad libraries, analyze creative patterns (hooks, formats, CTAs), reverse-engineer landing page funnels, and produce a…",
+  "inputs": [
+    "your offer, two alternatives and public evidence"
+  ],
+  "outputs": [
+    "a competitive comparison with evidence gaps"
+  ],
+  "prompts": [
+    "Use Competitor ad intelligence for a small team selling scheduling software to dental clinics. I can share your offer, two alternatives and public evidence. Ask for missing facts. Draft only.",
+    "Apply Competitor ad intelligence to my brief and prepare a competitive comparison with evidence gaps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Google Ads",
+    "LinkedIn Ads",
+    "Meta Ads",
+    "TikTok Ads",
+    "API access",
+    "Web access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "gooseworks-ai",
+  "source": {
+    "repository": "gooseworks-ai/goose-skills",
+    "revision": "885edb542d6e4e526d4a9ad2844a3771be248810",
+    "path": "skills/shared/competitor-ad-intelligence/SKILL.md",
+    "license": "MIT"
+  }
+}

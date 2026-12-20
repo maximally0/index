@@ -1,0 +1,29 @@
+{
+  "name": "GEO AEO optimization",
+  "category": "Search",
+  "subcategory": "AI search",
+  "difficulty": "Advanced",
+  "description": "Optimize content for AI search engines (ChatGPT, Perplexity, Claude, Gemini) and featured snippets.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use GEO AEO optimization for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply GEO AEO optimization to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "schwepps",
+  "source": {
+    "repository": "schwepps/skills",
+    "revision": "8aa9a4e0eec8bdcbcc51dff95ce4bdbdb5edde01",
+    "path": "geo-aeo-optimization/SKILL.md",
+    "license": "MIT"
+  }
+}

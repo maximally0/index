@@ -1,0 +1,30 @@
+{
+  "name": "AEO optimizer",
+  "category": "Search",
+  "subcategory": "AI search",
+  "difficulty": "Advanced",
+  "description": "Optimize an article for Answer Engine Optimization (AEO) so AI engines like ChatGPT, Perplexity, and Claude can extract, quote, and cite it.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use AEO optimizer for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply AEO optimizer to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access",
+    "Web access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "mohitagw15856",
+  "source": {
+    "repository": "mohitagw15856/pm-claude-skills",
+    "revision": "f9cee40042d92508aa5812ecc6c1e8851db92b9b",
+    "path": "skills/aeo-optimizer/SKILL.md",
+    "license": "MIT"
+  }
+}

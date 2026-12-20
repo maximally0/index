@@ -1,0 +1,27 @@
+{
+  "name": "TikTok shop ads",
+  "category": "Paid media",
+  "subcategory": "Advertising",
+  "difficulty": "Intermediate",
+  "description": "TikTok Shop advertising strategy and campaign management.",
+  "inputs": [
+    "a campaign brief, spend limit and conversion goal"
+  ],
+  "outputs": [
+    "a media recommendation with checks before spending"
+  ],
+  "prompts": [
+    "Use TikTok shop ads for a local workshop launching online bookings. I can share a campaign brief, spend limit and conversion goal. Ask for missing facts. Draft only.",
+    "Apply TikTok shop ads to my brief and prepare a media recommendation with checks before spending. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "nexscope-ai",
+  "source": {
+    "repository": "nexscope-ai/ecommerce-skills",
+    "revision": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+    "path": "tiktok-shop-ads/SKILL.md",
+    "license": "MIT"
+  }
+}

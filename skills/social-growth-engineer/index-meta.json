@@ -1,0 +1,27 @@
+{
+  "name": "Social growth engineer",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "difficulty": "Intermediate",
+  "description": "Master viral app growth engineering using proven social media strategies.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use Social growth engineer for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply Social growth engineer to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "giulioco",
+  "source": {
+    "repository": "giulioco/skills",
+    "revision": "2db17d19e51dd966c59b55148887afb2858604c2",
+    "path": "skills/social-growth-engineer/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

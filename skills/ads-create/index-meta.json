@@ -1,0 +1,27 @@
+{
+  "name": "Ads create",
+  "category": "Paid media",
+  "subcategory": "Advertising",
+  "difficulty": "Intermediate",
+  "description": "Write paid-ad concepts, copy, and creative briefs from a brand profile; text only, no image files or video.",
+  "inputs": [
+    "a campaign brief, spend limit and conversion goal"
+  ],
+  "outputs": [
+    "a media recommendation with checks before spending"
+  ],
+  "prompts": [
+    "Use Ads create for a local workshop launching online bookings. I can share a campaign brief, spend limit and conversion goal. Ask for missing facts. Draft only.",
+    "Apply Ads create to my brief and prepare a media recommendation with checks before spending. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "agricidaniel",
+  "source": {
+    "repository": "agricidaniel/claude-ads",
+    "revision": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+    "path": "plugins/paid-ads/skills/ads-create/SKILL.md",
+    "license": "MIT"
+  }
+}

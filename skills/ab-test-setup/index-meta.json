@@ -1,0 +1,29 @@
+{
+  "name": "Ab test setup",
+  "category": "Conversion",
+  "subcategory": "Testing",
+  "difficulty": "Advanced",
+  "description": "Plan, design, or implement an A/B test or experiment.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Ab test setup for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Ab test setup to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "PostHog"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "manojbajaj95",
+  "source": {
+    "repository": "manojbajaj95/claude-gtm-plugin",
+    "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+    "path": "skills/ab-test-setup/SKILL.md",
+    "license": "MIT"
+  }
+}

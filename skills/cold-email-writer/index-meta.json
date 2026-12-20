@@ -1,0 +1,29 @@
+{
+  "name": "Cold email writer",
+  "category": "Sales",
+  "subcategory": "Prospecting",
+  "difficulty": "Advanced",
+  "description": "Write personalized cold outreach emails to hiring managers and founders — specific, human, not a pitch deck",
+  "inputs": [
+    "a verified business signal and a relevant offer"
+  ],
+  "outputs": [
+    "a draft and a relevance check"
+  ],
+  "prompts": [
+    "Use Cold email writer for a small team selling scheduling software to dental clinics. I can share a verified business signal and a relevant offer. Ask for missing facts. Draft only.",
+    "Apply Cold email writer to my brief and prepare a draft and a relevance check. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "paramchoudhary",
+  "source": {
+    "repository": "paramchoudhary/resumeskills",
+    "revision": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+    "path": "skills/cold-email-writer/SKILL.md",
+    "license": "MIT"
+  }
+}

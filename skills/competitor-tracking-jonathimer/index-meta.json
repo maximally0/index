@@ -1,0 +1,30 @@
+{
+  "name": "Competitor tracking · jonathimer",
+  "category": "Analytics",
+  "subcategory": "Measurement",
+  "difficulty": "Advanced",
+  "description": "Systematic competitor analysis for developer tools.",
+  "inputs": [
+    "your offer, two alternatives and public evidence"
+  ],
+  "outputs": [
+    "a competitive comparison with evidence gaps"
+  ],
+  "prompts": [
+    "Use Competitor tracking · jonathimer for a local workshop launching online bookings. I can share your offer, two alternatives and public evidence. Ask for missing facts. Draft only.",
+    "Apply Competitor tracking · jonathimer to my brief and prepare a competitive comparison with evidence gaps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Slack",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "jonathimer",
+  "source": {
+    "repository": "jonathimer/devmarketing-skills",
+    "revision": "500b44b53220292879223a807ce0d349aafe2537",
+    "path": "skills/competitor-tracking/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Multi domain brand SEO",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "difficulty": "Intermediate",
+  "description": "Optimize brand search for a company with multiple domains (e.g.",
+  "inputs": [
+    "a target query, page text and market"
+  ],
+  "outputs": [
+    "a search assessment and proposed changes"
+  ],
+  "prompts": [
+    "Use Multi domain brand SEO for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Apply Multi domain brand SEO to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "kostja94",
+  "source": {
+    "repository": "kostja94/marketing-skills",
+    "revision": "1fd979a0d04d8f99c257526f42d4545343c6285f",
+    "path": "skills/strategies/commercial/domain/multi-domain-brand-seo/SKILL.md",
+    "license": "MIT"
+  }
+}

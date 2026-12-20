@@ -1,0 +1,27 @@
+{
+  "name": "Influencer discovery",
+  "category": "Social",
+  "subcategory": "Communities and creators",
+  "difficulty": "Intermediate",
+  "description": "Use this skill to discover and score relevant influencers across YouTube, X, blogs, newsletters, podcasts, and Instagram.",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use Influencer discovery for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply Influencer discovery to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "superamped",
+  "source": {
+    "repository": "superamped/ai-marketing-skills",
+    "revision": "5d01d5428862c4d2c2ffb86338088886c6b0f97f",
+    "path": "skills/research/influencer-discovery/SKILL.md",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Copywriting · supabase",
+  "category": "Writing",
+  "subcategory": "Copy",
+  "difficulty": "Intermediate",
+  "description": "Write or audit UI copy (buttons, labels, empty states, error messages, tooltips, form text) anywhere in the monorepo.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Copywriting · supabase for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Copywriting · supabase to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "supabase",
+  "source": {
+    "repository": "supabase/supabase",
+    "revision": "0ceff90b31ed9aef92933a91308e8b682d2a36f9",
+    "path": ".agents/skills/copywriting/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

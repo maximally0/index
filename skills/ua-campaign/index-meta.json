@@ -1,0 +1,27 @@
+{
+  "name": "Ua campaign",
+  "category": "Paid media",
+  "subcategory": "Advertising",
+  "difficulty": "Intermediate",
+  "description": "Plan or optimize paid user acquisition campaigns.",
+  "inputs": [
+    "a campaign brief, spend limit and conversion goal"
+  ],
+  "outputs": [
+    "a media recommendation with checks before spending"
+  ],
+  "prompts": [
+    "Use Ua campaign for a local workshop launching online bookings. I can share a campaign brief, spend limit and conversion goal. Ask for missing facts. Draft only.",
+    "Apply Ua campaign to my brief and prepare a media recommendation with checks before spending. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "eronred",
+  "source": {
+    "repository": "eronred/aso-skills",
+    "revision": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+    "path": "plugin/skills/ua-campaign/SKILL.md",
+    "license": "MIT"
+  }
+}

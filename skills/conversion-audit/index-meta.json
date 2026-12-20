@@ -1,0 +1,29 @@
+{
+  "name": "Conversion audit",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "difficulty": "Advanced",
+  "description": "Use this skill to run a scored 53-point conversion audit covering customer focus, narrative, copy, design, calls to action, and proof.",
+  "inputs": [
+    "a page or funnel and its target action"
+  ],
+  "outputs": [
+    "ranked changes and a measurement plan"
+  ],
+  "prompts": [
+    "Use Conversion audit for a local workshop launching online bookings. I can share a page or funnel and its target action. Ask for missing facts. Draft only.",
+    "Apply Conversion audit to my brief and prepare ranked changes and a measurement plan. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Web access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "superamped",
+  "source": {
+    "repository": "superamped/ai-marketing-skills",
+    "revision": "5d01d5428862c4d2c2ffb86338088886c6b0f97f",
+    "path": "skills/conversion/conversion-audit/SKILL.md",
+    "license": "MIT"
+  }
+}

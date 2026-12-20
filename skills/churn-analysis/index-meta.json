@@ -1,0 +1,29 @@
+{
+  "name": "Churn analysis",
+  "category": "Lifecycle",
+  "subcategory": "Retention",
+  "difficulty": "Advanced",
+  "description": "Identify at-risk accounts, understand why customers are leaving, reduce churn rate, build health scores, design save plays, or create win-back campaigns.",
+  "inputs": [
+    "retention cohorts and cancellation feedback"
+  ],
+  "outputs": [
+    "A churn risk report tailored to the specific request. This may include:"
+  ],
+  "prompts": [
+    "Use Churn analysis for a local workshop launching online bookings. I can share retention cohorts and cancellation feedback. Ask for missing facts. Draft only.",
+    "Apply Churn analysis to my brief and prepare A churn risk report tailored to the specific request. This may include:. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Slack"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "shawnpang",
+  "source": {
+    "repository": "shawnpang/startup-founder-skills",
+    "revision": "4ad31b43eef3ae3755cc57ec7e435dab4699ab44",
+    "path": "skills/churn-analysis/SKILL.md",
+    "license": "MIT"
+  }
+}

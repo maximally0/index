@@ -1,0 +1,27 @@
+{
+  "name": "Positioning ideas",
+  "category": "Brand",
+  "subcategory": "Positioning",
+  "difficulty": "Intermediate",
+  "description": "Brainstorm product positioning ideas differentiated from competitors.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Positioning ideas for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Positioning ideas to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "phuryn",
+  "source": {
+    "repository": "phuryn/pm-skills",
+    "revision": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "path": "pm-marketing-growth/skills/positioning-ideas/SKILL.md",
+    "license": "MIT"
+  }
+}

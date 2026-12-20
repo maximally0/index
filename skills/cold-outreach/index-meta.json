@@ -1,0 +1,27 @@
+{
+  "name": "Cold outreach",
+  "category": "Sales",
+  "subcategory": "Prospecting",
+  "difficulty": "Intermediate",
+  "description": "Master cold email, LinkedIn, and first-touch prospect outreach.",
+  "inputs": [
+    "an offer and anonymous account notes"
+  ],
+  "outputs": [
+    "a sales recommendation and next steps"
+  ],
+  "prompts": [
+    "Use Cold outreach for a small team selling scheduling software to dental clinics. I can share an offer and anonymous account notes. Ask for missing facts. Draft only.",
+    "Apply Cold outreach to my brief and prepare a sales recommendation and next steps. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "gtmagents",
+  "source": {
+    "repository": "gtmagents/gtm-agents",
+    "revision": "78e0419f4440bcb43bc80127e174ecf5adef1753",
+    "path": "plugins/sales-prospecting/skills/cold-outreach/SKILL.md",
+    "license": "Apache-2.0"
+  }
+}

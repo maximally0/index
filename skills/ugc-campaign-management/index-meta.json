@@ -1,0 +1,33 @@
+{
+  "name": "UGC campaign management",
+  "category": "Social",
+  "subcategory": "Communities and creators",
+  "difficulty": "Advanced",
+  "description": "Source, curate, and display user-generated content at scale with rights management, brand safety moderation, and trust-building social proof galleries",
+  "inputs": [
+    "a channel, audience and recent posts"
+  ],
+  "outputs": [
+    "a channel-specific plan and draft ideas"
+  ],
+  "prompts": [
+    "Use UGC campaign management for a local workshop launching online bookings. I can share a channel, audience and recent posts. Ask for missing facts. Draft only.",
+    "Apply UGC campaign management to my brief and prepare a channel-specific plan and draft ideas. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "IG_ACCESS_TOKEN",
+    "IG_USER_ID",
+    "Meta Ads",
+    "Shopify",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "finsilabs",
+  "source": {
+    "repository": "finsilabs/awesome-ecommerce-skills",
+    "revision": "fa38550a7fa27626246146dd856a5c4775fb3254",
+    "path": "skills/marketing-growth/ugc-campaign-management/SKILL.md",
+    "license": "MIT"
+  }
+}

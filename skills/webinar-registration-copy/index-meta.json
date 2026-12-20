@@ -1,0 +1,27 @@
+{
+  "name": "Webinar registration copy",
+  "category": "Writing",
+  "subcategory": "Copy",
+  "difficulty": "Intermediate",
+  "description": "Generate RMBC-structured webinar/VSL registration page copy.",
+  "inputs": [
+    "a brief, reader and sample of your writing"
+  ],
+  "outputs": [
+    "draft material and editing notes"
+  ],
+  "prompts": [
+    "Use Webinar registration copy for a local workshop launching online bookings. I can share a brief, reader and sample of your writing. Ask for missing facts. Draft only.",
+    "Apply Webinar registration copy to my brief and prepare draft material and editing notes. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [],
+  "cost": "Free instructions",
+  "mode": "Instructions",
+  "author": "coleschaffer",
+  "source": {
+    "repository": "coleschaffer/copywritingskills-rmbc",
+    "revision": "7bb0f238fd3abd42a23cc597c966351f72a239b2",
+    "path": "skills/webinar-registration-copy/SKILL.md",
+    "license": "MIT"
+  }
+}

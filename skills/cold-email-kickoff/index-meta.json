@@ -1,0 +1,32 @@
+{
+  "name": "Cold email kickoff",
+  "category": "Sales",
+  "subcategory": "Prospecting",
+  "difficulty": "Advanced",
+  "description": "Single \"start here\" orchestrator for new cold email operators.",
+  "inputs": [
+    "a verified business signal and a relevant offer"
+  ],
+  "outputs": [
+    "a draft and a relevance check"
+  ],
+  "prompts": [
+    "Use Cold email kickoff for a small team selling scheduling software to dental clinics. I can share a verified business signal and a relevant offer. Ask for missing facts. Draft only.",
+    "Apply Cold email kickoff to my brief and prepare a draft and a relevance check. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "MILLIONVERIFIER_API_KEY",
+    "PROSPEO_API_KEY",
+    "SMARTLEAD_API_KEY",
+    "API access"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "growthenginenowoslawski",
+  "source": {
+    "repository": "growthenginenowoslawski/coldoutboundskills",
+    "revision": "0392af64d11102b95b758760c709bdc32030b0bc",
+    "path": "skills/cold-email-kickoff/SKILL.md",
+    "license": "MIT"
+  }
+}

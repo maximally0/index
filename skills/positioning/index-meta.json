@@ -1,0 +1,30 @@
+{
+  "name": "Positioning",
+  "category": "Brand",
+  "subcategory": "Positioning",
+  "difficulty": "Advanced",
+  "description": "Help users define the strategic context for their product by identifying the right competitive alternatives, unique value drivers, and target segments to win a market category.",
+  "inputs": [
+    "a product, audience and examples of existing messaging"
+  ],
+  "outputs": [
+    "a brand recommendation with examples"
+  ],
+  "prompts": [
+    "Use Positioning for a small team selling scheduling software to dental clinics. I can share a product, audience and examples of existing messaging. Ask for missing facts. Draft only.",
+    "Apply Positioning to my brief and prepare a brand recommendation with examples. Show your evidence and flag uncertainties. Ask before using external services."
+  ],
+  "dependencies": [
+    "Notion",
+    "Salesforce"
+  ],
+  "cost": "Check provider",
+  "mode": "Check tools",
+  "author": "refoundai",
+  "source": {
+    "repository": "refoundai/lenny-skills",
+    "revision": "13598cc54e09399bc1bc1398b0fca284110efb2f",
+    "path": "skills/positioning/SKILL.md",
+    "license": "MIT"
+  }
+}
