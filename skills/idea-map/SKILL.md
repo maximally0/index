@@ -19,4 +19,4 @@ Return five hooks with formats, evidence and next steps. Separate supplied facts
 
 ## Try it
 
-Students ask why bread dough stays flat. I teach a Saturday class and have photos of two loaves made at different temperatures. Plan my week.
+Sales managers ask which deals to review on Monday. We have a sample pipeline and a screenshot of our Slack alert. Plan five LinkedIn posts around that question.

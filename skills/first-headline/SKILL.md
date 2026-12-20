@@ -19,4 +19,4 @@ Return three headline options and a recommended first screen. Separate supplied 
 
 ## Try it
 
-My Saturday bread class teaches first-time bakers to check if dough is rising. Everyone takes home a loaf. People can reserve a seat online. Write my first screen.
+We sell software to B2B sales managers. It checks HubSpot every morning and sends a Slack alert for deals with no activity in 14 days. Write our homepage headline and invite visitors to book a demo.

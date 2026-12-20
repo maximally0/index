@@ -19,4 +19,4 @@ Return three prioritised edits with a way to test each. Separate supplied facts 
 
 ## Try it
 
-My page says “Unlock potential. Enrol.” The course costs $40 and runs Saturday. Visitors must book a seat. Audit it.
+Our homepage says “Unlock revenue intelligence. Get started.” We send sales managers a daily Slack alert for stalled HubSpot deals. The button opens a demo calendar. What might stop a visitor from clicking?

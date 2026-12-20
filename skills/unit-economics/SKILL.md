@@ -19,4 +19,4 @@ Return a break-even cost, target cost and sensitivity table. Separate supplied f
 
 ## Try it
 
-Each seat is $40, materials cost $10, fees $2 and we need $8 profit. No refunds. Compare click conversion of 1%, 2% and 3%.
+Our annual plan costs $1,200. Delivery and support cost $300 per account and processing costs $36. We need $400 contribution in year one. No refunds. Model click-to-paid rates of 1%, 2% and 3%.

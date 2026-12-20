@@ -18,9 +18,9 @@ https://paramam.works/index/
 
 ## LinkedIn draft
 
-When a customer says “another bag of flour wasted”, there’s a clue in those words.
+A sales manager tells you “I spend Fridays chasing updates.”
 
-Someone selling a bread class could write “master the art of baking”. Or they could show beginners how to tell whether their dough is rising.
+Your SaaS homepage says “Unlock revenue intelligence.” What if it said “See which deals went quiet” and showed the exact Slack alert a manager gets each morning?
 
 That’s the first exercise in Index by Paramam. Start with a customer’s words. Write three headlines. Check which one makes a promise you can keep.
 

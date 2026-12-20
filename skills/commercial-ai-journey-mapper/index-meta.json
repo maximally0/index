@@ -11,7 +11,7 @@
     "a search assessment and proposed changes"
   ],
   "prompts": [
-    "Use Commercial AI journey mapper for a local workshop launching online bookings. I can share a target query, page text and market. Ask for missing facts. Draft only.",
+    "Use Commercial AI journey mapper for a B2B SaaS team launching stalled-deal alerts for sales managers. I can share a target query, page text and market. Ask for missing facts. Draft only.",
     "Apply Commercial AI journey mapper to my brief and prepare a search assessment and proposed changes. Show your evidence and flag uncertainties. Ask before using external services."
   ],
   "dependencies": [],

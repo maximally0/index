@@ -19,4 +19,4 @@ Return a ranked shortlist and a two-week campaign. Separate supplied facts from 
 
 ## Try it
 
-I have five hours a week, no ad budget and access to a bakers’ newsletter and a local market. I want 10 class bookings.
+I have five hours a week, no ad budget, a sales operations newsletter and access to a founder community. I want ten qualified demos.

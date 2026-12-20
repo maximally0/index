@@ -11,7 +11,7 @@
     "a countdown, launch checklist and fallback plan"
   ],
   "prompts": [
-    "Rehearse a Friday launch for our online class with one founder, a signup form and an email list.",
+    "Rehearse our Friday launch of Slack alerts for HubSpot. We have two founders, a demo calendar and 40 beta users.",
     "Use my own example instead. Ask for offer, date, channels, owners and first action and help me produce a countdown, launch checklist and fallback plan."
   ],
   "dependencies": [],

@@ -5,7 +5,7 @@ An **agent** is an AI assistant that can work through several steps and use tool
 ## 1. Start with a chat
 
 1. Open [the first exercise](https://paramam.works/index/#start). Leave “Write my homepage headline” selected.
-2. Select **Copy skill + example**. The page copies a writing method and a brief about a Saturday bread class.
+2. Select **Copy skill + example**. The page copies a writing method and a brief about a B2B sales tool.
 3. Open a fresh conversation in [ChatGPT](https://chatgpt.com/) or [Claude](https://claude.ai/). Click where you normally type. Paste with Ctrl+V on Windows, Command+V on Mac or a long press on mobile. Send.
 4. Look for three headlines, a recommendation, a sentence and a button. Check that nobody invented a price or a guarantee. Then replace the sample brief with your own facts.
 
@@ -17,7 +17,7 @@ This gives the current conversation context. It does not save a skill to your ma
 
 Already using a coding assistant? Install the complete folder so the assistant can find it next time. Choose **one** method.
 
-**With a file manager** open the [release](https://github.com/maximally0/index/releases/tag/v1.0.0), download Source code (zip) and extract it. Open `skills`, find `first-headline` and copy that whole folder to the destination below **inside the project you want to work in**. Create missing folders. A dot at the beginning of a name is intentional. Show hidden files in Explorer or press Command+Shift+Period in Finder. Reopen your assistant.
+**With a file manager** open the [release](https://github.com/maximally0/index/releases/tag/v1.1.0), download Source code (zip) and extract it. Open `skills`, find `first-headline` and copy that whole folder to the destination below **inside the project you want to work in**. Create missing folders. A dot at the beginning of a name is intentional. Show hidden files in Explorer or press Command+Shift+Period in Finder. Reopen your assistant.
 
 **With a command** install [Node.js LTS](https://nodejs.org/en/download) and [Git](https://git-scm.com/downloads) if missing. A terminal is a window for typing commands. Open a new empty project folder. In Windows Explorer right-click inside it and choose Open in Terminal. On Mac right-click the folder in Finder, then Services → New Terminal at Folder. In Cursor choose Terminal → New Terminal. Paste just one command below and press Enter. Approve the skills package only if you trust it. Choose project scope and copy when asked. Review the selected skills before confirming. The first download can take time.
 
@@ -43,7 +43,7 @@ npx skills add maximally0/index --skill first-headline -a codex
 
 ### Cursor
 
-Place the folder under `.cursor/skills/`. In Agent chat ask “Use first-headline to write the first screen for my workshop.” Include the buyer, offer and one fact. [Cursor skills guide](https://cursor.com/docs/context/skills)
+Place the folder under `.cursor/skills/`. In Agent chat ask “Use first-headline to write the first screen for my B2B sales tool.” Include the buyer, offer and one fact. [Cursor skills guide](https://cursor.com/docs/context/skills)
 
 ```sh
 npx skills add maximally0/index --skill first-headline -a cursor

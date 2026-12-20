@@ -19,4 +19,4 @@ Return a short style guide and a before-and-after edit. Separate supplied facts 
 
 ## Try it
 
-Our signs say “Come in for a loaf”, “Bring a friend” and “Take home a starter”. Edit “Enjoy our premium culinary experience.”
+Our app says “Pick a pipeline”, “Choose a channel” and “Send a test alert”. Edit “Unlock seamless sales intelligence now”.

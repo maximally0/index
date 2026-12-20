@@ -94,13 +94,22 @@ def build():
  for id,m in data.items():
   ranked=sorted((i for i in data if i!=id),key=lambda i:(-len(set(m['packs'])&set(data[i]['packs']))*6-(data[i]['subcategory']==m['subcategory'])*3-(m['category']==data[i]['category'])-len(set(m['capabilities'][2:])&set(data[i]['capabilities'][2:])),i))
   m['complements']=ranked[:3]
- counts=Counter(s['category'] for s in data.values())
+ external=json.loads(read('catalog/external.json'))
+ ledger=json.loads(read('catalog/import-report.json'))['entries']
+ assert {x['key'] for x in external}=={k for k,v in ledger.items() if v[0]!='Included'}
+ assert len({x['id'] for x in external})==len(external)==len({x['key'] for x in external})
+ for x in external:
+  assert x['id'] not in data and re.fullmatch('source-[0-9a-f]{14}',x['id'])
+  assert x['sourceUrl'].startswith('https://github.com/'+x['key'].rsplit('/',1)[0]) and x['category'] in cats
+  assert x['reason']==ledger[x['key']][0] and 'install' not in x
+ counts=Counter(s['category'] for s in [*data.values(),*external])
  stages=json.loads(read('catalog/learn.json'))
  assert all(s['pack'] in [p['id'] for p in packs] for s in stages)
- registry=dict(version='1.0.0',repository='https://github.com/maximally0/index',count=len(data),categories=dict(sorted(counts.items())),packs=packs,learning=stages,skills=list(data.values()))
+ registry=dict(version='1.1.0',repository='https://github.com/maximally0/index',count=len(data)+len(external),bundledCount=len(data),external=external,categories=dict(sorted(counts.items())),packs=packs,learning=stages,skills=list(data.values()))
  save('index.json',encode(registry))
  def link(i):return '['+data[i]['name'].replace('|','/')+'](../skills/'+i+'/SKILL.md)'
  listing='# The skill directory\n\n[Search and filter online](https://paramam.works/index/#catalogue) · [Install a skill](install.md) · [All packs](packs.md)\n\n'
+ listing+='The catalogue includes bundled skills and source-only listings. The latter link to original projects and may need separate tools or permission. Review files before use.\n\n'
  for cat in sorted(counts):
   listing+=f'## {cat}\n\n'
   for sub in sorted(set(m['subcategory'] for m in data.values() if m['category']==cat)):
@@ -108,6 +117,14 @@ def build():
    for i,m in data.items():
     if m['category']==cat and m['subcategory']==sub:listing+=f"- {link(i)} · {m['difficulty']} · {m['mode']}  \n  "+re.sub(r'[\[\]<>`*]','',m['description'])+'\n'
    listing+='\n'
+  listing+='### More from original projects\\n\\n'.replace('\\n','\n')
+  for x in external:
+   if x['category']!=cat:continue
+   name=re.sub(r'[<>\[\]]','',x['name'])
+   repo=x['key'].rsplit('/',1)[0]
+   ref=f"[{name}]({x['sourceUrl']})" if x['available'] else name
+   listing+=f"- {ref} · {repo} · {x['reason']}\n"
+  listing+='\n'
  save('docs/catalogue.md',listing)
  guide='# Pick a pack\n\nUse the skills in order. Pass the reviewed output from each step to the next. All starter paths work with text alone. [Where to paste commands](install.md)\n\n'
  for p in packs:
@@ -132,7 +149,7 @@ Bring {p['requires'][:1].lower()+p['requires'][1:]}. Start with {link(p['skills'
  save('docs/learn.md','# Learn by doing\n\n'+'\n'.join(f"## {s['stage']}\n\n**{s['goal']}** {s['challenge']} [Open the {s['pack']} workflow](https://paramam.works/index/#pack-{s['pack']}).\n\n> {s['prompt']}\n\n{s['check']}\n" for s in stages)+'\n## Routes by role\n\n- Founder → Beginner → Founder-Led Growth → Launch\n- Writer → Marketing Research → Content and Copywriting → SEO and AEO\n- Analyst → Conversion Optimization → Marketing Analytics → Performance Marketing\n- Operator → Lead Generation → Revenue Operations → GTM Engineer\n')
  save('CREDITS.md','# Contributors and upstream authors\n\nThank you to the maintainers below. Inclusion implies no endorsement. Original notices and revision links travel with each import. Paramam created the starter workflows, packs and interface.\n\n'+'\n'.join('- '+('['+k+'](https://github.com/'+k+')' if '/' in k else k)+f' · {len(v)} skills' for k,v in sorted(authors.items()))+'\n')
  if Path('tools/readme.tpl').exists():
-  save('README.md',read('tools/readme.tpl').replace('@COUNT@',str(len(data))).replace('@CATEGORIES@',' · '.join(f'[{c} ({n})](docs/catalogue.md#{slug(c)})' for c,n in sorted(counts.items()))))
+  save('README.md',read('tools/readme.tpl').replace('@COUNT@',str(registry['count'])).replace('@CATEGORIES@',' · '.join(f'[{c} ({n})](docs/catalogue.md#{slug(c)})' for c,n in sorted(counts.items()))))
  print(len(data),'skills',len(packs),'packs',dict(counts),Counter(s['mode'] for s in data.values()))
 if __name__=='__main__':build()
 

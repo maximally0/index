@@ -19,4 +19,4 @@ Return a comparison grid and two interview hypotheses. Separate supplied facts f
 
 ## Try it
 
-Compare our $40 hands-on bread class with a free video and a $15 recipe book for beginners who failed twice.
+Compare our $99 monthly deal alerts with a weekly spreadsheet and HubSpot saved views for a ten-person sales team.

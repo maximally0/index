@@ -1,4 +1,12 @@
-# v1 release checks
+# Release checks
+
+## v1.1.0
+
+All 945 original entries are now discoverable, alongside 22 Paramam originals. Of the 535 source-only records, 7 refer to unavailable repositories. Only the 432 bundled skills are covered by the folder checks. The import ledger describes packaging decisions, not visibility.
+
+The five execution tests were repeated with the current examples. The SaaS headline described the alert and demo accurately. The interview synthesis identified two complaints about chasing updates. The test plan estimated 6,144 visitors per arm, the pricing calculation returned a $464 ceiling and the routing exercise suppressed duplicate submissions.
+
+## Original v1.0.0 review
 
 The [import ledger](../catalog/import-report.json) records the decision for each of 945 source entries from 224 repository names. 220 repositories yielded public archives or targeted GitHub tree lookups. Four were unavailable. The pipeline retained 410 imports from 109 repositories. With 22 original workflows, Index contains 432 skills in 13 categories and 18 packs.
 
@@ -7,7 +15,7 @@ The [import ledger](../catalog/import-report.json) records the decision for each
 - 208 instruction packages, 218 with tool or account signals and six with scripts. The manual-chat filter covers 22 self-contained exercises. An empty dependency list means none detected.
 - Each folder passed checks for name, description, metadata, structured categories, applicable license text, relative Markdown links, referenced files, duplicate instruction bodies, script declaration, selected risky patterns and common credential formats. Every folder has its own content digest. The source ledger records one principal reason per exclusion. Duplicate counting uses normalised instruction bodies among eligible candidates.
 - The first external check included redirects, blocked sites and rate limits. Nine URLs returning 404 and one returning 400 were flagged. In published Markdown, affected citations were retained as text where matched. External reference checks are best effort.
-- The three-skill beginner pack installed through the skills CLI in a disposable project. The offline installer copied a pack plus an individual skill for Codex and a script-bearing folder for Cursor. The conversion helper counted four words in “Book your bread class”. The acquisition helper calculated $700 blended cost from $35,000 and 50 customers. These are helper checks only.
+- The three-skill beginner pack installed through the skills CLI in a disposable project. The offline installer copied a pack plus an individual skill for Codex and a script-bearing folder for Cursor. The conversion helper counted four words in the original sample. The acquisition helper calculated $700 blended cost from $35,000 and 50 customers. These are helper checks only.
 - Automated Chrome checks at 320, 390, 800 and 1366 pixels covered the copy flow, search, filters, empty results, paging, skill and pack previews, commands, learning sections and closing dialogs. Mobile widths were simulated. This was a walkthrough, not a user study.
 
 ## Execution tests
@@ -25,3 +33,4 @@ An independent agent received the five methods and unfamiliar briefs. A reviewer
 ## Limits
 
 Imported descriptions, examples, tool hints, compatibility and categories are partly inferred. Some tools are optional. Check current pricing and account requirements before using a method. No paid service or live outreach was exercised. Static scans cannot establish complete safety, ownership or factual accuracy. Upstream authors retain their rights. Report any concern with the skill ID and revision.
+

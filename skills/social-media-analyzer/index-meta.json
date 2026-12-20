@@ -11,7 +11,7 @@
     "Calculated engagement and performance metrics"
   ],
   "prompts": [
-    "Use Social media analyzer for a local workshop launching online bookings. I can share Post impressions, engagement and campaign cost. Ask for missing facts. Draft only.",
+    "Use Social media analyzer for a B2B SaaS team launching stalled-deal alerts for sales managers. I can share Post impressions, engagement and campaign cost. Ask for missing facts. Draft only.",
     "Apply Social media analyzer to my brief and prepare Calculated engagement and performance metrics. Show your evidence and flag uncertainties. Ask before using external services."
   ],
   "dependencies": [

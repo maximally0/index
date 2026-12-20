@@ -11,7 +11,7 @@
     "a subject line, welcome note and fallback"
   ],
   "prompts": [
-    "Students booked a Saturday bread class. Ask them to bring a bowl or borrow one at the studio. Write the welcome note.",
+    "A sales manager connected HubSpot but has not chosen a Slack channel. Write a welcome email that helps them send a test alert.",
     "Use my own example instead. Ask for what they joined, next action and common obstacle and help me produce a subject line, welcome note and fallback."
   ],
   "dependencies": [],

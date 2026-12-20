@@ -19,4 +19,4 @@ Return a retention definition, intervention and holdout design. Separate supplie
 
 ## Try it
 
-A weekly class had 80 first-time attendees eligible to return, 32 came back and 10 more are too new. Design a check-in.
+Of 80 eligible trial teams, 32 opened a second weekly pipeline report. Ten other teams are too new. Design a check-in for inactive teams.

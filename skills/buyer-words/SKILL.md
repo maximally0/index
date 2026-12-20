@@ -19,4 +19,4 @@ Return a quote table, one useful promise and a follow-up question. Separate supp
 
 ## Try it
 
-I run a Saturday bread class. Three different beginners said “I waste flour every weekend”, “My dough never rises” and “Another bag of flour wasted.” What should I say on the class page?
+Three sales leaders told us “I chase reps for updates”, “I never know which deals went quiet” and “I spend Fridays chasing updates”. Our software flags stalled deals in HubSpot. What should our homepage lead with?

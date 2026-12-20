@@ -19,4 +19,4 @@ Return a countdown, launch checklist and fallback plan. Separate supplied facts 
 
 ## Try it
 
-Rehearse a Friday launch for our online class with one founder, a signup form and an email list.
+Rehearse our Friday launch of Slack alerts for HubSpot. We have two founders, a demo calendar and 40 beta users.

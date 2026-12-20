@@ -19,4 +19,4 @@ Return step rates, lost volume and a prioritised investigation. Separate supplie
 
 ## Try it
 
-Of the same 1000 visitors last month, 100 started booking and 40 paid. All had time to finish. What should I inspect?
+Of 1,000 visitors last month, 100 requested demos and 40 attended. All had time to attend. Where should I investigate?

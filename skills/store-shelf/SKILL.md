@@ -19,4 +19,4 @@ Return a product page rewrite and missing information list. Separate supplied fa
 
 ## Try it
 
-We sell 500g and 1kg flour bags. Delivery takes two days. Shoppers ask how many loaves each makes. We use 250g per loaf.
+We sell software licences in packs of 10 and 50. Each seat covers one employee, and contractors need seats too. Rewrite the product page for an IT buyer choosing a pack.

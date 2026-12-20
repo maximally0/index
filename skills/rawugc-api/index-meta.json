@@ -11,7 +11,7 @@
     "An API request plan and asset status"
   ],
   "prompts": [
-    "Use Rawugc API for a local workshop launching online bookings. I can share A creative brief and authorised account. Ask for missing facts. Draft only.",
+    "Use Rawugc API for a B2B SaaS team launching stalled-deal alerts for sales managers. I can share A creative brief and authorised account. Ask for missing facts. Draft only.",
     "Apply Rawugc API to my brief and prepare An API request plan and asset status. Show your evidence and flag uncertainties. Ask before using external services."
   ],
   "dependencies": [

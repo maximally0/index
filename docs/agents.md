@@ -1,6 +1,10 @@
 # Index for agents
 
-Read [index.json](../index.json). The [v1.0.0 registry](https://raw.githubusercontent.com/maximally0/index/v1.0.0/index.json) is a static JSON document. The website serves the same release snapshot at [paramam.works/static/data/index.json](https://paramam.works/static/data/index.json). No account or token is required.
+Read [index.json](../index.json). The [v1.1.0 registry](https://raw.githubusercontent.com/maximally0/index/v1.1.0/index.json) is a static JSON document. The website serves the same release snapshot at [paramam.works/static/data/index.json](https://paramam.works/static/data/index.json). No account or token is required.
+
+## Coverage
+
+`count` covers both arrays. `skills` contains bundled folders, counted by `bundledCount`. `external` contains discovery records only. Search their `key`, `name`, `category` and `subcategory`. Inspect `reason` and `available` before following `sourceUrl`. Never pass external IDs to the installer. Listing a project does not grant redistribution rights or permission to execute it.
 
 ## Select a workflow
 
@@ -18,7 +22,7 @@ Run from the repository root. This only prints candidates.
 import json
 from pathlib import Path
 db = json.loads(Path("index.json").read_text(encoding="utf8"))
-assert db["version"] == "1.0.0"
+assert db["version"] == "1.1.0"
 for s in db["skills"]:
     if s["category"] == "Conversion" and s["manualChat"]:
         print(s["id"], s["inputs"], s["outputs"], s["install"])

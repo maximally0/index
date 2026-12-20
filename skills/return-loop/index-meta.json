@@ -11,7 +11,7 @@
     "a retention definition, intervention and holdout design"
   ],
   "prompts": [
-    "A weekly class had 80 first-time attendees eligible to return, 32 came back and 10 more are too new. Design a check-in.",
+    "Of 80 eligible trial teams, 32 opened a second weekly pipeline report. Ten other teams are too new. Design a check-in for inactive teams.",
     "Use my own example instead. Ask for repeat-use rhythm, activation event and cohort counts and help me produce a retention definition, intervention and holdout design."
   ],
   "dependencies": [],

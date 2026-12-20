@@ -19,4 +19,4 @@ Return two opening lines and one short post. Separate supplied facts from assump
 
 ## Try it
 
-I replaced a ten-minute explanation of proofing with a line on a mixing bowl. Three students tried it. Write a founder post without claiming it worked.
+After three sales managers asked which deals to review, I replaced our 12-column report with a Slack list of stalled deals. Draft a founder post without claiming this improved sales.

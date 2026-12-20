@@ -2,6 +2,8 @@
 
 [Search and filter online](https://paramam.works/index/#catalogue) · [Install a skill](install.md) · [All packs](packs.md)
 
+The catalogue includes bundled skills and source-only listings. The latter link to original projects and may need separate tools or permission. Review files before use.
+
 ## Analytics
 
 ### Funnels
@@ -54,6 +56,24 @@
 
 - [Calculate an acquisition ceiling](../skills/unit-economics/SKILL.md) · Advanced · Instructions  
   Find how much you can afford to pay for a customer.
+
+### More from original projects
+
+- [Content pattern analyzer](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/content-pattern-analyzer-sms/SKILL.md) · blacktwist/social-media-skills · Nonportable file
+- [Feature adoption analyzer](https://github.com/pratikshadake/claude-product-management-skills/blob/0f81a866db79ed84baa4a4d0846cb056d13d7d02/skills/feature-adoption-analyzer/SKILL.md) · pratikshadake/claude-product-management-skills · Incomplete instructions
+- [Launchdarkly metric choose](https://github.com/launchdarkly/agent-skills/blob/e369180d1330b967043b2e742c57647cd2fd8a46/skills/metrics/launchdarkly-metric-choose/SKILL.md) · launchdarkly/agent-skills · Other license or additional terms
+- [Launchdarkly metric create](https://github.com/launchdarkly/agent-skills/blob/e369180d1330b967043b2e742c57647cd2fd8a46/skills/metrics/launchdarkly-metric-create/SKILL.md) · launchdarkly/agent-skills · Other license or additional terms
+- [Launchdarkly metric instrument](https://github.com/launchdarkly/agent-skills/blob/e369180d1330b967043b2e742c57647cd2fd8a46/skills/metrics/launchdarkly-metric-instrument/SKILL.md) · launchdarkly/agent-skills · Other license or additional terms
+- [/Digital-marketing-pro:cohort-analysis](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/cohort-analysis/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Analytics](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/analytics/SKILL.md) · coreyhaines31/marketingskills · Needs host repository
+- [Analytics insights](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/analytics-insights/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Conversation quality scoring](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/conversation-quality-scoring/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Crash analytics](https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/plugin/skills/crash-analytics/SKILL.md) · eronred/aso-skills · Relevance review
+- [Cross-platform attribution health audit](https://github.com/agricidaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/plugins/paid-ads/skills/ads-attribution/SKILL.md) · agricidaniel/claude-ads · Thin or templated content
+- [Etsy shop analytics](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/etsy-shop-analytics/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [Sales tracking tool 📉](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/sales-tracking-tool/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [Campaign impact analyzer](https://github.com/lagrowthmachine/gtm-system) · lagrowthmachine/gtm-system · No matching skill at HEAD
+- [Issue reporting](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/issue-reporting/SKILL.md) · manojbajaj95/claude-gtm-plugin · Relevance review
 
 ## Brand
 
@@ -178,6 +198,47 @@
 - [Startup positioning](../skills/startup-positioning/SKILL.md) · Advanced · Check tools  
   Market positioning strategy using the April Dunford framework, enriched with JTBD discovery, Moore positioning statement, and Neumeier's Onliness Test.
 
+### More from original projects
+
+- [Blog brand: durable editorial context](https://github.com/agricidaniel/claude-blog/blob/c513e548d083446c50807536ca6bdf907c127ce1/skills/blog-brand/SKILL.md) · agricidaniel/claude-blog · Needs host repository
+- [Brand copywriter](https://github.com/ognjengt/founder-skills/blob/a45931cad934dc6243a68f905485467935a4ad9a/skills/brand-copywriter/SKILL.md) · ognjengt/founder-skills · Nonportable file
+- [Brand promo video generator](https://github.com/minimax-ai/minimax-h3/blob/199b7d0e1fd95e7b3eafa8c15eca692534142427/skills/brand-promo-video-generator/SKILL.md) · minimax-ai/minimax-h3 · Missing license
+- [Apify influencer brand collabs](https://github.com/apify/awesome-skills/blob/7618fce4f0f53fd386ae976720c0b7aaf6658d0d/skills/apify-influencer-brand-collabs/SKILL.md) · apify/awesome-skills · Runtime review
+- [Brand](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/8509e35047841af7ea840330e6b583047bdbb724/.claude/skills/brand/SKILL.md) · nextlevelbuilder/ui-ux-pro-max-skill · Binary or large resource
+- [Brand agency](https://github.com/glebis/claude-skills/blob/6445d5845e6e15394cf9e37a9568555b0ebe9f74/brand-agency/SKILL.md) · glebis/claude-skills · Nonportable file
+- [Brand consistency checker](https://github.com/onewave-ai/claude-skills/blob/57e9c62bc97c0e941c79811f2a460bcb109bfa72/brand-consistency-checker/SKILL.md) · onewave-ai/claude-skills · Thin or templated content
+- [Brand designer](https://github.com/daffy0208/ai-dev-standards/blob/32c3241e48f9fe2c3de611ad9168503ea41f28fd/skills/brand-designer/SKILL.md) · daffy0208/ai-dev-standards · Unbundled resource
+- [Brand identity](https://github.com/travisjneuman/.claude/blob/6b2650b7344d4ca8668f96840252d1e50f2ed32b/skills/brand-identity/SKILL.md) · travisjneuman/.claude · Needs host repository
+- [Brand intake](https://github.com/motion-team/creative-strategy-skills/blob/8e467a3547dcd2118e4d08fa58099553677d52ff/brand-intake/SKILL.md) · motion-team/creative-strategy-skills · Rights review
+- [Brand monitor](https://github.com/openclaudia/openclaudia-skills/blob/673e282fedfd03a644c3ee57c7fa3e64be270d18/skills/brand-monitor/SKILL.md) · openclaudia/openclaudia-skills · Runtime review
+- [Brand narrative playbook](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/brand-strategy/skills/brand-narrative-playbook/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
+- [Brand operation](https://github.com/vivy-yi/xiaohongshu-skills/blob/b42ff691c78c07bc917881d8ad3460b83fc0acb1/skills/07-%E8%90%A5%E9%94%80%E6%8E%A8%E5%B9%BF/brand-operation/SKILL.md) · vivy-yi/xiaohongshu-skills · Missing license
+- [Brand positioning](https://github.com/cofoundy/brand-skills/blob/a2d91bf1932ccc1856a95f9f7b00f56e4e59ee93/skills/brand-positioning/SKILL.md) · cofoundy/brand-skills · Agent-specific execution
+- [Brand review](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/marketing/skills/brand-review/SKILL.md) · anthropics/knowledge-work-plugins · Unbundled link
+- [Brand strategist](https://github.com/borghei/claude-skills/blob/8af464db1719d78007b18bb60079f805ab857739/marketing/brand-strategist/SKILL.md) · borghei/claude-skills · Other license or additional terms
+- [Brand visual language](https://github.com/dembrandt/dembrandt-skills/blob/28a409aedbcc02eb0aed4931d4bee0004fd3560d/skills/brand-visual-language/SKILL.md) · dembrandt/dembrandt-skills · Unbundled link
+- [Brand voice](https://github.com/retieedra-profound/skills-marketing-library) · retieedra-profound/skills-marketing-library · No matching skill at HEAD
+- [Brand voice](https://github.com/affaan-m/everything-claude-code/blob/794513ac4b188d2bca645a9e44e258c89c8ba92e/skills/brand-voice/SKILL.md) · affaan-m/everything-claude-code · Duplicate body
+- [Brand voice](https://github.com/arnabbagxd/brand-building-skills/blob/4a0a8b5b7a0f64bf0fc551978a18a591670a5223/skills/brand-voice/SKILL.md) · arnabbagxd/brand-building-skills · Rights review
+- [Brand yml](https://github.com/posit-dev/skills/blob/2cacc6651c71834cdfa2055be63642c743669c2a/brand-yml/SKILL.md) · posit-dev/skills · Runtime review
+- [Brandkit image generation](https://github.com/leonxlnx/taste-skill) · leonxlnx/taste-skill · No matching skill at HEAD
+- [Influence psychology framework](https://github.com/wondelai/skills/blob/a060189f9381540537d899f44761ed08e5e7fa53/influence-psychology/SKILL.md) · wondelai/skills · Relevance review
+- [Launch positioning builder](https://github.com/gooseworks-ai/goose-skills) · gooseworks-ai/goose-skills · No matching skill at HEAD
+- [Positioning craft](https://github.com/menkesu/awesome-pm-skills) · menkesu/awesome-pm-skills · No matching skill at HEAD
+- Positioning strategy · jk-0001/skills · Source unavailable
+- [Atl btl messaging](https://github.com/sachacoldiq/coldiq-s-gtm-skills/blob/1a07684c9bb64a2ae696597de7ecd95dabef3adc/skills/atl-btl-messaging/SKILL.md) · sachacoldiq/coldiq-s-gtm-skills · Missing license
+- [Coldiq messaging templates](https://github.com/sachacoldiq/coldiq-s-gtm-skills/blob/1a07684c9bb64a2ae696597de7ecd95dabef3adc/skills/coldiq-messaging-templates/SKILL.md) · sachacoldiq/coldiq-s-gtm-skills · Missing license
+- [Disqualification messaging](https://github.com/louisblythe/salesskills/blob/799c902d589f60589686da0eb90337a25214c755/skills/disqualification-messaging/SKILL.md) · louisblythe/salesskills · Missing license
+- [Disqualification messaging](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/disqualification-messaging/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Dotnet messaging patterns](https://github.com/wshaddix/dotnet-skills/blob/09da68dc1f3c06f3bde05f49a6301c75478ab123/skills/dotnet-messaging-patterns/SKILL.md) · wshaddix/dotnet-skills · Missing license
+- [Messaging framework](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/sales-enablement/skills/messaging-framework/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
+- [Messaging frameworks](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/pr-communications/skills/messaging-frameworks/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
+- [Twilio messaging channel advisor](https://github.com/twilio/ai/blob/0deeebc5056035b3c2ad79542d0d2847d89a82ae/skills/twilio/twilio-messaging-channel-advisor/SKILL.md) · twilio/ai · Binary or large resource
+- [Twilio messaging overview](https://github.com/twilio/ai/blob/0deeebc5056035b3c2ad79542d0d2847d89a82ae/skills/twilio/twilio-messaging-overview/SKILL.md) · twilio/ai · Binary or large resource
+- [Twilio messaging services](https://github.com/twilio/ai/blob/0deeebc5056035b3c2ad79542d0d2847d89a82ae/skills/twilio/twilio-messaging-services/SKILL.md) · twilio/ai · Binary or large resource
+- [Twilio messaging webhooks](https://github.com/twilio/ai/blob/0deeebc5056035b3c2ad79542d0d2847d89a82ae/skills/twilio/twilio-messaging-webhooks/SKILL.md) · twilio/ai · Binary or large resource
+- [Value messaging](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/pricing-strategy/skills/value-messaging/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
+
 ## Commerce
 
 ### Marketplaces
@@ -228,6 +289,25 @@
   TikTok Shop product listing optimization.
 - [TikTok shop seller guide](../skills/tiktok-shop-seller-guide/SKILL.md) · Intermediate · Instructions  
   Complete TikTok Shop selling guide.
+
+### More from original projects
+
+- [TikTok dropshipping ad scripts](https://github.com/karausab590-ops/clawads-marketing-skills/blob/7fa785cdf6c934d0d23b6ba047d20e027eea3989/tiktok-dropshipping-ad-scripts/SKILL.md) · karausab590-ops/clawads-marketing-skills · Missing license
+- [TikTok shop shipping](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/tiktok-shop-shipping/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [Etsy social media marketing](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/etsy-social-media-marketing/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [TikTok shop compliance](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/tiktok-shop-compliance/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [TikTok shop creator management](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/tiktok-shop-creator-management/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [TikTok shop customer service](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/tiktok-shop-customer-service/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [TikTok shop fulfillment](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/tiktok-shop-fulfillment/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [TikTok shop inventory](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/tiktok-shop-inventory/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [TikTok shop pricing](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/tiktok-shop-pricing/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [TikTok shop promotions](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/tiktok-shop-promotions/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [TikTok shop returns](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/tiktok-shop-returns/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [TikTok shop reviews](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/tiktok-shop-reviews/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [TikTok shop trending products](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/tiktok-shop-trending-products/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [Etsy pricing strategy](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/etsy-pricing-strategy/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [Etsy seasonal strategy](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/etsy-seasonal-strategy/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [Merchandising blueprint](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/e-commerce/skills/merchandising-blueprint/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
 
 ## Conversion
 
@@ -301,6 +381,53 @@
 - [Growth experimenter](../skills/growth-experimenter/SKILL.md) · Advanced · Check tools  
   Run systematic growth experiments to increase acquisition, activation, retention, and revenue.
 
+### More from original projects
+
+- [/Digital-marketing-pro:landing-page-audit](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/landing-page-audit/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Awwwards landing page](https://github.com/rebyteai-template/rebyte-skills/blob/0062e44684f109fb580e67fe600f581e01fa7209/awwwards-landing-page/SKILL.md) · rebyteai-template/rebyte-skills · Missing license
+- [Challenge funnel](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/challenge-funnel/SKILL.md) · manojbajaj95/claude-gtm-plugin · Unbundled resource
+- [ClickFunnels](https://github.com/membranedev/application-skills/blob/f484c8265e70ec910a57342389cca5c5de7d8167/skills/clickfunnels-classic/SKILL.md) · membranedev/application-skills · Missing license
+- [Conversion diagnostic kit](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/e-commerce/skills/conversion-diagnostic-kit/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
+- [Conversion rate auditor](https://github.com/whyashthakker/agent-skills-marketing/blob/985b4becb89bf441c1abd714177a8f99079bd25e/.claude/skills/conversion-rate-auditor/SKILL.md) · whyashthakker/agent-skills-marketing · Nonportable file
+- [Conversion tracking](https://github.com/itallstartedwithaidea/agent-skills/blob/5b821153cb52b8358f0b557bc6e9a30e7801f886/skills/google-ads/conversion-tracking/SKILL.md) · itallstartedwithaidea/agent-skills · Unbundled link
+- [CRO funnel](https://github.com/dirnbauer/webconsulting-skills/blob/37b44c32ab45792ef1fe8f8c6ff65e1b12bf84f6/skills/cro-funnel/SKILL.md) · dirnbauer/webconsulting-skills · Other license or additional terms
+- [Dark funnel](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/dark-funnel/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Data & funnel analytics](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/data-and-funnel-analytics/SKILL.md) · manojbajaj95/claude-gtm-plugin · Binary or large resource
+- [E-commerce landing page 🖥️](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/ecommerce-landing-page/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [Experiment design planner](https://github.com/pratikshadake/claude-product-management-skills/blob/0f81a866db79ed84baa4a4d0846cb056d13d7d02/skills/experiment-design/SKILL.md) · pratikshadake/claude-product-management-skills · Incomplete instructions
+- [Funnel](https://github.com/simota/agent-skills/blob/80dade02b5dcdd3874cf45b5ae571a8d9b1a0730/funnel/SKILL.md) · simota/agent-skills · Nonportable file
+- [Funnel analysis](https://github.com/aj-geddes/useful-ai-prompts/blob/3f5182cfd739fc113f4af5244a1cf342ad7f7911/skills/funnel-analysis/SKILL.md) · aj-geddes/useful-ai-prompts · Script review
+- [Funnel analysis](https://github.com/liangdabiao/claude-data-analysis-ultra-main/blob/6b528568488b092a618a78710312420b12851ec4/.claude/skills/funnel-analysis/SKILL.md) · liangdabiao/claude-data-analysis-ultra-main · Missing license
+- [Funnel analyzer](https://github.com/guia-matthieu/clawfu-skills/blob/4108f5c010ccaa8b5707fa05ca1d888ae167e548/skills/analytics/funnel-analyzer/SKILL.md) · guia-matthieu/clawfu-skills · Thin or templated content
+- [Funnel architect](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/funnel-architect/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Funnel audit](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/funnel-audit/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [FunnelCockpit](https://github.com/membranedev/application-skills/blob/f484c8265e70ec910a57342389cca5c5de7d8167/skills/funnelcockpit/SKILL.md) · membranedev/application-skills · Missing license
+- [GTM tools](https://github.com/cognyai/claude-code-marketing-skills/blob/d8e27b148678cf6ee2728bd04df538383c7b25a3/skills/conversion-debug/SKILL.md) · cognyai/claude-code-marketing-skills · Runtime review
+- [Implementing funnel charts in .NET MAUI](https://github.com/syncfusion/maui-ui-components-skills/blob/3f6f2c989e9b0356c41a230d62d7a3f892365204/skills/syncfusion-maui-funnel-charts/SKILL.md) · syncfusion/maui-ui-components-skills · Missing license
+- [Implementing funnel charts in .NET MAUI](https://github.com/syncfusion/maui-toolkit-ui-components-skills/blob/15ff533f0cea13fa68970a681114d370672d0d92/skills/syncfusion-maui-toolkit-funnel-charts/SKILL.md) · syncfusion/maui-toolkit-ui-components-skills · Missing license
+- [Landing page (High‑Conversion) — web design](https://github.com/boraoztunc/skills/blob/ad0e3ac51f7d16faf6db74e3cce251815753640f/landing-page/SKILL.md) · boraoztunc/skills · Missing license
+- [Landing page (Vercel)](https://github.com/shipshitdev/skills) · shipshitdev/skills · No matching skill at HEAD
+- [Landing page audit](https://github.com/itallstartedwithaidea/agent-skills/blob/5b821153cb52b8358f0b557bc6e9a30e7801f886/skills/google-ads/landing-page-audit/SKILL.md) · itallstartedwithaidea/agent-skills · Unbundled link
+- [Landing page copy](https://github.com/guia-matthieu/clawfu-skills/blob/4108f5c010ccaa8b5707fa05ca1d888ae167e548/skills/content/landing-page-copy/SKILL.md) · guia-matthieu/clawfu-skills · Unbundled link
+- [Landing page generator](https://github.com/sickn33/agentic-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/skills/landing-page-generator/SKILL.md) · sickn33/agentic-awesome-skills · Script review
+- [Landing page guide](https://github.com/bear2u/my-skills/blob/8ed57847845fe88e9a4df445659b30b5a414fa09/skills/landing-page-guide/SKILL.md) · bear2u/my-skills · Missing license
+- [Landing page guide v2](https://github.com/bear2u/my-skills/blob/8ed57847845fe88e9a4df445659b30b5a414fa09/skills/landing-page-guide-v2/SKILL.md) · bear2u/my-skills · Missing license
+- [Landing page intel](https://github.com/gooseworks-ai/goose-skills) · gooseworks-ai/goose-skills · No matching skill at HEAD
+- [Landing page optimizer](https://github.com/onewave-ai/claude-skills/blob/57e9c62bc97c0e941c79811f2a460bcb109bfa72/landing-page-optimizer/SKILL.md) · onewave-ai/claude-skills · Thin or templated content
+- [Launchdarkly experiment setup](https://github.com/launchdarkly/agent-skills/blob/e369180d1330b967043b2e742c57647cd2fd8a46/skills/experiments/launchdarkly-experiment-setup/SKILL.md) · launchdarkly/agent-skills · Other license or additional terms
+- [Marketing funnel mapper](https://github.com/whyashthakker/agent-skills-marketing/blob/985b4becb89bf441c1abd714177a8f99079bd25e/.claude/skills/marketing-funnel-mapper/SKILL.md) · whyashthakker/agent-skills-marketing · Nonportable file
+- [Meeting conversion](https://github.com/louisblythe/salesskills/blob/799c902d589f60589686da0eb90337a25214c755/skills/meeting-conversion/SKILL.md) · louisblythe/salesskills · Missing license
+- [Meeting conversion & show rate optimization](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/meeting-conversion/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Messaging AB tester](https://github.com/gooseworks-ai/goose-skills) · gooseworks-ai/goose-skills · No matching skill at HEAD
+- [Micro interactions](https://github.com/dembrandt/dembrandt-skills/blob/28a409aedbcc02eb0aed4931d4bee0004fd3560d/skills/micro-interactions/SKILL.md) · dembrandt/dembrandt-skills · Relevance review
+- [Micro SaaS launcher](https://github.com/sickn33/antigravity-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/skills/micro-saas-launcher/SKILL.md) · sickn33/antigravity-awesome-skills · Thin or templated content
+- [Parallax landing page](https://github.com/hoodini/ai-agents-skills/blob/533b2fe8ab4b5b29d118d50c9fc78c13c48e4e7b/skills/parallax-landing-page/SKILL.md) · hoodini/ai-agents-skills · Missing license
+- Sales funnel design · jk-0001/skills · Source unavailable
+- [Scroll areas](https://github.com/dembrandt/dembrandt-skills/blob/28a409aedbcc02eb0aed4931d4bee0004fd3560d/skills/scroll-areas/SKILL.md) · dembrandt/dembrandt-skills · Relevance review
+- [Shopify landing page builder](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/shopify-landing-page-builder/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [TikTok shop conversion](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/tiktok-shop-conversion/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [Webinar funnel planner](https://github.com/whyashthakker/agent-skills-marketing/blob/985b4becb89bf441c1abd714177a8f99079bd25e/.claude/skills/webinar-funnel-planner/SKILL.md) · whyashthakker/agent-skills-marketing · Nonportable file
+
 ## Lifecycle
 
 ### Messaging
@@ -364,6 +491,44 @@
 - [Subscription lifecycle](../skills/subscription-lifecycle/SKILL.md) · Intermediate · Instructions  
   Optimize your subscription business end-to-end — from trial start through renewal, cancellation, and win-back.
 
+### More from original projects
+
+- Send email programmatically · besoeasy/open-skills · Source unavailable
+- [Email writing frameworks](https://github.com/cold-iq/coldiq-s-gtm-skills/blob/1a07684c9bb64a2ae696597de7ecd95dabef3adc/skills/email-writing-frameworks/SKILL.md) · cold-iq/coldiq-s-gtm-skills · Missing license
+- [7 Email 1 variations (ColdIQ core framework)](https://github.com/cold-iq/coldiq-s-gtm-skills/blob/1a07684c9bb64a2ae696597de7ecd95dabef3adc/skills/email-1-variations-7/SKILL.md) · cold-iq/coldiq-s-gtm-skills · Missing license
+- [AI agent email inbox](https://github.com/resend/resend-skills/blob/e37e4c923229999704626da79891910c1e28a9b8/skills/agent-email-inbox/SKILL.md) · resend/resend-skills · Safety review
+- [At-email CLI](https://github.com/agentteamhq/agentteam-email/blob/8fd73962c562566c7f21cd92e7e98c1d15f60462/skills/at-email-cli/SKILL.md) · agentteamhq/agentteam-email · Binary or large resource
+- [Drip campaigns](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/email-marketing/skills/drip-campaigns/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
+- [Email deliverability audit](https://github.com/growthenginenowoslawski/coldoutboundskills/blob/0392af64d11102b95b758760c709bdc32030b0bc/skills/email-deliverability-audit/SKILL.md) · growthenginenowoslawski/coldoutboundskills · Script review
+- [Email drafter](https://github.com/claude-office-skills/skills/blob/9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11/email-drafter/SKILL.md) · claude-office-skills/skills · Incomplete instructions
+- [Email lifecycle](https://github.com/hyperfx-ai/marketing-skills/blob/c8c4f5d478b6778d4e89c5f2e2f449d81f09b006/skills/email-lifecycle/SKILL.md) · hyperfx-ai/marketing-skills · Unbundled link
+- [Email marketing](https://github.com/claude-office-skills/skills/blob/9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11/email-marketing/SKILL.md) · claude-office-skills/skills · Unbundled link
+- [Email metrics & benchmarks](https://github.com/cold-iq/coldiq-s-gtm-skills/blob/1a07684c9bb64a2ae696597de7ecd95dabef3adc/skills/email-metrics-benchmarks/SKILL.md) · cold-iq/coldiq-s-gtm-skills · Missing license
+- [Emails](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/emails/SKILL.md) · coreyhaines31/marketingskills · Needs host repository
+- [Marketing email](https://github.com/gnoviawan/agentic-marketing/blob/e38785299b95f36c955612ebe417f237b2f5ed25/skills/marketing-email/SKILL.md) · gnoviawan/agentic-marketing · Missing license
+- [React email](https://github.com/resend/react-email/blob/d8f229df6afcb7d7ed3bd552650ab1f04b44bcf4/skills/react-email/SKILL.md) · resend/react-email · Runtime review
+- [What an email reveals](https://github.com/useosint/skills/blob/06243a5620b0c9c97502edd4ee9e31995a3bdccd/skills/what-an-email-reveals/SKILL.md) · useosint/skills · Agent-specific execution
+- [Data retention archiving planner](https://github.com/patricio0312rev/skills/blob/79ea6af485698b31060b63f0066f712560757b29/db-management/data-retention-archiving-planner/SKILL.md) · patricio0312rev/skills · Unbundled resource
+- [Data retention policies](https://github.com/finsilabs/awesome-ecommerce-skills/blob/fa38550a7fa27626246146dd856a5c4775fb3254/skills/security-compliance/data-retention-policies/SKILL.md) · finsilabs/awesome-ecommerce-skills · Relevance review
+- [Multi turn context retention](https://github.com/louisblythe/salesskills/blob/799c902d589f60589686da0eb90337a25214c755/skills/multi-turn-context-retention/SKILL.md) · louisblythe/salesskills · Missing license
+- [Multi-turn context retention](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/multi-turn-context-retention/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Resci retention science](https://github.com/membranedev/application-skills/blob/f484c8265e70ec910a57342389cca5c5de7d8167/skills/resci-retention-science/SKILL.md) · membranedev/application-skills · Missing license
+- [Retention & churn prevention specialist](https://github.com/gnoviawan/agentic-marketing/blob/e38785299b95f36c955612ebe417f237b2f5ed25/skills/marketing-retention/SKILL.md) · gnoviawan/agentic-marketing · Missing license
+- [Retention dashboard](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/customer-analytics/skills/retention-dashboard/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
+- [Retention ltv playbook](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/e-commerce/skills/retention-ltv-playbook/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
+- [Retention marketing planner](https://github.com/whyashthakker/agent-skills-marketing/blob/985b4becb89bf441c1abd714177a8f99079bd25e/.claude/skills/retention-marketing-planner/SKILL.md) · whyashthakker/agent-skills-marketing · Nonportable file
+- [Retention tracker](https://github.com/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction/blob/410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8/4_DDC_Curated/Financial-Management/retention-tracker/SKILL.md) · datadrivenconstruction/ddc_skills_for_ai_agents_in_construction · Runtime review
+- [Churn analysis](https://github.com/mohitagw15856/pm-claude-skills/blob/f9cee40042d92508aa5812ecc6c1e8851db92b9b/skills/churn-analysis/SKILL.md) · mohitagw15856/pm-claude-skills · Unbundled link
+- [Churn analysis helper](https://github.com/jeremylongshore/claude-code-plugins-plus-skills/blob/29b32831bc63b53e5dfc77880a55bc5a6d00d00d/skills/12-data-analytics/churn-analysis-helper/SKILL.md) · jeremylongshore/claude-code-plugins-plus-skills · Thin or templated content
+- [Churn autopsy](https://github.com/onewave-ai/claude-skills/blob/57e9c62bc97c0e941c79811f2a460bcb109bfa72/churn-autopsy/SKILL.md) · onewave-ai/claude-skills · Thin or templated content
+- [Churn prevention](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/churn-prevention/SKILL.md) · coreyhaines31/marketingskills · Needs host repository
+- [Churn prevention](https://github.com/dirnbauer/webconsulting-skills/blob/37b44c32ab45792ef1fe8f8c6ff65e1b12bf84f6/skills/churn-prevention/SKILL.md) · dirnbauer/webconsulting-skills · Other license or additional terms
+- [Churn risk](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/churn-risk/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Churn risk detector](https://github.com/gooseworks-ai/goose-skills) · gooseworks-ai/goose-skills · No matching skill at HEAD
+- [Churn signals analysis (ds-churn-signals)](https://github.com/dataslayer-ai/marketing-skills/blob/b12f0b93db3401f45e58f2e3d092cff50c615b86/skills/ds-churn-signals/SKILL.md) · dataslayer-ai/marketing-skills · Agent-specific execution
+- [Developer churn](https://github.com/sickn33/agentic-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/skills/developer-churn/SKILL.md) · sickn33/agentic-awesome-skills · Thin or templated content
+- [In app messaging kit](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/product-led-growth/skills/in-app-messaging-kit/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
+
 ## Operations
 
 ### Automation
@@ -389,6 +554,22 @@
 
 - [Design a lead handoff](../skills/handoff-map/SKILL.md) · Advanced · Instructions  
   Define what should happen to every lead, including duplicates and failures.
+
+### More from original projects
+
+- [Suppression logic](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/intent-signal-orchestration/skills/suppression-logic/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
+- [GTM engineering](https://github.com/chadboyda/agent-gtm-skills/blob/44f6a3d4daf65c8b82bf11e3a39edb1fbff40f1d/skills/gtm-engineering/SKILL.md) · chadboyda/agent-gtm-skills · Missing license
+- [Lead qualification](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/sales-prospecting/skills/lead-qualification/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
+- [Lead qualification](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/lead-qualification/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Lead qualification logic for sales bots](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/lead-qualification-logic/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Lead routing](https://github.com/claude-office-skills/skills/blob/9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11/lead-routing/SKILL.md) · claude-office-skills/skills · Unbundled link
+- [RevOps](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/revops/SKILL.md) · coreyhaines31/marketingskills · Safety review
+- [RevOps](https://github.com/sickn33/agentic-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/skills/revops/SKILL.md) · sickn33/agentic-awesome-skills · Safety review
+- [RevOps](https://github.com/davidpc007/openclaw-marketing-skills/blob/fc642b4d4f248c72b62453fb7f1035a7f4b10f12/skills/revops/SKILL.md) · davidpc007/openclaw-marketing-skills · Safety review
+- [RevOps](https://github.com/dirnbauer/webconsulting-skills/blob/37b44c32ab45792ef1fe8f8c6ff65e1b12bf84f6/skills/revops/SKILL.md) · dirnbauer/webconsulting-skills · Other license or additional terms
+- [RevOps](https://github.com/elkadrinaoufal1996/hormozi-marketing-ultimate/blob/e603e79a97bb114c40198754597f6f6488534623/skills/revops/SKILL.md) · elkadrinaoufal1996/hormozi-marketing-ultimate · Safety review
+- [RevOps](https://github.com/preslandallan-ui/marketingskills/blob/4ec71d15542ada992d33ed0b2d7e30997e63f541/skills/revops/SKILL.md) · preslandallan-ui/marketingskills · Safety review
+- [Usage](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/crm-integration/SKILL.md) · manojbajaj95/claude-gtm-plugin · Unbundled resource
 
 ## Paid media
 
@@ -427,6 +608,44 @@
 
 - [Develop ad concepts](../skills/ad-angles/SKILL.md) · Intermediate · Instructions  
   Turn one offer into three testable reasons to click.
+
+### More from original projects
+
+- [Ad to landing page auditor](https://github.com/gooseworks-ai/goose-skills) · gooseworks-ai/goose-skills · No matching skill at HEAD
+- [Landing page quality for ad campaigns](https://github.com/agricidaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/plugins/paid-ads/skills/ads-landing/SKILL.md) · agricidaniel/claude-ads · Unbundled resource
+- [Microsoft ads deep analysis](https://github.com/agricidaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/plugins/paid-ads/skills/ads-microsoft/SKILL.md) · agricidaniel/claude-ads · Unbundled resource
+- [Paid ad copy adapter](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/skills/paid-ad-copy-adapter/SKILL.md) · archive-dot-com/creator-marketing-skills · Missing license
+- [Canonical NotFair workflow](https://github.com/nowork-studio/notfair-plugin/blob/9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190/skills/paid-ads-launch/SKILL.md) · nowork-studio/notfair-plugin · Thin or templated content
+- [Canonical NotFair workflow](https://github.com/nowork-studio/notfair-plugin/blob/9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190/skills/paid-ads-tiktok/SKILL.md) · nowork-studio/notfair-plugin · Thin or templated content
+- [Canonical NotFair workflow](https://github.com/nowork-studio/notfair-plugin/blob/9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190/skills/paid-ads-linkedin/SKILL.md) · nowork-studio/notfair-plugin · Thin or templated content
+- [LinkedIn ads deep analysis](https://github.com/agricidaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/plugins/paid-ads/skills/ads-linkedin/SKILL.md) · agricidaniel/claude-ads · Thin or templated content
+- [Paid social creative brief](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/skills/paid-social-creative-brief/SKILL.md) · archive-dot-com/creator-marketing-skills · Missing license
+- [TikTok ads](https://github.com/kostja94/marketing-skills/blob/1fd979a0d04d8f99c257526f42d4545343c6285f/skills/paid-ads/platforms/tiktok-ads/SKILL.md) · kostja94/marketing-skills · Rights review
+- [TikTok ads deep analysis](https://github.com/agricidaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/plugins/paid-ads/skills/ads-tiktok/SKILL.md) · agricidaniel/claude-ads · Thin or templated content
+- [YouTube ads analysis](https://github.com/agricidaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/plugins/paid-ads/skills/ads-youtube/SKILL.md) · agricidaniel/claude-ads · Thin or templated content
+- [Ads generate: AI ad image generator](https://github.com/agricidaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/plugins/paid-ads/skills/ads-generate/SKILL.md) · agricidaniel/claude-ads · Thin or templated content
+- [Amazon ads deep analysis](https://github.com/agricidaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/plugins/paid-ads/skills/ads-amazon/SKILL.md) · agricidaniel/claude-ads · Thin or templated content
+- [Apple ads (formerly apple search ads) deep analysis](https://github.com/agricidaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/plugins/paid-ads/skills/ads-apple/SKILL.md) · agricidaniel/claude-ads · Thin or templated content
+- [Canonical NotFair workflow](https://github.com/nowork-studio/notfair-plugin/blob/9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190/skills/paid-ads/SKILL.md) · nowork-studio/notfair-plugin · Thin or templated content
+- [Canonical NotFair workflow](https://github.com/nowork-studio/notfair-plugin/blob/9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190/skills/paid-ads-optimize/SKILL.md) · nowork-studio/notfair-plugin · Thin or templated content
+- [Canonical NotFair workflow](https://github.com/nowork-studio/notfair-plugin/blob/9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190/skills/paid-ads-review/SKILL.md) · nowork-studio/notfair-plugin · Thin or templated content
+- [Canonical NotFair workflow](https://github.com/nowork-studio/notfair-plugin/blob/9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190/skills/paid-ads-setup/SKILL.md) · nowork-studio/notfair-plugin · Thin or templated content
+- [Canonical NotFair workflow](https://github.com/nowork-studio/notfair-plugin/blob/9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190/skills/paid-ads-guide/SKILL.md) · nowork-studio/notfair-plugin · Thin or templated content
+- [Canonical NotFair workflow](https://github.com/nowork-studio/notfair-plugin/blob/9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190/skills/paid-ads-creative/SKILL.md) · nowork-studio/notfair-plugin · Thin or templated content
+- [Canonical NotFair workflow](https://github.com/nowork-studio/notfair-plugin/blob/9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190/skills/paid-ads-integrations/SKILL.md) · nowork-studio/notfair-plugin · Thin or templated content
+- [Canonical NotFair workflow](https://github.com/nowork-studio/notfair-plugin/blob/9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190/skills/paid-ads-amazon/SKILL.md) · nowork-studio/notfair-plugin · Thin or templated content
+- [Canonical NotFair workflow](https://github.com/nowork-studio/notfair-plugin/blob/9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190/skills/paid-ads-chatgpt/SKILL.md) · nowork-studio/notfair-plugin · Thin or templated content
+- [Canonical NotFair workflow](https://github.com/nowork-studio/notfair-plugin/blob/9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190/skills/paid-ads-x/SKILL.md) · nowork-studio/notfair-plugin · Thin or templated content
+- [Competitor ad intelligence](https://github.com/agricidaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/plugins/paid-ads/skills/ads-competitor/SKILL.md) · agricidaniel/claude-ads · Thin or templated content
+- [Full multi-platform ads audit](https://github.com/agricidaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/plugins/paid-ads/skills/ads-audit/SKILL.md) · agricidaniel/claude-ads · Unbundled resource
+- [Google ads deep analysis](https://github.com/agricidaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/plugins/paid-ads/skills/ads-google/SKILL.md) · agricidaniel/claude-ads · Unbundled resource
+- [Meta ads deep analysis](https://github.com/agricidaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/plugins/paid-ads/skills/ads-meta/SKILL.md) · agricidaniel/claude-ads · Unbundled resource
+- [Paid ads](https://github.com/ayrshare/marketingskills/blob/a04cb61a577a20d9ab0f3da2a2d99c17a0476ded/skills/paid-ads/SKILL.md) · ayrshare/marketingskills · Unbundled link
+- Paid advertising · jk-0001/skills · Source unavailable
+- [Paid advertising specialist](https://github.com/gnoviawan/agentic-marketing/blob/e38785299b95f36c955612ebe417f237b2f5ed25/skills/marketing-paid-ads/SKILL.md) · gnoviawan/agentic-marketing · Missing license
+- [Paid creative AI](https://github.com/chadboyda/agent-gtm-skills/blob/44f6a3d4daf65c8b82bf11e3a39edb1fbff40f1d/skills/paid-creative-ai/SKILL.md) · chadboyda/agent-gtm-skills · Missing license
+- [Strategic paid advertising plan](https://github.com/agricidaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/plugins/paid-ads/skills/ads-plan/SKILL.md) · agricidaniel/claude-ads · Thin or templated content
+- [Ads](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/ads/SKILL.md) · coreyhaines31/marketingskills · Unbundled link
 
 ## Research
 
@@ -497,6 +716,40 @@
 - [Find your buyer’s words](../skills/buyer-words/SKILL.md) · Beginner · Instructions  
   Turn messy feedback into a message your customer recognises.
 
+### More from original projects
+
+- [Competitor content analyzer](https://github.com/onewave-ai/claude-skills/blob/57e9c62bc97c0e941c79811f2a460bcb109bfa72/competitor-content-analyzer/SKILL.md) · onewave-ai/claude-skills · Thin or templated content
+- [Content research writer](https://github.com/composiohq/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/content-research-writer/SKILL.md) · composiohq/awesome-claude-skills · Missing license
+- [Competitive positioning](https://github.com/louisblythe/salesskills/blob/799c902d589f60589686da0eb90337a25214c755/skills/competitive-positioning/SKILL.md) · louisblythe/salesskills · Missing license
+- [Competitive positioning in sales](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/competitive-positioning/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Positioning, ICP & messaging architecture for AI products](https://github.com/chadboyda/agent-gtm-skills/blob/44f6a3d4daf65c8b82bf11e3a39edb1fbff40f1d/skills/positioning-icp/SKILL.md) · chadboyda/agent-gtm-skills · Missing license
+- [Competitor price tracker](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/competitor-price-tracker/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [Competitor price tracker](https://github.com/onewave-ai/claude-skills/blob/57e9c62bc97c0e941c79811f2a460bcb109bfa72/competitor-price-tracker/SKILL.md) · onewave-ai/claude-skills · Thin or templated content
+- [User segment prioritizer](https://github.com/pratikshadake/claude-product-management-skills/blob/0f81a866db79ed84baa4a4d0846cb056d13d7d02/skills/user-segment-prioritizer/SKILL.md) · pratikshadake/claude-product-management-skills · Incomplete instructions
+- [Competitor social research](https://github.com/scrapecreators/social-media-research-skills/blob/20905eda7cf7f77c806479e74f0cc7f98be41258/skills/competitor-social-research/SKILL.md) · scrapecreators/social-media-research-skills · Unbundled link
+- [TikTok ad research](https://github.com/postplusai/postplus-skills) · postplusai/postplus-skills · No matching skill at HEAD
+- [TikTok shop product research](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/tiktok-shop-product-research/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [YouTube research](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/youtube-research/SKILL.md) · manojbajaj95/claude-gtm-plugin · Script review
+- [Competitive selling](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/competitor-alternatives/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Competitor alerts](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/competitor-alerts/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Competitor analysis](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/competitor-analysis/SKILL.md) · manojbajaj95/claude-gtm-plugin · Safety review
+- [Competitor analysis](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/competitor-analysis/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Competitor analysis](https://github.com/browserbase/skills/blob/bac30e266488dc133cb8fa6d45638a05600acfe4/skills/competitor-analysis/SKILL.md) · browserbase/skills · Nonportable file
+- [Competitor intel](https://github.com/ognjengt/founder-skills/blob/a45931cad934dc6243a68f905485467935a4ad9a/skills/competitor-intel/SKILL.md) · ognjengt/founder-skills · Unbundled link
+- [Competitor intel](https://github.com/hyperfx-ai/marketing-skills/blob/c8c4f5d478b6778d4e89c5f2e2f449d81f09b006/skills/competitor-intel/SKILL.md) · hyperfx-ai/marketing-skills · Unbundled link
+- [Competitor matrix](https://github.com/vm0-ai/vm0-skills/blob/7edc9c6ca37db0e5c1b177c1f9c4bf848987997e/competitor-matrix/SKILL.md) · vm0-ai/vm0-skills · Missing license
+- [Competitor mention handling](https://github.com/louisblythe/salesskills/blob/799c902d589f60589686da0eb90337a25214c755/skills/competitor-mention-handling/SKILL.md) · louisblythe/salesskills · Missing license
+- [Competitor mention handling](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/competitor-mention-handling/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Competitor pages](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/competitor-pages/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Competitors](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/competitors/SKILL.md) · coreyhaines31/marketingskills · Unbundled link
+- [Etsy competitor analysis](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/etsy-competitor-analysis/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [Jobs-to-be-done extractor](https://github.com/pratikshadake/claude-product-management-skills/blob/0f81a866db79ed84baa4a4d0846cb056d13d7d02/skills/jtbd-extractor/SKILL.md) · pratikshadake/claude-product-management-skills · Incomplete instructions
+- [Lead research assistant](https://github.com/composiohq/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/lead-research-assistant/SKILL.md) · composiohq/awesome-claude-skills · Missing license
+- [Market research & analysis](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/market-research-analysis/SKILL.md) · manojbajaj95/claude-gtm-plugin · Binary or large resource
+- [Personalization at scale](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/personalization-at-scale/SKILL.md) · manojbajaj95/claude-gtm-plugin · Unbundled link
+- [Reddit competitor analysis API](https://github.com/browser-act/skills/blob/593316aa0f8ccd88bdf745c92b24a50641701973/solutions/social-listening/reddit-competitor-analysis-api-skill/SKILL.md) · browser-act/skills · Script review
+- [Research brief blueprint](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/market-research/skills/research-brief-blueprint/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
+
 ## Sales
 
 ### Enablement
@@ -554,6 +807,43 @@
 
 - [Score a prospect list](../skills/lead-fit/SKILL.md) · Intermediate · Instructions  
   Prioritise accounts using buying signals you can actually verify.
+
+### More from original projects
+
+- [Partnership outreach writer](https://github.com/whyashthakker/agent-skills-marketing/blob/985b4becb89bf441c1abd714177a8f99079bd25e/.claude/skills/partnership-outreach-writer/SKILL.md) · whyashthakker/agent-skills-marketing · Nonportable file
+- [Cold email](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/cold-email/SKILL.md) · coreyhaines31/marketingskills · Needs host repository
+- [Cold email](https://github.com/mikefluff/skills/blob/17e8082202561cea13845fe7b050e613ef36b4be/skills/cold-email/SKILL.md) · mikefluff/skills · Unbundled link
+- [Cold email 4-sequence framework](https://github.com/cold-iq/coldiq-s-gtm-skills/blob/1a07684c9bb64a2ae696597de7ecd95dabef3adc/skills/cold-email-4-sequence/SKILL.md) · cold-iq/coldiq-s-gtm-skills · Missing license
+- [Cold email outreach](https://github.com/hyperfx-ai/marketing-skills/blob/c8c4f5d478b6778d4e89c5f2e2f449d81f09b006/skills/cold-email-outreach/SKILL.md) · hyperfx-ai/marketing-skills · Agent-specific execution
+- [Cold email](https://github.com/mohitagw15856/pm-claude-skills/blob/f9cee40042d92508aa5812ecc6c1e8851db92b9b/skills/cold-email/SKILL.md) · mohitagw15856/pm-claude-skills · Unbundled link
+- [Cold email templates library (34 templates)](https://github.com/cold-iq/coldiq-s-gtm-skills/blob/1a07684c9bb64a2ae696597de7ecd95dabef3adc/skills/cold-email-templates-34/SKILL.md) · cold-iq/coldiq-s-gtm-skills · Missing license
+- [Cold email weekly rhythm](https://github.com/growthenginenowoslawski/coldoutboundskills/blob/0392af64d11102b95b758760c709bdc32030b0bc/skills/cold-email-weekly-rhythm/SKILL.md) · growthenginenowoslawski/coldoutboundskills · Unbundled resource
+- [Cold email writing](https://github.com/infrasity-labs/dev-gtm-claude-skills/blob/a9fe6aa9de4c86a64d9d2a216b42bdba74c2aa30/marketing-skills/cold-email/SKILL.md) · infrasity-labs/dev-gtm-claude-skills · Safety review
+- [Cold email writing](https://github.com/dirnbauer/webconsulting-skills/blob/37b44c32ab45792ef1fe8f8c6ff65e1b12bf84f6/skills/cold-email/SKILL.md) · dirnbauer/webconsulting-skills · Other license or additional terms
+- [Outbound email strategy](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/outbound-email-strategy/SKILL.md) · manojbajaj95/claude-gtm-plugin · Unbundled link
+- [Verified email finder](https://github.com/apify/awesome-skills/blob/7618fce4f0f53fd386ae976720c0b7aaf6658d0d/skills/apify-verified-email-finder/SKILL.md) · apify/awesome-skills · Needs host repository
+- [Write cold email](https://github.com/humanizerai/agent-skills/blob/307912e3acdc24e61c3c945f6b28b3ed13aba6af/skills/cold-email/SKILL.md) · humanizerai/agent-skills · Thin or templated content
+- [Sales psychology & buyer behavior](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/sales-psychology/SKILL.md) · louisblythe/sales-skills · Missing license
+- [LinkedIn outreach](https://github.com/athina-ai/goose-skills) · athina-ai/goose-skills · No matching skill at HEAD
+- [Lead enrichment](https://github.com/chadboyda/agent-gtm-skills/blob/44f6a3d4daf65c8b82bf11e3a39edb1fbff40f1d/skills/lead-enrichment/SKILL.md) · chadboyda/agent-gtm-skills · Missing license
+- [Lead generation & demand](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/lead-generation-and-demand/SKILL.md) · manojbajaj95/claude-gtm-plugin · Unbundled link
+- [Lead intelligence](https://github.com/affaan-m/ecc/blob/794513ac4b188d2bca645a9e44e258c89c8ba92e/skills/lead-intelligence/SKILL.md) · affaan-m/ecc · Safety review
+- [Networking outreach](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/networking-outreach/SKILL.md) · manojbajaj95/claude-gtm-plugin · Unbundled link
+- [Pitch deck creation](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/pitch-deck-creation/SKILL.md) · manojbajaj95/claude-gtm-plugin · Script review
+- [Pricing negotiation & value defense](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/pricing-negotiation/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Prospecting](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/prospecting/SKILL.md) · coreyhaines31/marketingskills · Safety review
+- [Sales app extensibility](https://github.com/vtex/skills/blob/4d64850af3dc09e258591bf43bc0b79119242d8a/skills/sales-app-extensibility/SKILL.md) · vtex/skills · Missing license
+- [Sales enablement](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/sales-enablement/SKILL.md) · coreyhaines31/marketingskills · Needs host repository
+- [Sales enablement tools](https://github.com/louisblythe/salesskills/blob/799c902d589f60589686da0eb90337a25214c755/skills/sales-enablement-tools/SKILL.md) · louisblythe/salesskills · Missing license
+- [Sales enablement tools](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/sales-enablement-tools/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Sales leader](https://github.com/ncklrs/startup-os-skills/blob/916259640e86c4cdb64e69a2aee35e78a638a487/skills/sales-leader/SKILL.md) · ncklrs/startup-os-skills · Missing license
+- [Sales nav search builder](https://github.com/lagrowthmachine/gtm-system/blob/68c332d29bed38593e4bb73771d90edfedefc86c/skills/sales-nav-search-builder/SKILL.md) · lagrowthmachine/gtm-system · Script review
+- [Sales playbook development & scaling](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/sales-playbook-scaling/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Sales playbook scaling](https://github.com/louisblythe/salesskills/blob/799c902d589f60589686da0eb90337a25214c755/skills/sales-playbook-scaling/SKILL.md) · louisblythe/salesskills · Missing license
+- [Sales presentations & pitch decks](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/sales-presentations/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Sales process optimization](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/sales-process-optimization/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Sales strategist](https://github.com/ncklrs/startup-os-skills/blob/916259640e86c4cdb64e69a2aee35e78a638a487/skills/sales-strategist/SKILL.md) · ncklrs/startup-os-skills · Missing license
+- [Sales tactics & pipeline generation](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/sales-tactics/SKILL.md) · louisblythe/sales-skills · Missing license
 
 ## Search
 
@@ -698,6 +988,98 @@
 - [Schema](../skills/schema/SKILL.md) · Advanced · Check tools  
   Add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, recipe, FAQ, rich result eligibility (FAQ no longer earns…
 
+### More from original projects
+
+- [/Digital-marketing-pro:programmatic-SEO](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/programmatic-seo/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [🚀 Skill: programmatic-SEO-pro (v1.0.0)](https://github.com/yuniorglez/gemini-elite-core/blob/efbf87fe151dc5d8a25cd97a219dc7043163a185/skills/programmatic-seo-pro/SKILL.md) · yuniorglez/gemini-elite-core · Missing license
+- [AEO](https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/aeo/SKILL.md) · alirezarezvani/claude-skills · Nonportable file
+- [AEO audit](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/aeo-audit/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [AEO GEO optimizer](https://github.com/thatrebeccarae/claude-marketing/blob/eda04b5b19f3631df1660345aa24ff49dd709651/skills/aeo-geo-optimizer/SKILL.md) · thatrebeccarae/claude-marketing · Rights review
+- [AEO/GEO intelligence](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/aeo-geo/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [AI citability scoring](https://github.com/zubair-trabzada/geo-seo-claude/blob/989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c/skills/geo-citability/SKILL.md) · zubair-trabzada/geo-seo-claude · Rights review
+- [AI crawler access analysis](https://github.com/zubair-trabzada/geo-seo-claude/blob/989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c/skills/geo-crawlers/SKILL.md) · zubair-trabzada/geo-seo-claude · Needs host repository
+- [AI search / GEO optimization (may 2026)](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-geo/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [AI SEO](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/ai-seo/SKILL.md) · coreyhaines31/marketingskills · Safety review
+- [AI SEO](https://github.com/infrasity-labs/dev-gtm-claude-skills/blob/a9fe6aa9de4c86a64d9d2a216b42bdba74c2aa30/marketing-skills/ai-seo/SKILL.md) · infrasity-labs/dev-gtm-claude-skills · Unbundled link
+- [AI SEO](https://github.com/syntax-syndicate/marketing-skills/blob/1bcff9fc79c64fd7886c3c7aa583f4bd63916ff2/skills/ai-seo/SKILL.md) · syntax-syndicate/marketing-skills · Unbundled link
+- [AI SEO](https://github.com/chadboyda/agent-gtm-skills/blob/44f6a3d4daf65c8b82bf11e3a39edb1fbff40f1d/skills/ai-seo/SKILL.md) · chadboyda/agent-gtm-skills · Missing license
+- [Audit website AEO/GEO](https://github.com/onvoyage-ai/gtm-engineer-skills/blob/cfdb9edd84109077153fa7faf776eb35f6c04370/audit-website-aeo/SKILL.md) · onvoyage-ai/gtm-engineer-skills · Relevance review
+- [Blog GEO: AI citation optimization audit](https://github.com/agricidaniel/claude-blog/blob/c513e548d083446c50807536ca6bdf907c127ce1/skills/blog-geo/SKILL.md) · agricidaniel/claude-blog · Needs host repository
+- [Canonical NotFair workflow](https://github.com/nowork-studio/notfair-plugin/blob/9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190/skills/programmatic-seo/SKILL.md) · nowork-studio/notfair-plugin · Incomplete instructions
+- [Claude code discoverability auditor](https://github.com/retieedra-profound/skills-marketing-library/blob/0c52eaafdf001ff5f82f3194615d056c12260e49/profound/claude-code-discoverability-auditor/SKILL.md) · retieedra-profound/skills-marketing-library · Relevance review
+- [Committee](https://github.com/getpaseo/paseo/blob/83707639d23e6ffb420e58b08b491a55c439ea5f/skills/paseo-committee/SKILL.md) · getpaseo/paseo · Relevance review
+- [DataForSEO: live SEO data (extension)](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-dataforseo/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [Etsy SEO tags](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/etsy-seo-tags/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [Firecrawl SEO audit](https://github.com/firecrawl/firecrawl-workflows/blob/d2a986240f9d786ae54fc33fcfd9ad37308e9cc3/skills/firecrawl-seo-audit/SKILL.md) · firecrawl/firecrawl-workflows · Other license or additional terms
+- [FLOW framework: find · leverage · optimize · win](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-flow/SKILL.md) · agricidaniel/claude-seo · Binary or large resource
+- [Full website SEO audit](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-audit/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [GEO audit orchestration](https://github.com/zubair-trabzada/geo-seo-claude/blob/989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c/skills/geo-audit/SKILL.md) · zubair-trabzada/geo-seo-claude · Needs host repository
+- [GEO content quality & e-e-a-t assessment](https://github.com/zubair-trabzada/geo-seo-claude/blob/989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c/skills/geo-content/SKILL.md) · zubair-trabzada/geo-seo-claude · Rights review
+- [GEO PDF report generator (pandoc pipeline)](https://github.com/zubair-trabzada/geo-seo-claude/blob/989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c/skills/geo-report-pdf/SKILL.md) · zubair-trabzada/geo-seo-claude · Needs host repository
+- [GEO schema & structured data](https://github.com/zubair-trabzada/geo-seo-claude/blob/989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c/skills/geo-schema/SKILL.md) · zubair-trabzada/geo-seo-claude · Needs host repository
+- [GEO-SEO analysis tool — Claude code skill (february 2026)](https://github.com/zubair-trabzada/geo-seo-claude/blob/989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c/geo/SKILL.md) · zubair-trabzada/geo-seo-claude · Needs host repository
+- [Geolocate from pixels](https://github.com/useosint/skills/blob/06243a5620b0c9c97502edd4ee9e31995a3bdccd/skills/geolocate-from-pixels/SKILL.md) · useosint/skills · Relevance review
+- [Google SEO APIs](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-google/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [Handoff](https://github.com/getpaseo/paseo/blob/83707639d23e6ffb420e58b08b491a55c439ea5f/skills/paseo-handoff/SKILL.md) · getpaseo/paseo · Relevance review
+- [Image optimization analysis](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-images/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [Improve AEO GEO](https://github.com/onvoyage-ai/gtm-engineer-skills/blob/cfdb9edd84109077153fa7faf776eb35f6c04370/improve-aeo-geo/SKILL.md) · onvoyage-ai/gtm-engineer-skills · Unbundled link
+- [Llms.txt standard analysis and generation](https://github.com/zubair-trabzada/geo-seo-claude/blob/989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c/skills/geo-llmstxt/SKILL.md) · zubair-trabzada/geo-seo-claude · Agent-specific execution
+- [Nuxt SEO](https://github.com/onmax/nuxt-skills/blob/c58c556bb708349857459167935fce3d01312056/skills/nuxt-seo/SKILL.md) · onmax/nuxt-skills · Missing license
+- [OpenSEO web content](https://github.com/every-app/open-seo/blob/90ec204eea64ac7ee6347f01ddd50f3c8edbd246/.agents/skills/openseo-review-web-content/SKILL.md) · every-app/open-seo · Thin or templated content
+- [Paseo advisor](https://github.com/getpaseo/paseo/blob/83707639d23e6ffb420e58b08b491a55c439ea5f/skills/paseo-advisor/SKILL.md) · getpaseo/paseo · Relevance review
+- [Programmatic SEO](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/programmatic-seo/SKILL.md) · coreyhaines31/marketingskills · Rights review
+- [Programmatic SEO](https://github.com/sickn33/agentic-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/skills/programmatic-seo/SKILL.md) · sickn33/agentic-awesome-skills · Rights review
+- [Programmatic SEO](https://github.com/aitytech/agentkits-marketing/blob/651201edf940a4ce78d36258347835f0bb8f1b9e/skills/programmatic-seo/SKILL.md) · aitytech/agentkits-marketing · Rights review
+- Programmatic SEO · heyvhuang/ship-faster · Source unavailable
+- [Programmatic SEO](https://github.com/aaaaqwq/agi-super-team/blob/505d626d5b9442fc94e922e04e816ee515e6ad6b/skills/programmatic-seo/SKILL.md) · aaaaqwq/agi-super-team · Rights review
+- [Programmatic SEO](https://github.com/dirnbauer/webconsulting-skills/blob/37b44c32ab45792ef1fe8f8c6ff65e1b12bf84f6/skills/corey-programmatic-seo/SKILL.md) · dirnbauer/webconsulting-skills · Other license or additional terms
+- [Programmatic SEO](https://github.com/getsentry/webvitals.com/blob/490a23ac401a53e2e1d9d9e7021d1c46fd3a72a9/.agents/skills/programmatic-seo/SKILL.md) · getsentry/webvitals.com · Rights review
+- [Programmatic SEO](https://github.com/ayrshare/marketingskills/blob/a04cb61a577a20d9ab0f3da2a2d99c17a0476ded/skills/programmatic-seo/SKILL.md) · ayrshare/marketingskills · Rights review
+- [SEO](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [SEO & AEO strategy](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/seo-and-aeo-strategy/SKILL.md) · manojbajaj95/claude-gtm-plugin · Script review
+- [SEO AEO best practices](https://github.com/sanity-io/agent-toolkit/blob/28fe93318e5017f51b8e867afd8236745be93db5/skills/seo-aeo-best-practices/SKILL.md) · sanity-io/agent-toolkit · Thin or templated content
+- [SEO AEO blog writer](https://github.com/sickn33/antigravity-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/plugins/agentic-awesome-skills/skills/seo-aeo-blog-writer/SKILL.md) · sickn33/antigravity-awesome-skills · Duplicate body
+- [SEO AEO content cluster](https://github.com/sickn33/antigravity-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/plugins/agentic-awesome-skills/skills/seo-aeo-content-cluster/SKILL.md) · sickn33/antigravity-awesome-skills · Duplicate body
+- [SEO AEO content quality auditor](https://github.com/sickn33/antigravity-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/plugins/agentic-awesome-skills/skills/seo-aeo-content-quality-auditor/SKILL.md) · sickn33/antigravity-awesome-skills · Duplicate body
+- [SEO AEO GEO](https://github.com/rampstackco/claude-skills/blob/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/seo-aeo-geo/SKILL.md) · rampstackco/claude-skills · Rights review
+- [SEO AEO internal linking](https://github.com/sickn33/antigravity-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/plugins/agentic-awesome-skills/skills/seo-aeo-internal-linking/SKILL.md) · sickn33/antigravity-awesome-skills · Duplicate body
+- [SEO AEO keyword research](https://github.com/sickn33/antigravity-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/plugins/agentic-awesome-skills/skills/seo-aeo-keyword-research/SKILL.md) · sickn33/antigravity-awesome-skills · Duplicate body
+- [SEO AEO landing page writer](https://github.com/sickn33/antigravity-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/plugins/agentic-awesome-skills/skills/seo-aeo-landing-page-writer/SKILL.md) · sickn33/antigravity-awesome-skills · Duplicate body
+- [SEO AEO meta description generator](https://github.com/sickn33/antigravity-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/plugins/agentic-awesome-skills/skills/seo-aeo-meta-description-generator/SKILL.md) · sickn33/antigravity-awesome-skills · Duplicate body
+- [SEO AEO schema generator](https://github.com/sickn33/antigravity-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/plugins/agentic-awesome-skills/skills/seo-aeo-schema-generator/SKILL.md) · sickn33/antigravity-awesome-skills · Duplicate body
+- [SEO audit](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/seo-audit/SKILL.md) · coreyhaines31/marketingskills · Needs host repository
+- [SEO backlinks](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-backlinks/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [SEO cluster](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-cluster/SKILL.md) · agricidaniel/claude-seo · Needs host repository
+- [SEO competitor pages](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-competitor-pages/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [SEO content](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-content/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [SEO content brief](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-content-brief/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [SEO drift](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-drift/SKILL.md) · agricidaniel/claude-seo · Needs host repository
+- [SEO ecommerce](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-ecommerce/SKILL.md) · agricidaniel/claude-seo · Needs host repository
+- [SEO fundamentals](https://github.com/sickn33/antigravity-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/plugins/agentic-awesome-skills/skills/seo-fundamentals/SKILL.md) · sickn33/antigravity-awesome-skills · Script review
+- [SEO hreflang](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-hreflang/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [SEO image gen: AI image generation for SEO assets (extension)](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-image-gen/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [SEO local](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-local/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [SEO maps](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-maps/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [SEO monitoring](https://github.com/kostja94/marketing-skills/blob/1fd979a0d04d8f99c257526f42d4545343c6285f/skills/analytics/seo/seo-monitoring/SKILL.md) · kostja94/marketing-skills · Incomplete instructions
+- [SEO optimizer](https://github.com/davila7/claude-code-templates/blob/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/business-marketing/seo-optimizer/SKILL.md) · davila7/claude-code-templates · Unbundled link
+- [SEO page](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-page/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [SEO plan](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-plan/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [SEO programmatic](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-programmatic/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [SEO schema](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-schema/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [SEO sitemap](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-sitemap/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [SEO SXO](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-sxo/SKILL.md) · agricidaniel/claude-seo · Needs host repository
+- [SEO writing](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/content-marketing/skills/seo-writing/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
+- [SEO-AI-crawlers (m14)](https://github.com/hainrixz/claude-seo-ai/blob/46abdcbd477b3e0a1439db0ae2714611c795ae68/skills/seo-ai-crawlers/SKILL.md) · hainrixz/claude-seo-ai · Unbundled resource
+- [SEO/GEO optimization](https://github.com/resciencelab/opc-skills/blob/c40d8b448e8c4737755413c2f80e6f19673f0ab3/skills/seo-geo/SKILL.md) · resciencelab/opc-skills · Nonportable file
+- [Site architecture](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/site-architecture/SKILL.md) · coreyhaines31/marketingskills · Unbundled link
+- [Technical SEO audit](https://github.com/agricidaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-technical/SKILL.md) · agricidaniel/claude-seo · Other license or additional terms
+- [App store optimization (ASO)](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/app-store-optimization/SKILL.md) · manojbajaj95/claude-gtm-plugin · Unbundled link
+- [Asc ASO audit](https://github.com/rudrankriyam/asc-skills/blob/6b09259f4a9dd976fbde810c83c71eec50cf0912/skills/asc-aso-audit/SKILL.md) · rudrankriyam/asc-skills · Runtime review
+- [Asc ASO audit](https://github.com/rorkai/app-store-connect-cli-skills/blob/6b09259f4a9dd976fbde810c83c71eec50cf0912/skills/asc-aso-audit/SKILL.md) · rorkai/app-store-connect-cli-skills · Runtime review
+- [ASO](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/aso/SKILL.md) · coreyhaines31/marketingskills · Needs host repository
+- [Firecrawl lead gen](https://github.com/firecrawl/firecrawl-workflows/blob/d2a986240f9d786ae54fc33fcfd9ad37308e9cc3/skills/firecrawl-lead-gen/SKILL.md) · firecrawl/firecrawl-workflows · Other license or additional terms
+- [Firecrawl lead research](https://github.com/firecrawl/firecrawl-workflows/blob/d2a986240f9d786ae54fc33fcfd9ad37308e9cc3/skills/firecrawl-lead-research/SKILL.md) · firecrawl/firecrawl-workflows · Other license or additional terms
+
 ## Social
 
 ### Communities and creators
@@ -790,6 +1172,53 @@
   Write a tiktok script, a tiktok hook, or a fresh tiktok video idea shaped for how the FYP actually ranks content.
 - [YouTube content](../skills/youtube-content/SKILL.md) · Intermediate · Instructions  
   Plan new YouTube videos with optimized titles, thumbnails, and hooks.
+
+### More from original projects
+
+- [Content LinkedIn](https://github.com/vstorm-co/content-skills/blob/5138a11b1e3407ea3352d4010cbe33233bdeb01c/skills/content-linkedin/SKILL.md) · vstorm-co/content-skills · Binary or large resource
+- [Create LinkedIn content](https://github.com/gooseworks-ai/goose-skills) · gooseworks-ai/goose-skills · No matching skill at HEAD
+- [Israeli social content](https://github.com/skills-il/marketing-growth/blob/b99354f0a187b04ac52fa0f68c7813155bc0d387/israeli-social-content/SKILL.md) · skills-il/marketing-growth · Agent-specific execution
+- [LinkedIn content generation](https://github.com/eachlabs/skills) · eachlabs/skills · No matching skill at HEAD
+- [Make UGC video](https://github.com/gitroomhq/agent-media) · gitroomhq/agent-media · No matching skill at HEAD
+- [Social content](https://github.com/openclaudia/openclaudia-skills/blob/673e282fedfd03a644c3ee57c7fa3e64be270d18/skills/social-content/SKILL.md) · openclaudia/openclaudia-skills · Unbundled link
+- [UGC collector](https://github.com/guia-matthieu/clawfu-skills/blob/4108f5c010ccaa8b5707fa05ca1d888ae167e548/skills/social/ugc-collector/SKILL.md) · guia-matthieu/clawfu-skills · Thin or templated content
+- [UGC content creator](https://github.com/sunnypatneedi/claude-starter-kit/blob/bb46cf5d4f1a0eb0453707a3112283e52c0a5fe1/skills/business/ugc-content-creator/SKILL.md) · sunnypatneedi/claude-starter-kit · Other license or additional terms
+- [UGC flow](https://github.com/postplusai/postplus-skills) · postplusai/postplus-skills · No matching skill at HEAD
+- [UGC video auto](https://github.com/akcodez/higgsfield-claude-skills/blob/f6698ab7a87223b67a76ce748ca1b936a8b5d399/ugc-video-auto/SKILL.md) · akcodez/higgsfield-claude-skills · Missing license
+- [UGC video generation](https://github.com/eachlabs/skills) · eachlabs/skills · No matching skill at HEAD
+- [Apify influencer discovery](https://github.com/sickn33/antigravity-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/skills/apify-influencer-discovery/SKILL.md) · sickn33/antigravity-awesome-skills · Script review
+- [Influencer & creator marketing](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/influencer-marketing/SKILL.md) · coreyhaines31/marketingskills · Needs host repository
+- [Influencer agreement review](https://github.com/skala-io/legal-skills/blob/c016257712ff294ab8a9fcfcc1a993a1f82f7199/skills/influencer-agreement-review/SKILL.md) · skala-io/legal-skills · Relevance review
+- [Influencer brief](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/influencer-brief/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Influencer campaign brief generator](https://github.com/whyashthakker/agent-skills-marketing/blob/985b4becb89bf441c1abd714177a8f99079bd25e/.claude/skills/influencer-brief/SKILL.md) · whyashthakker/agent-skills-marketing · Nonportable file
+- [Influencer creator](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/influencer-creator/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Influencer finder](https://github.com/guia-matthieu/clawfu-skills/blob/4108f5c010ccaa8b5707fa05ca1d888ae167e548/skills/social/influencer-finder/SKILL.md) · guia-matthieu/clawfu-skills · Thin or templated content
+- [Influencer marketing specialist](https://github.com/gnoviawan/agentic-marketing/blob/e38785299b95f36c955612ebe417f237b2f5ed25/skills/marketing-influencer/SKILL.md) · gnoviawan/agentic-marketing · Missing license
+- [Influencer matrix](https://github.com/vivy-yi/xiaohongshu-skills/blob/b42ff691c78c07bc917881d8ad3460b83fc0acb1/skills/07-%E8%90%A5%E9%94%80%E6%8E%A8%E5%B9%BF/influencer-matrix/SKILL.md) · vivy-yi/xiaohongshu-skills · Missing license
+- [Link creator](https://github.com/retieedra-profound/skills-marketing-library) · retieedra-profound/skills-marketing-library · No matching skill at HEAD
+- [LinkedIn](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/linkedin/SKILL.md) · manojbajaj95/claude-gtm-plugin · Unbundled resource
+- [LinkedIn campaign complete](https://github.com/sachacoldiq/coldiq-s-gtm-skills/blob/1a07684c9bb64a2ae696597de7ecd95dabef3adc/skills/linkedin-campaign-complete/SKILL.md) · sachacoldiq/coldiq-s-gtm-skills · Missing license
+- [LinkedIn engagement](https://github.com/svenja-dev/claude-code-skills/blob/4771c8e872ca85d60667070542b17eca9c62faee/skills/linkedin-engagement/SKILL.md) · svenja-dev/claude-code-skills · Runtime review
+- [LinkedIn job scraper](https://github.com/athina-ai/goose-skills) · athina-ai/goose-skills · No matching skill at HEAD
+- [LinkedIn limits warmup](https://github.com/sachacoldiq/coldiq-s-gtm-skills/blob/1a07684c9bb64a2ae696597de7ecd95dabef3adc/skills/linkedin-limits-warmup/SKILL.md) · sachacoldiq/coldiq-s-gtm-skills · Missing license
+- [LinkedIn post generator](https://github.com/varnan-tech/opendirectory/blob/caac7cda5621e289591e4e74b400e66ac72ad25b/skills/linkedin-post-generator/SKILL.md) · varnan-tech/opendirectory · Nonportable file
+- [LinkedIn post style](https://github.com/mathews-tom/armory/blob/0776e3ebc9ebd424caad35a9b4b52d83cc66edf0/skills/linkedin-post-style/SKILL.md) · mathews-tom/armory · Unbundled link
+- LinkedIn sales navigator alt · scientiacapital/skills · Source unavailable
+- [LinkedIn speak](https://github.com/jpcaparas/skills) · jpcaparas/skills · No matching skill at HEAD
+- [LinkedIn success factors](https://github.com/sachacoldiq/coldiq-s-gtm-skills/blob/1a07684c9bb64a2ae696597de7ecd95dabef3adc/skills/linkedin-success-factors/SKILL.md) · sachacoldiq/coldiq-s-gtm-skills · Missing license
+- [Noxinfluencer](https://github.com/noxinfluencer/skills/blob/9bcf7f8a66540345994daa02a8feca332d9c852e/skills/noxinfluencer/SKILL.md) · noxinfluencer/skills · Other license or additional terms
+- [Pattern of life from socials](https://github.com/useosint/skills/blob/06243a5620b0c9c97502edd4ee9e31995a3bdccd/skills/pattern-of-life-from-socials/SKILL.md) · useosint/skills · Agent-specific execution
+- [Social](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/social/SKILL.md) · coreyhaines31/marketingskills · Unbundled link
+- [Social listening brief](https://github.com/scrapecreators/social-media-research-skills/blob/20905eda7cf7f77c806479e74f0cc7f98be41258/skills/social-listening-brief/SKILL.md) · scrapecreators/social-media-research-skills · Unbundled link
+- [Social media carousel](https://github.com/inference-sh/skills/blob/ad7935d9a1972c81b87fa00deb27869b0524e371/guides/social/social-media-carousel/SKILL.md) · inference-sh/skills · Missing license
+- [Social media context](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/social-media-context-sms/SKILL.md) · blacktwist/social-media-skills · Nonportable file
+- [Social media monitor 📱](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/social-media-monitor/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [Social media reporter](https://github.com/jmsktm/claude-settings/blob/c113b0d7e1aace164cc073152f52b0d42e4b6110/skills/social-media-reporter/SKILL.md) · jmsktm/claude-settings · Missing license
+- [Social publisher (SocialClaw)](https://github.com/affaan-m/ecc/blob/794513ac4b188d2bca645a9e44e258c89c8ba92e/skills/social-publisher/SKILL.md) · affaan-m/ecc · Runtime review
+- [Social selling](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/sales-prospecting/skills/social-selling/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
+- [TikTok search](https://github.com/gooseworks-ai/goose-skills) · gooseworks-ai/goose-skills · No matching skill at HEAD
+- [X impact checker](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/x-impact-checker/SKILL.md) · manojbajaj95/claude-gtm-plugin · Relevance review
+- [YouTube influencer finder API](https://github.com/browser-act/skills/blob/593316aa0f8ccd88bdf745c92b24a50641701973/solutions/video-platforms/youtube-influencer-finder-api-skill/SKILL.md) · browser-act/skills · Script review
 
 ## Strategy
 
@@ -952,6 +1381,103 @@
 - [Volume pricing](../skills/volume-pricing/SKILL.md) · Advanced · Check tools  
   Offer quantity-based price breaks so wholesale and bulk buyers automatically see lower prices as they add more units to their cart
 
+### More from original projects
+
+- [Affiliate program planner](https://github.com/whyashthakker/agent-skills-marketing/blob/985b4becb89bf441c1abd714177a8f99079bd25e/.claude/skills/affiliate-program-planner/SKILL.md) · whyashthakker/agent-skills-marketing · Nonportable file
+- [Audience growth tracker SMS](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/audience-growth-tracker-sms/SKILL.md) · blacktwist/social-media-skills · Nonportable file
+- [Balance sheet growth](https://github.com/octagonai/skills/blob/51e938c4d086f658de8bdcf734e864d34637167e/skills/balance-sheet-growth/SKILL.md) · octagonai/skills · Relevance review
+- [Bayesian intrinsic growth valuation](https://github.com/haskaomni/serenity-skill/blob/dedcf8f9ca8bd48f21239456ede50a9eb9f7ecb0/skills/bayesian-intrinsic-growth-valuation/SKILL.md) · haskaomni/serenity-skill · Runtime review
+- [Bloom growth](https://github.com/membranedev/application-skills/blob/f484c8265e70ec910a57342389cca5c5de7d8167/skills/bloom-growth/SKILL.md) · membranedev/application-skills · Missing license
+- [Cash flow growth](https://github.com/octagonai/skills/blob/51e938c4d086f658de8bdcf734e864d34637167e/skills/cash-flow-growth/SKILL.md) · octagonai/skills · Relevance review
+- [Customer referrals](https://github.com/louisblythe/salesskills/blob/799c902d589f60589686da0eb90337a25214c755/skills/customer-referrals/SKILL.md) · louisblythe/salesskills · Missing license
+- [Deliver launch checklist](https://github.com/product-on-purpose/pm-skills/blob/3c3f17a1ca290f05b6aca5c7be0012711756be14/skills/deliver-launch-checklist/SKILL.md) · product-on-purpose/pm-skills · Unbundled link
+- [Financial growth](https://github.com/octagonai/skills/blob/51e938c4d086f658de8bdcf734e864d34637167e/skills/financial-growth/SKILL.md) · octagonai/skills · Relevance review
+- [Gingiris growth playbooks](https://github.com/davepoon/buildwithclaude/blob/492a1efedd3fea67d3412e30597501cab5d92aa6/plugins/all-skills/skills/gingiris-growth-playbooks/SKILL.md) · davepoon/buildwithclaude · Thin or templated content
+- [Growth](https://github.com/simota/agent-skills/blob/80dade02b5dcdd3874cf45b5ae571a8d9b1a0730/growth/SKILL.md) · simota/agent-skills · Nonportable file
+- [Growth embedded](https://github.com/menkesu/awesome-pm-skills) · menkesu/awesome-pm-skills · No matching skill at HEAD
+- [Growth engineering](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/growth-engineering/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Growth engineering](https://github.com/travisjneuman/.claude/blob/6b2650b7344d4ca8668f96840252d1e50f2ed32b/skills/growth-engineering/SKILL.md) · travisjneuman/.claude · Needs host repository
+- [Growth hacking](https://github.com/vivy-yi/xiaohongshu-skills/blob/b42ff691c78c07bc917881d8ad3460b83fc0acb1/skills/02-%E8%B4%A6%E5%8F%B7%E8%BF%90%E8%90%A5/growth-hacking/SKILL.md) · vivy-yi/xiaohongshu-skills · Missing license
+- [Growth hacking experiments — 50 tactics ranked by Effort/Impact](https://github.com/gingiris-1031/gingiris-skills/blob/b203d52bc73e4923988b98c58f8b8a40c72bb820/skills/growth-hacking-playbook/SKILL.md) · gingiris-1031/gingiris-skills · Nonportable file
+- [Growth log](https://github.com/affaan-m/ecc/blob/794513ac4b188d2bca645a9e44e258c89c8ba92e/skills/growth-log/SKILL.md) · affaan-m/ecc · Unbundled link
+- [Growth marketer](https://github.com/borghei/claude-skills/blob/8af464db1719d78007b18bb60079f805ab857739/marketing/growth-marketer/SKILL.md) · borghei/claude-skills · Other license or additional terms
+- [Growth plan](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/growth-plan/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Growth product manager](https://github.com/ncklrs/startup-os-skills/blob/916259640e86c4cdb64e69a2aee35e78a638a487/skills/growth-product-manager/SKILL.md) · ncklrs/startup-os-skills · Missing license
+- [Income statement growth](https://github.com/octagonai/skills/blob/51e938c4d086f658de8bdcf734e864d34637167e/skills/income-statement-growth/SKILL.md) · octagonai/skills · Relevance review
+- [Launch](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/launch/SKILL.md) · coreyhaines31/marketingskills · Needs host repository
+- [Launch plan](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/launch-plan/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Launch readiness auditor](https://github.com/pratikshadake/claude-product-management-skills/blob/0f81a866db79ed84baa4a4d0846cb056d13d7d02/skills/launch-readiness/SKILL.md) · pratikshadake/claude-product-management-skills · Incomplete instructions
+- [Launchdarkly flag cleanup](https://github.com/launchdarkly/agent-skills/blob/e369180d1330b967043b2e742c57647cd2fd8a46/skills/feature-flags/launchdarkly-flag-cleanup/SKILL.md) · launchdarkly/agent-skills · Other license or additional terms
+- [Launchdarkly flag command](https://github.com/launchdarkly/agent-skills/blob/e369180d1330b967043b2e742c57647cd2fd8a46/skills/feature-flags/launchdarkly-flag-command/SKILL.md) · launchdarkly/agent-skills · Other license or additional terms
+- [Launchdarkly flag create](https://github.com/launchdarkly/agent-skills/blob/e369180d1330b967043b2e742c57647cd2fd8a46/skills/feature-flags/launchdarkly-flag-create/SKILL.md) · launchdarkly/agent-skills · Other license or additional terms
+- [Launchdarkly flag discovery](https://github.com/launchdarkly/agent-skills/blob/e369180d1330b967043b2e742c57647cd2fd8a46/skills/feature-flags/launchdarkly-flag-discovery/SKILL.md) · launchdarkly/agent-skills · Other license or additional terms
+- [Launchdarkly flag targeting](https://github.com/launchdarkly/agent-skills/blob/e369180d1330b967043b2e742c57647cd2fd8a46/skills/feature-flags/launchdarkly-flag-targeting/SKILL.md) · launchdarkly/agent-skills · Other license or additional terms
+- [Launchdarkly guarded rollout](https://github.com/launchdarkly/agent-skills/blob/e369180d1330b967043b2e742c57647cd2fd8a46/skills/feature-flags/launchdarkly-guarded-rollout/SKILL.md) · launchdarkly/agent-skills · Other license or additional terms
+- [Marketing referral](https://github.com/gnoviawan/agentic-marketing/blob/e38785299b95f36c955612ebe417f237b2f5ed25/skills/marketing-referral/SKILL.md) · gnoviawan/agentic-marketing · Missing license
+- [PM career growth](https://github.com/refoundai/lenny-skills/blob/13598cc54e09399bc1bc1398b0fca284110efb2f/skills/pm-career-growth/SKILL.md) · refoundai/lenny-skills · Relevance review
+- [Post-launch learning engine](https://github.com/pratikshadake/claude-product-management-skills/blob/0f81a866db79ed84baa4a4d0846cb056d13d7d02/skills/post-launch-learning/SKILL.md) · pratikshadake/claude-product-management-skills · Incomplete instructions
+- [Product launch & GTM assistant](https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/product-launch-gtm/SKILL.md) · realjaymes/marketingagentskills · Nonportable file
+- [Product launch marketer](https://github.com/whyashthakker/agent-skills-marketing/blob/985b4becb89bf441c1abd714177a8f99079bd25e/.claude/skills/product-launch-marketer/SKILL.md) · whyashthakker/agent-skills-marketing · Nonportable file
+- [Product launch strategy](https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/product-launch-strategy/SKILL.md) · nexscope-ai/ecommerce-skills · Thin or templated content
+- [Referral growth](https://github.com/vivy-yi/xiaohongshu-skills/blob/b42ff691c78c07bc917881d8ad3460b83fc0acb1/skills/08-%E5%A2%9E%E9%95%BF%E7%AD%96%E7%95%A5/referral-growth/SKILL.md) · vivy-yi/xiaohongshu-skills · Missing license
+- [Referral request timing](https://github.com/louisblythe/salesskills/blob/799c902d589f60589686da0eb90337a25214c755/skills/referral-request-timing/SKILL.md) · louisblythe/salesskills · Missing license
+- [Referrals](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/referrals/SKILL.md) · coreyhaines31/marketingskills · Needs host repository
+- [Roblox growth design](https://github.com/tabooharmony/roblox-brain) · tabooharmony/roblox-brain · No matching skill at HEAD
+- [SaaS growth playbook — MRR from $0 to $50K](https://github.com/gingiris-1031/gingiris-skills/blob/b203d52bc73e4923988b98c58f8b8a40c72bb820/skills/saas-growth-playbook/SKILL.md) · gingiris-1031/gingiris-skills · Nonportable file
+- [Startup growth playbook — seed stage channel selection](https://github.com/gingiris-1031/gingiris-skills/blob/b203d52bc73e4923988b98c58f8b8a40c72bb820/skills/startup-growth-playbook/SKILL.md) · gingiris-1031/gingiris-skills · Nonportable file
+- [Add datasource](https://github.com/microsoft/power-platform-skills/blob/e1c512b27131796598777f50a5c66b3407ac1093/plugins/code-apps/skills/add-datasource/SKILL.md) · microsoft/power-platform-skills · Relevance review
+- [App store localization](https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/plugin/skills/localization/SKILL.md) · eronred/aso-skills · Relevance review
+- [B2B marketing playbook — LinkedIn + cold email + webinar pipeline](https://github.com/gingiris-1031/gingiris-skills/blob/b203d52bc73e4923988b98c58f8b8a40c72bb820/skills/b2b-marketing-playbook/SKILL.md) · gingiris-1031/gingiris-skills · Nonportable file
+- [Campaign challenger](https://github.com/lagrowthmachine/gtm-system/blob/68c332d29bed38593e4bb73771d90edfedefc86c/skills/campaign-challenger/SKILL.md) · lagrowthmachine/gtm-system · Runtime review
+- [Campaign planning](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/campaign-orchestration/skills/campaign-planning/SKILL.md) · gtmagents/gtm-agents · Thin or templated content
+- [Catalyst pricing](https://github.com/catalystbyzoho/agent-skills/blob/87c18dca7ee4a24281a81fe1bf39823842524798/skills/catalyst-pricing/SKILL.md) · catalystbyzoho/agent-skills · Thin or templated content
+- [Co marketing](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/co-marketing/SKILL.md) · coreyhaines31/marketingskills · Needs host repository
+- [Event marketing](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/events/SKILL.md) · coreyhaines31/marketingskills · Needs host repository
+- [Go-to-market strategy](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/go-to-market-strategy/SKILL.md) · manojbajaj95/claude-gtm-plugin · Unbundled resource
+- [GTM leader](https://github.com/ncklrs/startup-os-skills/blob/916259640e86c4cdb64e69a2aee35e78a638a487/skills/gtm-leader/SKILL.md) · ncklrs/startup-os-skills · Missing license
+- [GTM philosophy](https://github.com/sachacoldiq/coldiq-s-gtm-skills/blob/1a07684c9bb64a2ae696597de7ecd95dabef3adc/skills/gtm-philosophy/SKILL.md) · sachacoldiq/coldiq-s-gtm-skills · Missing license
+- [GTM plays 11](https://github.com/sachacoldiq/coldiq-s-gtm-skills/blob/1a07684c9bb64a2ae696597de7ecd95dabef3adc/skills/gtm-plays-11/SKILL.md) · sachacoldiq/coldiq-s-gtm-skills · Missing license
+- [Localize campaign](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/localize-campaign/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Market movers analysis](https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/plugin/skills/market-movers/SKILL.md) · eronred/aso-skills · Relevance review
+- [Market pulse](https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/plugin/skills/market-pulse/SKILL.md) · eronred/aso-skills · Relevance review
+- [Marketing & product ideas](https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/marketing-product-ideas/SKILL.md) · realjaymes/marketingagentskills · Nonportable file
+- [Marketing claims review](https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/product-legal/skills/marketing-claims-review/SKILL.md) · anthropics/claude-for-legal · Needs host repository
+- [Marketing plan](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/marketing-plan/SKILL.md) · coreyhaines31/marketingskills · Safety review
+- [Marketing strategist](https://github.com/ncklrs/startup-os-skills/blob/916259640e86c4cdb64e69a2aee35e78a638a487/skills/marketing-strategist/SKILL.md) · ncklrs/startup-os-skills · Missing license
+- [Marketing strategy](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/marketing-strategy/SKILL.md) · manojbajaj95/claude-gtm-plugin · Rights review
+- [Marketing strategy & product marketing](https://github.com/ovachiever/droid-tings/blob/7acd12a7547ded8f801615e69c3b881a584ce323/skills/marketing-strategy-pmm/SKILL.md) · ovachiever/droid-tings · Needs host repository
+- [Marketing strategy PMM](https://github.com/davila7/claude-code-templates/blob/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/business-marketing/marketing-strategy-pmm/SKILL.md) · davila7/claude-code-templates · Needs host repository
+- [Masonry](https://github.com/kostja94/marketing-skills/blob/1fd979a0d04d8f99c257526f42d4545343c6285f/skills/components/layout/masonry/SKILL.md) · kostja94/marketing-skills · Relevance review
+- [Multichannel campaign builder](https://github.com/lagrowthmachine/gtm-system/blob/68c332d29bed38593e4bb73771d90edfedefc86c/skills/multichannel-campaign-builder/SKILL.md) · lagrowthmachine/gtm-system · Agent-specific execution
+- [One page marketing](https://github.com/wondelai/skills/blob/a060189f9381540537d899f44761ed08e5e7fa53/one-page-marketing/SKILL.md) · wondelai/skills · Rights review
+- [PPP pricing (per-region pricing)](https://github.com/tamtom/gplay-cli-skills/blob/10301b24639e4f768d009b2edda9315cb2149712/skills/gplay-ppp-pricing/SKILL.md) · tamtom/gplay-cli-skills · Rights review
+- [Pricing](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/pricing/SKILL.md) · coreyhaines31/marketingskills · Unbundled link
+- [Pricing](https://github.com/slavingia/skills/blob/eb9f57fba03ddb0382ed3bfe6654d3d7df128c70/skills/pricing/SKILL.md) · slavingia/skills · Missing license
+- [Pricing discussion logic](https://github.com/louisblythe/salesskills/blob/799c902d589f60589686da0eb90337a25214c755/skills/pricing-discussion-logic/SKILL.md) · louisblythe/salesskills · Missing license
+- [Pricing discussion logic](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/pricing-discussion-logic/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Pricing strategist](https://github.com/ncklrs/startup-os-skills/blob/916259640e86c4cdb64e69a2aee35e78a638a487/skills/pricing-strategist/SKILL.md) · ncklrs/startup-os-skills · Missing license
+- [Pricing strategy](https://github.com/credyt/ai-tools/blob/27648f8f5999644d70aca5993b8b28ae8d93f72a/skills/pricing-strategy/SKILL.md) · credyt/ai-tools · Missing license
+- [Pricing test](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/pricing-test/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Procurement playbook](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/enterprise-sales/skills/procurement-playbook/SKILL.md) · gtmagents/gtm-agents · Relevance review
+- [Product marketing context builder](https://github.com/gnoviawan/agentic-marketing/blob/e38785299b95f36c955612ebe417f237b2f5ed25/skills/product-marketing-context/SKILL.md) · gnoviawan/agentic-marketing · Missing license
+- [Qualifying leads in sales](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/qualifying-leads/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Usage based pricing](https://github.com/jonathimer/devmarketing-skills/blob/500b44b53220292879223a807ce0d349aafe2537/skills/usage-based-pricing/SKILL.md) · jonathimer/devmarketing-skills · Rights review
+- [Win loss reason extraction](https://github.com/louisblythe/salesskills/blob/799c902d589f60589686da0eb90337a25214c755/skills/win-loss-reason-extraction/SKILL.md) · louisblythe/salesskills · Missing license
+- [Assumption mapper](https://github.com/pratikshadake/claude-product-management-skills/blob/0f81a866db79ed84baa4a4d0846cb056d13d7d02/skills/assumption-mapper/SKILL.md) · pratikshadake/claude-product-management-skills · Relevance review
+- [Audit](https://github.com/calm-north/seojuice-skills/blob/c1f633bea512365ba04477076369e418ecc82ffd/skills/audit/SKILL.md) · calm-north/seojuice-skills · Relevance review
+- [Boot up](https://github.com/andymccutcheon/skills/blob/1ab0816a0ea4a257e8c3a90b25d73ea6ad879f4e/boot-up/SKILL.md) · andymccutcheon/skills · Relevance review
+- [Claude instructions — project name](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/bootstrap/SKILL.md) · manojbajaj95/claude-gtm-plugin · Relevance review
+- [Feature value vs effort scorer](https://github.com/pratikshadake/claude-product-management-skills/blob/0f81a866db79ed84baa4a4d0846cb056d13d7d02/skills/value-vs-effort/SKILL.md) · pratikshadake/claude-product-management-skills · Relevance review
+- [Outcome definition framework](https://github.com/pratikshadake/claude-product-management-skills/blob/0f81a866db79ed84baa4a4d0846cb056d13d7d02/skills/outcome-definition/SKILL.md) · pratikshadake/claude-product-management-skills · Relevance review
+- [Problem clarity engine](https://github.com/pratikshadake/claude-product-management-skills/blob/0f81a866db79ed84baa4a4d0846cb056d13d7d02/skills/problem-clarity/SKILL.md) · pratikshadake/claude-product-management-skills · Relevance review
+- [Roadmap reality checker](https://github.com/pratikshadake/claude-product-management-skills/blob/0f81a866db79ed84baa4a4d0846cb056d13d7d02/skills/roadmap-reality-checker/SKILL.md) · pratikshadake/claude-product-management-skills · Relevance review
+- [Session end](https://github.com/retieedra-profound/skills-marketing-library) · retieedra-profound/skills-marketing-library · No matching skill at HEAD
+- [Session start](https://github.com/retieedra-profound/skills-marketing-library) · retieedra-profound/skills-marketing-library · No matching skill at HEAD
+- [Skill navigator](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/skill-navigator/SKILL.md) · manojbajaj95/claude-gtm-plugin · Relevance review
+- [Stakeholder alignment checker](https://github.com/pratikshadake/claude-product-management-skills/blob/0f81a866db79ed84baa4a4d0846cb056d13d7d02/skills/stakeholder-alignment-checker/SKILL.md) · pratikshadake/claude-product-management-skills · Relevance review
+- [Tradeoff articulator](https://github.com/pratikshadake/claude-product-management-skills/blob/0f81a866db79ed84baa4a4d0846cb056d13d7d02/skills/tradeoff-articulator/SKILL.md) · pratikshadake/claude-product-management-skills · Relevance review
+- [Wrap it up](https://github.com/andymccutcheon/skills/blob/1ab0816a0ea4a257e8c3a90b25d73ea6ad879f4e/wrap-it-up/SKILL.md) · andymccutcheon/skills · Relevance review
+
 ## Writing
 
 ### Content production
@@ -1035,4 +1561,54 @@
 
 - [Write a homepage headline](../skills/first-headline/SKILL.md) · Beginner · Instructions  
   Write a headline that tells a buyer exactly why to stay.
+
+### More from original projects
+
+- [/Digital-marketing-pro:webinar-plan](https://github.com/indranilbanerjee/digital-marketing-pro/blob/6842faa0029d1361d357a3dd5c11bd3df216e763/skills/webinar-plan/SKILL.md) · indranilbanerjee/digital-marketing-pro · Other license or additional terms
+- [Webinar content & events](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/webinar-content-and-events/SKILL.md) · manojbajaj95/claude-gtm-plugin · Unbundled link
+- [Boring copywriting](https://github.com/mrpaulscrivens/boring-zoo/blob/03b95cba77fb114c069bc35ed2471ea50232e594/boring-copywriting/SKILL.md) · mrpaulscrivens/boring-zoo · Missing license
+- [Cold outreach writing](https://github.com/louisblythe/sales-skills/blob/799c902d589f60589686da0eb90337a25214c755/skills/copywriting/SKILL.md) · louisblythe/sales-skills · Missing license
+- [Content calendar](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/content-calendar-sms/SKILL.md) · blacktwist/social-media-skills · Nonportable file
+- [Content repurposer](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/content-repurposer-sms/SKILL.md) · blacktwist/social-media-skills · Nonportable file
+- [Content strategy](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/content-strategy-sms/SKILL.md) · blacktwist/social-media-skills · Nonportable file
+- [Content strategy & planning](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/content-strategy-and-planning/SKILL.md) · manojbajaj95/claude-gtm-plugin · Unbundled link
+- [Copy editing](https://github.com/retieedra-profound/skills-marketing-library) · retieedra-profound/skills-marketing-library · No matching skill at HEAD
+- [Copywriting](https://github.com/mblode/agent-skills) · mblode/agent-skills · No matching skill at HEAD
+- [Copywriting](https://github.com/vm0-ai/vm0-skills/blob/7edc9c6ca37db0e5c1b177c1f9c4bf848987997e/copywriting/SKILL.md) · vm0-ai/vm0-skills · Missing license
+- Copywriting · jk-0001/skills · Source unavailable
+- [Copywriting awareness](https://github.com/guia-matthieu/clawfu-skills/blob/4108f5c010ccaa8b5707fa05ca1d888ae167e548/skills/content/copywriting-awareness/SKILL.md) · guia-matthieu/clawfu-skills · Unbundled link
+- [Copywriting classic](https://github.com/guia-matthieu/clawfu-skills/blob/4108f5c010ccaa8b5707fa05ca1d888ae167e548/skills/content/copywriting-classic/SKILL.md) · guia-matthieu/clawfu-skills · Unbundled link
+- [Copywriting psychologist](https://github.com/sickn33/antigravity-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/skills/copywriting-psychologist/SKILL.md) · sickn33/antigravity-awesome-skills · Duplicate body
+- [Copywriting skills](https://github.com/vivy-yi/xiaohongshu-skills/blob/b42ff691c78c07bc917881d8ad3460b83fc0acb1/skills/01-%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C/copywriting-skills/SKILL.md) · vivy-yi/xiaohongshu-skills · Missing license
+- [GTM copywriter](https://github.com/ncklrs/startup-os-skills/blob/916259640e86c4cdb64e69a2aee35e78a638a487/skills/gtm-copywriter/SKILL.md) · ncklrs/startup-os-skills · Missing license
+- [Hook writer](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/hook-writer-sms/SKILL.md) · blacktwist/social-media-skills · Nonportable file
+- [Image](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/image/SKILL.md) · coreyhaines31/marketingskills · Rights review
+- [Improved copywriting](https://github.com/retieedra-profound/skills-marketing-library/blob/0c52eaafdf001ff5f82f3194615d056c12260e49/profound/improved-copywriting/SKILL.md) · retieedra-profound/skills-marketing-library · Invalid frontmatter
+- [Josh braun copywriting](https://github.com/sachacoldiq/coldiq-s-gtm-skills/blob/1a07684c9bb64a2ae696597de7ecd95dabef3adc/skills/josh-braun-copywriting/SKILL.md) · sachacoldiq/coldiq-s-gtm-skills · Missing license
+- [Josh braun writing principles](https://github.com/cold-iq/coldiq-s-gtm-skills/blob/1a07684c9bb64a2ae696597de7ecd95dabef3adc/skills/josh-braun-copywriting/SKILL.md) · cold-iq/coldiq-s-gtm-skills · Missing license
+- [Newsletter copy](https://github.com/retieedra-profound/skills-marketing-library) · retieedra-profound/skills-marketing-library · No matching skill at HEAD
+- [Newsletter to video](https://github.com/kenneth-liao/ai-launchpad-marketplace/blob/2eff8dbe51744442b13e3e4cc1fd30448f190154/creator-stack/skills/newsletter-to-video/SKILL.md) · kenneth-liao/ai-launchpad-marketplace · Missing license
+- [Newsletter writer](https://github.com/inbharatai/claude-skills/blob/02077f8b2c05946a71fa087dee6d614c0b4e4e0d/skills/newsletter-writer/SKILL.md) · inbharatai/claude-skills · Thin or templated content
+- [Product hunt content recycling](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/ph-content-recycling/SKILL.md) · manojbajaj95/claude-gtm-plugin · Unbundled link
+- [Seeding copywriting](https://github.com/vivy-yi/xiaohongshu-skills/blob/b42ff691c78c07bc917881d8ad3460b83fc0acb1/skills/01-%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C/seeding-copywriting/SKILL.md) · vivy-yi/xiaohongshu-skills · Missing license
+- [Slide outline](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/slide-outline/SKILL.md) · manojbajaj95/claude-gtm-plugin · Relevance review
+- [Thought leadership](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/content-marketing/skills/thought-leadership/SKILL.md) · gtmagents/gtm-agents · Rights review
+- [Video](https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/video/SKILL.md) · coreyhaines31/marketingskills · Needs host repository
+- [Writing](https://github.com/retieedra-profound/skills-marketing-library) · retieedra-profound/skills-marketing-library · No matching skill at HEAD
+- [Newsletter](https://github.com/membranedev/application-skills/blob/f484c8265e70ec910a57342389cca5c5de7d8167/skills/newsletter/SKILL.md) · membranedev/application-skills · Missing license
+- [Newsletter](https://github.com/ericrisco/rsc-harness/blob/6e6b4c193053dcb6b933a66c8b86327e55c3ffcc/skills/newsletter/SKILL.md) · ericrisco/rsc-harness · Script review
+- [Newsletter creation curation](https://github.com/brianrwagner/ai-marketing-claude-code-skills) · brianrwagner/ai-marketing-claude-code-skills · No matching skill at HEAD
+- [Newsletter creator](https://github.com/travisjneuman/.claude/blob/6b2650b7344d4ca8668f96840252d1e50f2ed32b/skills/newsletter-creator/SKILL.md) · travisjneuman/.claude · Unbundled link
+- [Newsletter curation](https://github.com/inference-sh/skills/blob/ad7935d9a1972c81b87fa00deb27869b0524e371/guides/writing/newsletter-curation/SKILL.md) · inference-sh/skills · Missing license
+- [Newsletter digest](https://github.com/varnan-tech/opendirectory/blob/caac7cda5621e289591e4e74b400e66ac72ad25b/skills/newsletter-digest/SKILL.md) · varnan-tech/opendirectory · Nonportable file
+- [Newsletter generation](https://github.com/bytedance/deer-flow/blob/44c5c96d2fcf80f9b57de64d82433854615992f4/skills/public/newsletter-generation/SKILL.md) · bytedance/deer-flow · Unbundled link
+- [Newsletter management](https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/newsletter-management/SKILL.md) · manojbajaj95/claude-gtm-plugin · Unbundled link
+- [Newsletter monitor](https://github.com/gooseworks-ai/goose-skills) · gooseworks-ai/goose-skills · No matching skill at HEAD
+- [Newsletter publishing](https://github.com/alenazaharovaux/share/blob/cc38ffbe53c04832d587e5da61a2e35569c17cac/skills/newsletter-publishing/SKILL.md) · alenazaharovaux/share · Missing license
+- [Newsletter signal scanner](https://github.com/gooseworks-ai/goose-skills) · gooseworks-ai/goose-skills · No matching skill at HEAD
+- [Newsletter sponsorship finder](https://github.com/gooseworks-ai/goose-skills) · gooseworks-ai/goose-skills · No matching skill at HEAD
+- [Newsletter strategy builder](https://github.com/whyashthakker/agent-skills-marketing/blob/985b4becb89bf441c1abd714177a8f99079bd25e/.claude/skills/newsletter-strategy-builder/SKILL.md) · whyashthakker/agent-skills-marketing · Nonportable file
+- [Newsletter system](https://github.com/moizibnyousaf/marketing-cli/blob/6837b50030b925a365842fcb73a83977e7e99e6b/skills/newsletter/SKILL.md) · moizibnyousaf/marketing-cli · Unbundled link
+- [Newsletter visuals](https://github.com/kenneth-liao/ai-launchpad-marketplace/blob/2eff8dbe51744442b13e3e4cc1fd30448f190154/creator-stack/skills/newsletter-visuals/SKILL.md) · kenneth-liao/ai-launchpad-marketplace · Missing license
+- [Sponsored newsletter finder](https://github.com/gooseworks-ai/goose-skills) · gooseworks-ai/goose-skills · No matching skill at HEAD
 

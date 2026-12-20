@@ -19,4 +19,4 @@ Return a positioning sentence, proof checklist and exclusion. Separate supplied 
 
 ## Try it
 
-People who failed with recipe videos can bring their dough to our class and get hands-on help. Explain why they would pay.
+Sales managers can already filter their CRM. Our product sends them a daily Slack list of stalled deals with owners. Why would they pay for this?

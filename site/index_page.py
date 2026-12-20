@@ -10,12 +10,12 @@ def add_index():
     <section class="ixhero wrap">
       <div>{eyebrow('index v1 by paramam.')}
       <h1>From zero to<br><em>AI-native marketer.</em></h1>
-      <p>Open-source skills for AI-native marketing. Turn customer feedback into a headline, plan a launch or find where you’re losing sales.</p>
-      <div class="actions"><a class="btn primary" href="#start">Try your first skill {ARROW}</a><a class="btn outline" href="#catalogue">Browse {db['count']} skills</a></div></div>
+      <p>Open-source skills for AI-native marketing. Turn sales calls into homepage copy, plan a SaaS launch or find where deals stall.</p>
+      <div class="actions"><a class="btn primary" href="#start">Try your first skill {ARROW}</a><a class="btn outline" href="#catalogue">Browse {db['count']} entries</a></div></div>
       <figure><img src="/static/art/index-drawer.svg" width="670" height="552" fetchpriority="high" alt="An engraved card drawer with a sailing ship and a compass rose."></figure>
     </section>
     <nav class="ixnav" aria-label="Index sections"><div class="wrap">
-    <a href="#catalogue">{db['count']} skills</a><a href="#packs">{len(db['packs'])} packs</a><a href="#install">Install</a><a href="#learn">Learn</a><a href="{REPO}">GitHub {UP}</a></div></nav>
+    <a href="#catalogue">{db['count']} entries</a><a href="#packs">{len(db['packs'])} packs</a><a href="#install">Install</a><a href="#learn">Learn</a><a href="{REPO}">GitHub {UP}</a></div></nav>
     <section id="start" class="ixsection wrap split">
       <div>{eyebrow('01 / First task · No setup')}
       <h2>Try it in <em>your chat.</em></h2>
@@ -31,12 +31,12 @@ def add_index():
     <section class="ixsection inkwash" id="catalogue"><div class="wrap">
       {eyebrow('02 / The collection')}
       <h2>Find a <em>skill.</em></h2>
-      <p class="ixlead">Search by task or tool. New here? Try one of our featured starting points.</p>
+      <p class="ixlead">{db['bundledCount']} skills are ready to install. {len(db['external'])} more listings point to original projects. Search by task, tool or author.</p>
       <div id="featured" class="ixlinks"></div>
       <div class="ixfilters"><label>Search<input type="search" id="query" placeholder="Try pricing or SEO"></label>
       <label>Category<select id="cat"><option value="">All {len(db['categories'])} categories</option></select></label>
       <label>Level<select id="level"><option value="">Any level</option></select></label>
-      <label>Setup<select id="mode"><option value="">Any setup</option><option>Copy into chat</option><option>Instructions</option><option>Check tools</option><option>Scripts</option></select></label></div>
+      <label>Setup<select id="mode"><option value="">Any setup</option><option>Bundled</option><option>Source only</option><option>Copy into chat</option><option>Instructions</option><option>Check tools</option><option>Scripts</option></select></label></div>
       <div class="status"><span role="status" id="count">Loading the collection…</span><button id="reset">Clear filters</button></div>
       <div id="results"></div><button class="btn outline" id="more" hidden>Show more</button>
       <noscript><a href="{REPO}/blob/main/docs/catalogue.md">Browse the complete text directory on GitHub</a></noscript>

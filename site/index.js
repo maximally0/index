@@ -11,7 +11,8 @@ try{
  $('#count').innerHTML='Could not load the collection. <a href="'+repo+'/blob/main/docs/catalogue.md">Browse it on GitHub</a>.';
  $('#brief').innerHTML='<a href="'+repo+'">Try the example on GitHub</a>';return;
 }
-const skills=new Map(db.skills.map(s=>[s.id,s])), packs=new Map(db.packs.map(p=>[p.id,p]));
+const all=[...db.skills,...db.external];
+const skills=new Map(all.map(s=>[s.id,s])), packs=new Map(db.packs.map(p=>[p.id,p]));
 const link=i=>'<a href="#skill-'+i+'">'+esc(skills.get(i).name)+'</a>';
 const pack=i=>'<a href="#pack-'+i+'">'+esc(packs.get(i).name)+'</a>';
 const command=s=>'<div class="command"><code>'+esc(s)+'</code><button class="copy">Copy</button></div>';
@@ -44,14 +45,14 @@ $('#featured').innerHTML=['first-headline','buyer-words','ad-angles','funnel-mat
 for(const [c,n] of Object.entries(db.categories))$('#cat').add(new Option(c+' ('+n+')',c));
 for(const l of ['Beginner','Intermediate','Advanced','Expert'])$('#level').add(new Option(l));
 const norm=s=>s.toLowerCase().replaceAll(/[^a-z0-9]+/g,' ').trim();
-const hay=new Map(db.skills.map(s=>[s.id,norm([s.name,s.id,s.description,s.category,s.subcategory,...s.dependencies,...s.capabilities,s.whenToUse].join(' '))]));
+const hay=new Map(all.map(s=>[s.id,norm([s.key,s.author,s.name,s.id,s.description,s.category,s.subcategory,...(s.dependencies||[]),...(s.capabilities||[]),s.whenToUse].join(' '))]));
 let limit=12;
 function search(){
  const words=norm($('#query').value).split(' '),mode=$('#mode').value;
- const hit=db.skills.filter(s=>(!$('#cat').value||s.category===$('#cat').value)&&(!$('#level').value||s.difficulty===$('#level').value)&&(!mode||(mode==='Copy into chat'?s.manualChat:mode===s.mode))&&words.every(w=>hay.get(s.id).includes(w)));
- const q=words.join(' '),score=s=>Number(s.manualChat)+2*Number(norm(s.name).includes(q))+4*Number(norm(s.id)===q);
+ const hit=all.filter(s=>(!$('#cat').value||s.category===$('#cat').value)&&(!$('#level').value||s.difficulty===$('#level').value)&&(!mode||(mode==='Bundled'?!s.sourceUrl:mode==='Copy into chat'?s.manualChat:mode===s.mode))&&words.every(w=>hay.get(s.id).includes(w)));
+ const q=words.join(' '),score=s=>Number(!!s.manualChat)+Number(!s.sourceUrl)+2*Number(norm(s.name).includes(q))+4*Number(norm(s.id)===q);
  hit.sort((a,b)=>score(b)-score(a)||a.name.localeCompare(b.name));
- $('#count').textContent='Showing '+Math.min(limit,hit.length)+' of '+hit.length+' skills';
+ $('#count').textContent='Showing '+Math.min(limit,hit.length)+' of '+hit.length+' entries';
  $('#results').innerHTML=hit.slice(0,limit).map(s=>'<a class="ixrow" href="#skill-'+s.id+'"><b>'+esc(s.name)+'</b><span>'+esc(s.description)+'</span><span>'+esc(s.category)+' · '+s.difficulty+' <br>'+esc(s.manualChat?'Copy into chat':s.mode)+'</span><strong aria-hidden="true">↗</strong></a>').join('')||'<p>Try fewer words or clear the filters.</p>';
  $('#more').hidden=limit>=hit.length;
 }
@@ -76,7 +77,13 @@ function route(){
  const h=location.hash.slice(1);
  const s=h.startsWith('skill-')&&skills.get(h.slice(6)),p=h.startsWith('pack-')&&packs.get(h.slice(5));
  if(!s&&!p){modal.close();origin=location.hash;return}
- const html=s?'<small>'+esc(s.category+' / '+s.subcategory)+'</small><h2 id="ixname">'+esc(s.name)+'</h2><p>'+esc(s.description)+'</p>'+
+ const html=s?.sourceUrl?
+ '<small>'+esc(s.category)+' / Source only</small><h2 id="ixname">'+esc(s.name)+'</h2>'+
+ field('Original project',s.key)+field('Availability',s.reason+'. '+s.note)+
+ '<p>This entry is listed for discovery. Index does not bundle or validate this version.</p>'+
+ (s.available?'<a class="btn primary" href="'+esc(s.sourceUrl)+'">View original '+(s.sourceUrl.includes('/blob/')?'file':'repository')+' ↗</a>':'')+
+ (s.direct?'<small>Use the original instructions</small><p>Open the original file and check its license and requirements. If the method works with text alone, copy the instructions into a new chat and add your own brief. For a native install, follow the author’s setup guide.</p>':'')+
+ '<small>Related Index skills</small><div class="ixlinks">'+db.skills.filter(x=>x.category===s.category).sort((a,b)=>Number(b.subcategory===s.subcategory)-Number(a.subcategory===s.subcategory)).slice(0,3).map(x=>link(x.id)).join('')+'</div>':s?'<small>'+esc(s.category+' / '+s.subcategory)+'</small><h2 id="ixname">'+esc(s.name)+'</h2><p>'+esc(s.description)+'</p>'+
  field('Level and checks',s.difficulty+' · '+s.validation+' · '+s.mode)+field('Bring',s.inputs.join(' · '))+field('Aim for',s.outputs.join(' · '))+
  field('Setup and cost',s.cost+'. '+(s.dependencies.length?'Check what your task needs. Tools or accounts mentioned include '+s.dependencies.join(', ')+'. Some may require payment or a private key.':'No additional tools identified. Your AI plan may have limits.'))+
  (s.manualChat?'<small>Paste into a fresh chat</small>'+chat(s,'chatcopy'):field('Example after installation',s.prompts[0]))+

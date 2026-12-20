@@ -11,7 +11,7 @@
     "recommendations for LinkedIn with example text"
   ],
   "prompts": [
-    "Use LinkedIn authority builder for a local workshop launching online bookings. I can share a LinkedIn audience, goal and sample copy. Ask for missing facts. Draft only.",
+    "Use LinkedIn authority builder for a B2B SaaS team launching stalled-deal alerts for sales managers. I can share a LinkedIn audience, goal and sample copy. Ask for missing facts. Draft only.",
     "Apply LinkedIn authority builder to my brief and prepare recommendations for LinkedIn with example text. Show your evidence and flag uncertainties. Ask before using external services."
   ],
   "dependencies": [],

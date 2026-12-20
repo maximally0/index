@@ -11,7 +11,7 @@
     "a media recommendation with checks before spending"
   ],
   "prompts": [
-    "Use Paid advertising for a local workshop launching online bookings. I can share a campaign brief, spend limit and conversion goal. Ask for missing facts. Draft only.",
+    "Use Paid advertising for a B2B SaaS team launching stalled-deal alerts for sales managers. I can share a campaign brief, spend limit and conversion goal. Ask for missing facts. Draft only.",
     "Apply Paid advertising to my brief and prepare a media recommendation with checks before spending. Show your evidence and flag uncertainties. Ask before using external services."
   ],
   "dependencies": [

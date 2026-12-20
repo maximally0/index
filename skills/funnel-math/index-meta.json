@@ -11,7 +11,7 @@
     "step rates, lost volume and a prioritised investigation"
   ],
   "prompts": [
-    "Of the same 1000 visitors last month, 100 started booking and 40 paid. All had time to finish. What should I inspect?",
+    "Of 1,000 visitors last month, 100 requested demos and 40 attended. All had time to attend. Where should I investigate?",
     "Use my own example instead. Ask for ordered counts from the same cohort and time window and help me produce step rates, lost volume and a prioritised investigation."
   ],
   "dependencies": [],

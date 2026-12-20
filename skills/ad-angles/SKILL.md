@@ -19,4 +19,4 @@ Return three creative briefs and a controlled comparison. Separate supplied fact
 
 ## Try it
 
-Develop three feed ads for a $40 bread class. Everyone takes home a loaf and gets hands-on feedback.
+Develop three LinkedIn ads for our sales software. It flags HubSpot deals with no activity in 14 days and sends the owner a Slack reminder.

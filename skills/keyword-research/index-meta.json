@@ -11,7 +11,7 @@
     "a keyword shortlist with search intent"
   ],
   "prompts": [
-    "Use Keyword research for a local workshop launching online bookings. I can share seed keywords, locale and target customers. Ask for missing facts. Draft only.",
+    "Use Keyword research for a B2B SaaS team launching stalled-deal alerts for sales managers. I can share seed keywords, locale and target customers. Ask for missing facts. Draft only.",
     "Apply Keyword research to my brief and prepare a keyword shortlist with search intent. Show your evidence and flag uncertainties. Ask before using external services."
   ],
   "dependencies": [],

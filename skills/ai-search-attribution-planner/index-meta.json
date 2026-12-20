@@ -11,7 +11,7 @@
     "a breakdown with limitations and next checks"
   ],
   "prompts": [
-    "Use AI search attribution planner for a local workshop launching online bookings. I can share a metric definition and dated sample data. Ask for missing facts. Draft only.",
+    "Use AI search attribution planner for a B2B SaaS team launching stalled-deal alerts for sales managers. I can share a metric definition and dated sample data. Ask for missing facts. Draft only.",
     "Apply AI search attribution planner to my brief and prepare a breakdown with limitations and next checks. Show your evidence and flag uncertainties. Ask before using external services."
   ],
   "dependencies": [],

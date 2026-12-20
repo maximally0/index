@@ -11,7 +11,7 @@
     "a customer journey and messages to review"
   ],
   "prompts": [
-    "Use Email marketing · kostja94 for a local workshop launching online bookings. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
+    "Use Email marketing · kostja94 for a B2B SaaS team launching stalled-deal alerts for sales managers. I can share a customer stage, trigger and desired action. Ask for missing facts. Draft only.",
     "Apply Email marketing · kostja94 to my brief and prepare a customer journey and messages to review. Show your evidence and flag uncertainties. Ask before using external services."
   ],
   "dependencies": [

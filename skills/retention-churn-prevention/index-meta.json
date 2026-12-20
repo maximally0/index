@@ -11,7 +11,7 @@
     "a churn assessment and intervention plan"
   ],
   "prompts": [
-    "Use Retention churn prevention for a local workshop launching online bookings. I can share retention cohorts and cancellation feedback. Ask for missing facts. Draft only.",
+    "Use Retention churn prevention for a B2B SaaS team launching stalled-deal alerts for sales managers. I can share retention cohorts and cancellation feedback. Ask for missing facts. Draft only.",
     "Apply Retention churn prevention to my brief and prepare a churn assessment and intervention plan. Show your evidence and flag uncertainties. Ask before using external services."
   ],
   "dependencies": [],

@@ -2,7 +2,7 @@
 
 # index v1 by paramam.
 
-[**Try your first skill →**](https://paramam.works/index/#start)　 [Browse @COUNT@ skills](docs/catalogue.md)　 [18 packs](docs/packs.md)　 [Install](docs/install.md)　 [Learn](docs/learn.md)　 [For agents](docs/agents.md)
+[**Try your first skill →**](https://paramam.works/index/#start)　 [Browse @COUNT@ entries](docs/catalogue.md)　 [18 packs](docs/packs.md)　 [Install](docs/install.md)　 [Learn](docs/learn.md)　 [For agents](docs/agents.md)
 
 You have three customer comments and a blank homepage. What should the first line say?
 
@@ -12,7 +12,7 @@ An **agent** is an AI assistant that can work through steps and use tools you al
 
 ## Your first result in five minutes
 
-1. [Open the bread class example](https://paramam.works/index/#start). Choose **Copy skill + example**.
+1. [Open the B2B SaaS example](https://paramam.works/index/#start). Choose **Copy skill + example**.
 2. Paste into a new ChatGPT or Claude conversation and send.
 3. Check for three headlines and one recommended first screen. Try again with your own offer and one fact a buyer cares about.
 
@@ -20,7 +20,7 @@ An **agent** is an AI assistant that can work through steps and use tools you al
 <summary>Stay on GitHub and copy the exercise here</summary>
 
 ```text
-Help me write the top of my homepage. I run a Saturday bread class for first-time bakers. They learn how to tell whether dough is rising and take home a loaf. Seats can be reserved online.
+Help me write the top of my homepage. We sell software to B2B sales managers. It checks HubSpot every morning and sends a Slack alert for deals with no activity in 14 days. Write our homepage headline and invite visitors to book a demo.
 
 Identify the buyer, job and strongest verified detail. Write three headlines under ten words each. Try a literal version, one that leads with the problem and one that leads with the result. Choose the clearest. Add one supporting line and a button. Flag unsupported claims. Don’t invent a price or a guarantee.
 ```
@@ -29,15 +29,17 @@ Identify the buyer, job and strongest verified detail. Write three headlines und
 
 </details>
 
-> **Learn to bake your first loaf this Saturday**  
-> See how to tell when your dough is rising, then take your loaf home.  
-> **Reserve a seat**
+> **See which deals went quiet**  
+> Every morning, get a Slack alert for HubSpot deals with no activity in 14 days.  
+> **Book a demo**
 
 That’s an example of a useful result. Check what your assistant actually wrote before using it. Copying only affects that conversation. Installing saves the instructions and supporting files for a compatible agent.
 
 [See the walkthrough and troubleshooting guide](docs/install.md)
 
 ## Pick a job
+
+All 945 original listings are searchable alongside 22 Paramam originals. **432 skills are bundled** with Index. **535 source-only entries** include specialised tools, overlapping versions and projects with unresolved setup or licensing. Choose **Bundled** or **Source only** under Setup.
 
 | I want to… | Start with | Then try |
 | --- | --- | --- |
@@ -84,7 +86,7 @@ npx skills add maximally0/index --skill first-headline
 npx skills add maximally0/index --skill buyer-words first-headline field-post
 ```
 
-Open the same project in your assistant. Ask “Use first-headline for my Saturday bread class.” The file called `SKILL.md` is the method. Install its whole folder so the examples and resources come along.
+Open the same project in your assistant. Ask “Use first-headline for my HubSpot sales tool.” The file called `SKILL.md` is the method. Install its whole folder so the examples and resources come along.
 
 For batch installs, reproducible copies and discovery, read [the agent guide](docs/agents.md) or open [index.json](index.json).
 
@@ -98,6 +100,6 @@ Every published folder passed [automated checks](docs/quality.md). **Execution t
 
 Know how to judge app screenshots, reduce failed renewals or run a specialist campaign? [Contribute your workflow](CONTRIBUTING.md) or [tell us what’s missing](https://github.com/maximally0/index/issues/new/choose). Include a real decision and a test another person can repeat.
 
-[Credits](CREDITS.md) · [Release notes](launch/v1.0.0.md) · [Report a problem](https://github.com/maximally0/index/issues/new/choose)
+[Credits](CREDITS.md) · [Release notes](launch/v1.1.0.md) · [Report a problem](https://github.com/maximally0/index/issues/new/choose)
 
 Paramam’s original work is [MIT licensed](LICENSE). Imported folders retain their licenses, attribution and source revisions. Names and marks remain with their owners.

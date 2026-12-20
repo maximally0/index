@@ -19,4 +19,4 @@ Return a subject line, welcome note and fallback. Separate supplied facts from a
 
 ## Try it
 
-Students booked a Saturday bread class. Ask them to bring a bowl or borrow one at the studio. Write the welcome note.
+A sales manager connected HubSpot but has not chosen a Slack channel. Write a welcome email that helps them send a test alert.

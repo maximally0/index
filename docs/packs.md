@@ -12,7 +12,7 @@ Bring three anonymous comments and an offer. Start with [Find your buyer’s wor
 
 Use the repeated complaint in the headline. Turn the fix into a post and ask a customer what they think you sell.
 
-> I run a Saturday bread class. Three different beginners said “I waste flour every weekend”, “My dough never rises” and “Another bag of flour wasted.” What should I say on the class page?
+> Three sales leaders told us “I chase reps for updates”, “I never know which deals went quiet” and “I spend Fridays chasing updates”. Our software flags stalled deals in HubSpot. What should our homepage lead with?
 
 ```sh
 npx skills add maximally0/index --skill buyer-words first-headline field-post
@@ -28,7 +28,7 @@ Bring an offer, competing options, margins and team hours. Start with [Map the a
 
 Compare alternatives and pick a promise. Use margin to cap the channel test and decide what to pause.
 
-> Compare our $40 hands-on bread class with a free video and a $15 recipe book for beginners who failed twice.
+> Compare our $99 monthly deal alerts with a weekly spreadsheet and HubSpot saved views for a ten-person sales team.
 
 ```sh
 npx skills add maximally0/index --skill market-gap position-line unit-economics channel-bet
@@ -60,7 +60,7 @@ Bring a customer story and an example of your writing. Start with [Choose a posi
 
 Explain why one buyer switched. Write the story and plan a week of follow-ups around the questions it raises.
 
-> People who failed with recipe videos can bring their dough to our class and get hands-on help. Explain why they would pay.
+> Sales managers can already filter their CRM. Our product sends them a daily Slack list of stalled deals with owners. Why would they pay for this?
 
 ```sh
 npx skills add maximally0/index --skill position-line field-post idea-map
@@ -92,7 +92,7 @@ Bring a buyer question and qualification criteria. Start with [Find your buyer�
 
 Pick a source of demand, remove one signup obstacle and decide which inquiries need more evidence.
 
-> I run a Saturday bread class. Three different beginners said “I waste flour every weekend”, “My dough never rises” and “Another bag of flour wasted.” What should I say on the class page?
+> Three sales leaders told us “I chase reps for updates”, “I never know which deals went quiet” and “I spend Fridays chasing updates”. Our software flags stalled deals in HubSpot. What should our homepage lead with?
 
 ```sh
 npx skills add maximally0/index --skill buyer-words channel-bet page-friction lead-fit
@@ -108,7 +108,7 @@ Bring a search question, evidence and page text. Start with [Map the alternative
 
 Find the gap in competing answers. Draft a direct response, check its sources and improve the reader’s next step.
 
-> Compare our $40 hands-on bread class with a free video and a $15 recipe book for beginners who failed twice.
+> Compare our $99 monthly deal alerts with a weekly spreadsheet and HubSpot saved views for a ten-person sales team.
 
 ```sh
 npx skills add maximally0/index --skill market-gap answer-brief page-friction
@@ -124,7 +124,7 @@ Bring costs, conversion history and campaign goal. Start with [Calculate an acqu
 
 Set your click ceiling, compare three messages and check if traffic can support the experiment.
 
-> Each seat is $40, materials cost $10, fees $2 and we need $8 profit. No refunds. Compare click conversion of 1%, 2% and 3%.
+> Our annual plan costs $1,200. Delivery and support cost $300 per account and processing costs $36. We need $400 contribution in year one. No refunds. Model click-to-paid rates of 1%, 2% and 3%.
 
 ```sh
 npx skills add maximally0/index --skill unit-economics ad-angles test-card
@@ -140,7 +140,7 @@ Bring reader questions and three approved writing samples. Start with [Find your
 
 Choose a repeated question, plan five distinct angles and edit the first piece against your voice rules.
 
-> I run a Saturday bread class. Three different beginners said “I waste flour every weekend”, “My dough never rises” and “Another bag of flour wasted.” What should I say on the class page?
+> Three sales leaders told us “I chase reps for updates”, “I never know which deals went quiet” and “I spend Fridays chasing updates”. Our software flags stalled deals in HubSpot. What should our homepage lead with?
 
 ```sh
 npx skills add maximally0/index --skill buyer-words idea-map voice-check
@@ -156,7 +156,7 @@ Bring a firsthand example and one channel. Start with [Plan a week of content](.
 
 Publish only after review. Compare post views, profile visits and signups from one tracked group.
 
-> Students ask why bread dough stays flat. I teach a Saturday class and have photos of two loaves made at different temperatures. Plan my week.
+> Sales managers ask which deals to review on Monday. We have a sample pipeline and a screenshot of our Slack alert. Plan five LinkedIn posts around that question.
 
 ```sh
 npx skills add maximally0/index --skill idea-map field-post funnel-math
@@ -172,7 +172,7 @@ Bring redacted notes and competing offers. Start with [Find your buyer’s words
 
 Group exact quotes, include the option of doing nothing and draft a claim for the next interview.
 
-> I run a Saturday bread class. Three different beginners said “I waste flour every weekend”, “My dough never rises” and “Another bag of flour wasted.” What should I say on the class page?
+> Three sales leaders told us “I chase reps for updates”, “I never know which deals went quiet” and “I spend Fridays chasing updates”. Our software flags stalled deals in HubSpot. What should our homepage lead with?
 
 ```sh
 npx skills add maximally0/index --skill buyer-words market-gap position-line
@@ -188,7 +188,7 @@ Bring alternatives and approved brand writing. Start with [Map the alternatives]
 
 Identify a trade-off, test the position against a competitor and rewrite the opening screen in the agreed voice.
 
-> Compare our $40 hands-on bread class with a free video and a $15 recipe book for beginners who failed twice.
+> Compare our $99 monthly deal alerts with a weekly spreadsheet and HubSpot saved views for a ten-person sales team.
 
 ```sh
 npx skills add maximally0/index --skill market-gap position-line voice-check first-headline
@@ -204,7 +204,7 @@ Bring stage counts and assignment rules. Start with [Find a funnel leak](../skil
 
 Measure the largest loss, review fit and replay an unassigned account through the new process.
 
-> Of the same 1000 visitors last month, 100 started booking and 40 paid. All had time to finish. What should I inspect?
+> Of 1,000 visitors last month, 100 requested demos and 40 attended. All had time to attend. Where should I investigate?
 
 ```sh
 npx skills add maximally0/index --skill funnel-math lead-fit handoff-map
@@ -220,7 +220,7 @@ Bring product details, order costs and return reasons. Start with [Improve a pro
 
 Clarify variants and delivery, check acquisition costs and help the buyer get started after checkout.
 
-> We sell 500g and 1kg flour bags. Delivery takes two days. Shoppers ask how many loaves each makes. We use 250g per loaf.
+> We sell software licences in packs of 10 and 50. Each seat covers one employee, and contractors need seats too. Rewrite the product page for an IT buyer choosing a pack.
 
 ```sh
 npx skills add maximally0/index --skill store-shelf unit-economics page-friction welcome-note
@@ -236,7 +236,7 @@ Bring one cohort, revenue and traffic data. Start with [Find a funnel leak](../s
 
 Estimate the value of a better conversion rate and check if a test can resolve it this month.
 
-> Of the same 1000 visitors last month, 100 started booking and 40 paid. All had time to finish. What should I inspect?
+> Of 1,000 visitors last month, 100 requested demos and 40 attended. All had time to attend. Where should I investigate?
 
 ```sh
 npx skills add maximally0/index --skill funnel-math unit-economics test-card
@@ -252,7 +252,7 @@ Bring current page and a baseline conversion rate. Start with [Audit a landing p
 
 Find the first unclear promise, rewrite just that element and define the outcome before collecting data.
 
-> My page says “Unlock potential. Enrol.” The course costs $40 and runs Saturday. Visitors must book a seat. Audit it.
+> Our homepage says “Unlock revenue intelligence. Get started.” We send sales managers a daily Slack alert for stalled HubSpot deals. The button opens a demo calendar. What might stop a visitor from clicking?
 
 ```sh
 npx skills add maximally0/index --skill page-friction first-headline test-card
@@ -268,7 +268,7 @@ Bring launch date, available owners and a working offer. Start with [Choose a po
 
 Agree on a promise, simulate a broken form, then draft the public announcement and the first email.
 
-> People who failed with recipe videos can bring their dough to our class and get hands-on help. Explain why they would pay.
+> Sales managers can already filter their CRM. Our product sends them a daily Slack list of stalled deals with owners. Why would they pay for this?
 
 ```sh
 npx skills add maximally0/index --skill position-line launch-room field-post welcome-note
@@ -284,7 +284,7 @@ Bring activation data and a normal return interval. Start with [Write a welcome 
 
 Write the first step, find where customers stall and design a holdout for a helpful reminder.
 
-> Students booked a Saturday bread class. Ask them to bring a bowl or borrow one at the studio. Write the welcome note.
+> A sales manager connected HubSpot but has not chosen a Slack channel. Write a welcome email that helps them send a test alert.
 
 ```sh
 npx skills add maximally0/index --skill welcome-note funnel-math return-loop

@@ -19,4 +19,4 @@ Return an answer paragraph, outline and citation plan. Separate supplied facts f
 
 ## Try it
 
-People ask how to tell if dough has risen. Our class teaches a marked bowl test. Brief a page without inventing times.
+Sales managers ask how to spot stalled deals in HubSpot. We flag deals after 14 days without activity. Draft a search brief without inventing conversion benchmarks.
