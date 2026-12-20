@@ -1,0 +1,22 @@
+{
+  "name": "Customer demo storyboard",
+  "category": "Social",
+  "subcategory": "Communities and creators",
+  "description": "Plan a short first-person demonstration.",
+  "inputs": [
+    "an approved customer scenario and verified feature"
+  ],
+  "outputs": [
+    "a timed shot list, dialogue and disclosure"
+  ],
+  "prompts": [
+    "Storyboard a 20-second example of finding stale deals. We have no customer endorsements.",
+    "Prepare a timed shot list, dialogue and disclosure using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "gitroomhq/agent-media/make-ugc"
+}

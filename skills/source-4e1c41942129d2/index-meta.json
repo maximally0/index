@@ -1,0 +1,22 @@
+{
+  "name": "TikTok query map",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "description": "Group queries by troubleshooting, comparison and purchase intent.",
+  "inputs": [
+    "a product problem and sample search suggestions"
+  ],
+  "outputs": [
+    "a search phrase map and five video briefs"
+  ],
+  "prompts": [
+    "Plan short answers for people asking how to organise a sales pipeline.",
+    "Prepare a search phrase map and five video briefs using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "gooseworks-ai/goose-skills/tiktok-search"
+}

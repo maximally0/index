@@ -1,0 +1,22 @@
+{
+  "name": "Product growth loop",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "description": "Map value creation, exposure to another user, qualified signup and repeat action.",
+  "inputs": [
+    "an activation event, recipient and repeat use interval"
+  ],
+  "outputs": [
+    "a loop diagram in text and instrumentation plan"
+  ],
+  "prompts": [
+    "Can a shared deal digest bring a second team into a trial?",
+    "Prepare a loop diagram in text and instrumentation plan using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "menkesu/awesome-pm-skills/growth-embedded"
+}

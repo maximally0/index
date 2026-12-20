@@ -1,0 +1,22 @@
+{
+  "name": "Creator review flow",
+  "category": "Social",
+  "subcategory": "Communities and creators",
+  "description": "Map concept approval, claim verification, edit review and publication permission.",
+  "inputs": [
+    "creator brief, usage permission and product proof"
+  ],
+  "outputs": [
+    "a production checklist and handoff form"
+  ],
+  "prompts": [
+    "Plan a creator demo for a new AI sales assistant with screen recording restrictions.",
+    "Prepare a production checklist and handoff form using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "postplusai/postplus-skills/ugc-flow"
+}

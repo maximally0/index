@@ -1,0 +1,22 @@
+{
+  "name": "Spoken newsletter edit",
+  "category": "Writing",
+  "subcategory": "Newsletters",
+  "description": "Extract the one decision the speaker wants to change.",
+  "inputs": [
+    "a voice note and the reader’s current question"
+  ],
+  "outputs": [
+    "a subject, lead and one action for readers"
+  ],
+  "prompts": [
+    "Turn a rambling debrief about forecast misses into an operator newsletter.",
+    "Prepare a subject, lead and one action for readers using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "retieedra-profound/skills-marketing-library/wispr-flow-newsletter-copy"
+}

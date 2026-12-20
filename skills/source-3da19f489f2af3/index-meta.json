@@ -1,0 +1,22 @@
+{
+  "name": "Campaign session close",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "description": "Separate completed work from drafts.",
+  "inputs": [
+    "work notes, approvals and open issues"
+  ],
+  "outputs": [
+    "a concise handover with owners and approval status"
+  ],
+  "prompts": [
+    "Summarise today’s launch planning session for the next operator.",
+    "Prepare a concise handover with owners and approval status using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "retieedra-profound/skills-marketing-library/wispr-flow-session-end"
+}

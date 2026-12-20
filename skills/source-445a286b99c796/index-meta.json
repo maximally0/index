@@ -1,0 +1,22 @@
+{
+  "name": "Launch positioning brief",
+  "category": "Brand",
+  "subcategory": "Positioning",
+  "description": "Identify who experiences the problem most often.",
+  "inputs": [
+    "launch feature, early user notes and current workaround"
+  ],
+  "outputs": [
+    "a launch story and audience-specific opening lines"
+  ],
+  "prompts": [
+    "Launch a new pipeline digest to existing users and prospects.",
+    "Prepare a launch story and audience-specific opening lines using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "gooseworks-ai/goose-skills/launch-positioning-builder"
+}

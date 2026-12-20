@@ -1,0 +1,22 @@
+{
+  "name": "Spoken draft organiser",
+  "category": "Writing",
+  "subcategory": "Copy",
+  "description": "Classify each sentence as fact, interpretation, request or aside.",
+  "inputs": [
+    "a rough transcript, intended reader and deadline"
+  ],
+  "outputs": [
+    "a ready-to-review memo and open questions"
+  ],
+  "prompts": [
+    "Turn a founder voice note about delaying our beta into a customer update.",
+    "Prepare a ready-to-review memo and open questions using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "retieedra-profound/skills-marketing-library/wispr-flow-writing"
+}

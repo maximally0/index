@@ -4,7 +4,37 @@
 
 [**Try your first skill →**](https://paramam.works/index/#start)　 [Browse @COUNT@ entries](docs/catalogue.md)　 [18 packs](docs/packs.md)　 [Install](docs/install.md)　 [Learn](docs/learn.md)　 [For agents](docs/agents.md)
 
-You have three customer comments and a blank homepage. What should the first line say?
+**What would you like to get done today?** Pick a job and try the example with your own numbers. No setup needed for chat.
+
+| Start here | What you’ll get |
+| --- | --- |
+| [Audit SEO, AEO and GEO](https://paramam.works/index/#job-1) | Prioritised fixes for search rankings, AI answers and qualified demos |
+| [Build a list of 25 likely buyers](https://paramam.works/index/#job-4) | A ranked shortlist with evidence and reasons to reach out |
+| [Explain lost deals](https://paramam.works/index/#job-6) | A breakdown of objections across your last sales calls |
+| [Fix demo drop-off](https://paramam.works/index/#job-8) | Conversion math and a practical test |
+| [Turn a sales call into content](https://paramam.works/index/#job-11) | A post, newsletter and sales reply |
+| [Stop wasting ad spend](https://paramam.works/index/#job-13) | Acquisition costs, contribution and a budget decision |
+
+[**All 15 prompts and follow-ups →**](docs/prompts.md)
+
+## Three ways to start
+
+**01　I only use ChatGPT or Claude**  
+[Pick a workflow](https://paramam.works/index/#start), edit the brief and select **Copy full prompt**. Paste it into a fresh chat. Give the assistant the evidence it requests and check its work.
+
+**02　I use a coding assistant**  
+[Choose your assistant and pack](https://paramam.works/index/#install). Open **Let my agent install it** and paste the instructions into the assistant that has your project open. Review the destination and approve the install.
+
+**03　I want the guided installer**  
+Open the terminal in your project with Node.js 20 or newer installed. On Windows, use `npx.cmd` in place of `npx`.
+
+```sh
+npx https://codeload.github.com/maximally0/index/tar.gz/v1.2.0
+```
+
+Choose **Codex**, **Claude Code**, **Cursor** or **GitHub Copilot**. Pick a pack or enter a skill ID. Review the files and confirm once. Reopen the assistant in the same project. The installer prints a first prompt for your selection.
+
+![Choose a B2B job and edit the sample brief](art/walkthrough.png)
 
 **Index gives your AI a method.** A skill is a set of instructions for a particular job. One can pull the exact words out of those comments, separate repeated complaints from one-offs and flag claims you can’t prove. Another turns the evidence into three headlines and helps you choose one.
 
@@ -12,7 +42,7 @@ An **agent** is an AI assistant that can work through steps and use tools you al
 
 ## Your first result in five minutes
 
-1. [Open the B2B SaaS example](https://paramam.works/index/#start). Choose **Copy skill + example**.
+1. [Open the B2B SaaS example](https://paramam.works/index/#job-7). Choose **Copy full prompt**.
 2. Paste into a new ChatGPT or Claude conversation and send.
 3. Check for three headlines and one recommended first screen. Try again with your own offer and one fact a buyer cares about.
 
@@ -39,19 +69,7 @@ That’s an example of a useful result. Check what your assistant actually wrote
 
 ## Pick a job
 
-All 945 original listings are searchable alongside 22 Paramam originals. **432 skills are bundled** with Index. **535 source-only entries** include specialised tools, overlapping versions and projects with unresolved setup or licensing. Choose **Bundled** or **Source only** under Setup.
-
-| I want to… | Start with | Then try |
-| --- | --- | --- |
-| Understand why people buy | [Find your buyer’s words](skills/buyer-words/SKILL.md) | [Marketing Research](docs/packs.md#marketing-research-pack) |
-| Turn a rough idea into a campaign | [Plan a week](skills/idea-map/SKILL.md) | [Founder-Led Growth](docs/packs.md#founder-led-growth-pack) |
-| Get found in search | [Write an answer-first brief](skills/answer-brief/SKILL.md) | [SEO and AEO](docs/packs.md#seo-and-aeo-pack) |
-| Decide if ads are worth it | [Acquisition ceiling](skills/unit-economics/SKILL.md) | [Performance Marketing](docs/packs.md#performance-marketing-pack) |
-| Get more signups | [Audit my page](skills/page-friction/SKILL.md) | [Conversion Optimization](docs/packs.md#conversion-optimization-pack) |
-| Route leads without duplicates | [Design a handoff](skills/handoff-map/SKILL.md) | [GTM Engineer](docs/packs.md#gtm-engineer-pack) |
-
-**Browse by category**  
-@CATEGORIES@
+**967 installation choices** include 432 previously bundled skills, 494 fetched directly from pinned GitHub versions and 41 original Paramam alternatives where the original was unavailable. The catalogue labels alternatives and flags external requirements. [See exactly what was checked](docs/quality.md).
 
 [Search the live catalogue](https://paramam.works/index/#catalogue) by task, tool, level or setup. Similar names can represent different approaches. Compare methods and the inputs each needs.
 
@@ -68,7 +86,7 @@ All 945 original listings are searchable alongside 22 Paramam originals. **432 s
 
 Want a direction? [Four practical challenges](docs/learn.md) take you from interviewing a customer to testing an agent workflow.
 
-## Install in your project
+## Alternative install for bundled skills
 
 [Claude Code](docs/install.md#claude-code) · [Codex](docs/install.md#codex) · [Cursor](docs/install.md#cursor) · [GitHub Copilot](docs/install.md#github-copilot) · [No terminal](docs/install.md#1-start-with-a-chat)
 
@@ -94,7 +112,7 @@ For batch installs, reproducible copies and discovery, read [the agent guide](do
 
 Index is free. Your assistant, specialist software or data provider may charge separately. **Instructions** means no additional requirement was detected. **Check tools** means the method mentions an integration, data source or account. **Scripts** includes executable files. Read the source before running anything and keep credentials out of chat.
 
-Every published folder passed [automated checks](docs/quality.md). **Execution tested** means a human-readable test result was also reviewed for that exact folder version. A check cannot promise accuracy or safety. Verify claims, review drafts and approve sending or spending separately.
+Every bundled folder passed [automated checks](docs/quality.md). **Execution tested** means a human-readable test result was also reviewed for that exact folder version. A check cannot promise accuracy or safety. Verify claims, review drafts and approve sending or spending separately.
 
 ## Share a method that works
 

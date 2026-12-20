@@ -1,0 +1,22 @@
+{
+  "name": "SEO page matrix",
+  "category": "Search",
+  "subcategory": "Organic traffic",
+  "description": "Group queries by the job a searcher needs done.",
+  "inputs": [
+    "product integrations, supported features and search queries"
+  ],
+  "outputs": [
+    "a URL matrix with unique proof per page, internal links and one worked page outline"
+  ],
+  "prompts": [
+    "We integrate with Slack and Teams. Only Slack supports custom thresholds. Plan pages without duplicating copy.",
+    "Prepare a URL matrix with unique proof per page, internal links and one worked page outline using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "heyvhuang/ship-faster/tool-programmatic-seo"
+}

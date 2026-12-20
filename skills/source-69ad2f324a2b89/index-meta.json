@@ -1,0 +1,22 @@
+{
+  "name": "Game retention analysis",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "description": "Separate acquisition quality from first-session completion.",
+  "inputs": [
+    "anonymous session cohorts, first-session steps and return events"
+  ],
+  "outputs": [
+    "a retention diagnosis and ethical experiment brief"
+  ],
+  "prompts": [
+    "Compare return rates after two tutorial variants for a Roblox experience.",
+    "Prepare a retention diagnosis and ethical experiment brief using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "tabooharmony/roblox-brain/roblox-growth-design"
+}

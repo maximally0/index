@@ -99,17 +99,36 @@ def build():
  assert {x['key'] for x in external}=={k for k,v in ledger.items() if v[0]!='Included'}
  assert len({x['id'] for x in external})==len(external)==len({x['key'] for x in external})
  for x in external:
-  assert x['id'] not in data and re.fullmatch('source-[0-9a-f]{14}',x['id'])
+  assert (x['id'] not in data or data[x['id']]['alternativeFor']==x['key']) and re.fullmatch('source-[0-9a-f]{14}',x['id'])
   assert x['sourceUrl'].startswith('https://github.com/'+x['key'].rsplit('/',1)[0]) and x['category'] in cats
   assert x['reason']==ledger[x['key']][0] and 'install' not in x
+ files=json.loads(read('catalog/files.json'))
+ external=[x for x in external if x['id'] in files]
+ assert set(files)=={x['id'] for x in external}
+ assert {x['key'] for x in external}|{x['alternativeFor'] for x in data.values() if 'alternativeFor' in x}=={k for k,v in ledger.items() if v[0]!='Included'}
+ for x in external:
+  manifest=files[x['id']]
+  assert any(f=='SKILL.md' for f,h,n in manifest)
+  assert all(re.fullmatch('[0-9a-f]{40}',h) and n>=0 and not any(p.startswith('.') for p in f.split('/')) for f,h,n in manifest)
+  x.update(mode='From GitHub',difficulty='Advanced',validation='Source files verified',install='npx https://codeload.github.com/maximally0/index/tar.gz/v1.2.0 '+x['id'],fileCount=len(manifest),scripts=[p for p,h,n in manifest if p.endswith(('.sh','.js','.mjs','.py','.ts','.cjs'))],prompts=['Use '+x['name']+' for my B2B SaaS team. Check prerequisites and ask for missing inputs before preparing a draft. Do not run scripts or access services without approval.'])
+  x['description']=x['key'].rsplit('/',1)[0]+' · '+str(len(manifest))+' files · '+x['reason']
+  for k in ['note','direct','available']:x.pop(k,None)
+ jobs=[]
+ book='# B2B marketing prompts\n\nReplace the sample context with your own details. Use anonymised information. [Open the interactive version](https://paramam.works/index/#start).\n\n'
+ for row in read('catalog/jobs.txt').splitlines():
+  group,title,pack,brief,prompt,out,follow=row.split('|')
+  assert pack in {p['id'] for p in packs}
+  jobs.append(dict(group=group,title=title,pack=pack,brief=brief,prompt=prompt,out=out,follow=follow))
+  book+=f'## {title}\n\n{group} · [Open workflow](https://paramam.works/index/#job-{len(jobs)}) · [Install pack](https://paramam.works/index/#pack-{pack})\n\n```text\n{brief}\n\n{prompt}\n```\n\n**Expected result**  \n{out}\n\n**Follow up**\n\n```text\n{follow}\n```\n\n'
+ save('docs/prompts.md',book)
  counts=Counter(s['category'] for s in [*data.values(),*external])
  stages=json.loads(read('catalog/learn.json'))
  assert all(s['pack'] in [p['id'] for p in packs] for s in stages)
- registry=dict(version='1.1.0',repository='https://github.com/maximally0/index',count=len(data)+len(external),bundledCount=len(data),external=external,categories=dict(sorted(counts.items())),packs=packs,learning=stages,skills=list(data.values()))
+ registry=dict(version='1.2.0',jobs=jobs,setup='npx https://codeload.github.com/maximally0/index/tar.gz/v1.2.0',repository='https://github.com/maximally0/index',count=len(data)+len(external),bundledCount=len(data),external=external,categories=dict(sorted(counts.items())),packs=packs,learning=stages,skills=list(data.values()))
  save('index.json',encode(registry))
- def link(i):return '['+data[i]['name'].replace('|','/')+'](../skills/'+i+'/SKILL.md)'
+ def link(i):return '['+data[i]['name'].replace('|','/')+(' (Paramam alternative)' if 'alternativeFor' in data[i] else '')+'](../skills/'+i+'/SKILL.md)'
  listing='# The skill directory\n\n[Search and filter online](https://paramam.works/index/#catalogue) · [Install a skill](install.md) · [All packs](packs.md)\n\n'
- listing+='The catalogue includes bundled skills and source-only listings. The latter link to original projects and may need separate tools or permission. Review files before use.\n\n'
+ listing+='Use the [guided installer](install.md) for any listing. External files are fetched from their original projects. Review them before use.\n\n'
  for cat in sorted(counts):
   listing+=f'## {cat}\n\n'
   for sub in sorted(set(m['subcategory'] for m in data.values() if m['category']==cat)):
@@ -122,8 +141,8 @@ def build():
    if x['category']!=cat:continue
    name=re.sub(r'[<>\[\]]','',x['name'])
    repo=x['key'].rsplit('/',1)[0]
-   ref=f"[{name}]({x['sourceUrl']})" if x['available'] else name
-   listing+=f"- {ref} · {repo} · {x['reason']}\n"
+   ref=f"[{name}]({x['sourceUrl']})" 
+   listing+=f"- {ref} · {repo} · [Install](https://paramam.works/index/#skill-{x['id']}) · {x['reason']}\n"
   listing+='\n'
  save('docs/catalogue.md',listing)
  guide='# Pick a pack\n\nUse the skills in order. Pass the reviewed output from each step to the next. All starter paths work with text alone. [Where to paste commands](install.md)\n\n'

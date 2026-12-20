@@ -1,0 +1,22 @@
+{
+  "name": "LinkedIn series planner",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "description": "Create a sequence of observation, mechanism and objection.",
+  "inputs": [
+    "a product insight and a buyer objection"
+  ],
+  "outputs": [
+    "three linked post briefs and a response plan"
+  ],
+  "prompts": [
+    "Sales teams say another alert will be ignored. Build a series around better timing.",
+    "Prepare three linked post briefs and a response plan using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "eachlabs/skills/linkedin-content-generation"
+}

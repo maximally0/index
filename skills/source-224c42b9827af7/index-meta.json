@@ -1,0 +1,22 @@
+{
+  "name": "Category language workshop",
+  "category": "Brand",
+  "subcategory": "Positioning",
+  "description": "Test a familiar category against a new category name.",
+  "inputs": [
+    "buyer vocabulary and comparison products"
+  ],
+  "outputs": [
+    "a category recommendation and interview script"
+  ],
+  "prompts": [
+    "Should we call our tool a revenue assistant or a deal monitor?",
+    "Prepare a category recommendation and interview script using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "menkesu/awesome-pm-skills/positioning-craft"
+}

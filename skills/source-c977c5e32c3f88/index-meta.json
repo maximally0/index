@@ -1,0 +1,22 @@
+{
+  "name": "Paid channel selection",
+  "category": "Paid media",
+  "subcategory": "Advertising",
+  "description": "Backsolve maximum click cost from contribution and click-to-sale rate.",
+  "inputs": [
+    "conversion rates, budget and contribution per sale"
+  ],
+  "outputs": [
+    "a channel allocation and stop conditions"
+  ],
+  "prompts": [
+    "We have $3,000 and a $400 acquisition ceiling. Compare paid search and LinkedIn.",
+    "Prepare a channel allocation and stop conditions using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "jk-0001/skills/paid-advertising"
+}

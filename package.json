@@ -1,0 +1,8 @@
+{
+ "name": "paramam-index-skills",
+ "version": "1.2.0",
+ "private": true,
+ "bin": {"index-skill": "tools/setup.cjs"},
+ "engines": {"node": ">=20"},
+ "files": ["tools/setup.cjs","skills","catalog/files.json","index.json"]
+}

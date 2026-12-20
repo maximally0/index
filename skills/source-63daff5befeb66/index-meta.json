@@ -1,0 +1,22 @@
+{
+  "name": "LinkedIn field notes",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "description": "Lead with a specific choice.",
+  "inputs": [
+    "a firsthand sales incident and one practical lesson"
+  ],
+  "outputs": [
+    "a founder post with two alternative hooks"
+  ],
+  "prompts": [
+    "I removed seven fields from our demo request form yesterday. Write about the decision.",
+    "Prepare a founder post with two alternative hooks using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "gooseworks-ai/goose-skills/create-linkedin-content"
+}

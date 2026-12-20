@@ -1,0 +1,22 @@
+{
+  "name": "Spoken brand voice",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "description": "Identify recurring transitions, sentence rhythm and industry language.",
+  "inputs": [
+    "approved transcripts and an edited sample"
+  ],
+  "outputs": [
+    "a voice guide for editing dictated messages"
+  ],
+  "prompts": [
+    "Extract voice rules from our founder’s last three sales calls.",
+    "Prepare a voice guide for editing dictated messages using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "retieedra-profound/skills-marketing-library/wispr-flow-brand-voice"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "TikTok creative research",
+  "category": "Research",
+  "subcategory": "Customer evidence",
+  "description": "Code the first two seconds, product reveal, proof format and ask.",
+  "inputs": [
+    "a set of public ad observations and audience notes"
+  ],
+  "outputs": [
+    "a creative matrix and two fresh test ideas"
+  ],
+  "prompts": [
+    "Analyse five B2B app ads and suggest two opening shots.",
+    "Prepare a creative matrix and two fresh test ideas using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "postplusai/postplus-skills/tiktok-research"
+}

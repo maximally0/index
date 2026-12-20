@@ -1,0 +1,22 @@
+{
+  "name": "Sponsor placement economics",
+  "category": "Writing",
+  "subcategory": "Newsletters",
+  "description": "Separate unique clicks from opens.",
+  "inputs": [
+    "past placements, costs and attributable conversions"
+  ],
+  "outputs": [
+    "a buy or pass memo and negotiation ceiling"
+  ],
+  "prompts": [
+    "A newsletter asks $2,000. We earn $500 per new account and expect 100 clicks.",
+    "Prepare a buy or pass memo and negotiation ceiling using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "gooseworks-ai/goose-skills/sponsored-newsletter-finder"
+}

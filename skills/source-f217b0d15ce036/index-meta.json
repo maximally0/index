@@ -1,0 +1,22 @@
+{
+  "name": "Campaign incrementality check",
+  "category": "Analytics",
+  "subcategory": "Measurement",
+  "description": "Check identical windows and eligibility.",
+  "inputs": [
+    "exposed and comparison cohorts with before and after rates"
+  ],
+  "outputs": [
+    "a lift estimate with caveats and a follow-up test"
+  ],
+  "prompts": [
+    "Trial conversion rose from 6% to 9% in the campaign and 5% to 7% elsewhere.",
+    "Prepare a lift estimate with caveats and a follow-up test using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "lagrowthmachine/gtm-system/campaign-impact-analyzer"
+}

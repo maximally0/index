@@ -1,6 +1,14 @@
 # Release checks
 
-## v1.1.0
+## v1.2.0
+
+The original 432 bundled skills are joined by 41 new Paramam alternatives. The 41 original folders could not be located, including seven from unavailable repositories. These independent instructions cover the job using supplied inputs. They do not reproduce missing integrations or automatic execution.
+
+The other 494 records now install from pinned sources. We fetched and verified 494 entry files and 1,267 distinct supporting file URLs against Git blob IDs. Hidden files, symlinks and resources outside the selected folder are excluded. The guided installer normalises frontmatter and preserves the instruction body. Upstream licensing, external tools, incomplete references, plugin dependencies and safety flags remain relevant. Inspect files before activation. Installation does not imply runtime compatibility.
+
+Representative checks covered a search pack, a replacement and an AEO/GEO skill with four upstream files. Five bundled workflows have execution tests. All other checks are structural or installation checks.
+
+## Historical v1.1.0
 
 All 945 original entries are now discoverable, alongside 22 Paramam originals. Of the 535 source-only records, 7 refer to unavailable repositories. Only the 432 bundled skills are covered by the folder checks. The import ledger describes packaging decisions, not visibility.
 

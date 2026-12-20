@@ -1,0 +1,22 @@
+{
+  "name": "Campaign session kickoff",
+  "category": "Strategy",
+  "subcategory": "Distribution",
+  "description": "Check which decisions have expired and what changed since the last review.",
+  "inputs": [
+    "the previous handover, current goal and constraints"
+  ],
+  "outputs": [
+    "a restart brief with three prioritised tasks"
+  ],
+  "prompts": [
+    "Resume planning a demo campaign after pricing changed yesterday.",
+    "Prepare a restart brief with three prioritised tasks using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "retieedra-profound/skills-marketing-library/wispr-flow-session-start"
+}

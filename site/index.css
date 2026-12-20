@@ -84,3 +84,34 @@ body:has(#preview[open]){overflow:hidden}
 }
 @media(max-width:370px){.ixhero h1{font-size:11.6vw}.ixhero .btn{padding:10px;font-size:13px}.ixnav .wrap{gap:4px 10px}}
 
+
+.jobnav{display:flex;gap:8px;flex-wrap:wrap;margin:30px 0}
+.jobnav button{border-radius:30px;padding:10px 20px;border:1px solid #aebeda;font-size:16px}
+.jobnav button[aria-pressed=true]{background:var(--navy);color:white!important;border-color:var(--navy)}
+.workbench{display:grid;grid-template-columns:34% 1fr;gap:6%;align-items:start}
+#joblist button{display:grid;grid-template-columns:24px 1fr 22px;gap:10px;align-items:center;padding:22px 4px;width:100%;border-block-start:1px solid var(--line);font-size:20px;letter-spacing:-.025em}
+#joblist span{font:14px var(--mono);color:var(--link)}
+#joblist [aria-pressed=true]{color:var(--link);font-weight:550}
+#jobcard,#wizard{transform:none}
+#jobcard label,#wizard label+select+label{margin-top:18px}
+#jobcard .tasktext{margin-top:12px;font-size:16px}
+#jobcard .btn{margin:0}
+#jobcard .actions{margin-top:18px}
+#jobcard details{margin-top:10px;border-top:1px solid var(--line)}
+#platforms{margin-top:32px}
+.ixinstall .split{align-items:start}
+#setup .ixlinks{margin-top:8px}
+#setup a{color:var(--link)}
+.ix .command code{min-width:0;overflow-wrap:anywhere}
+.ix .sample,.workbench>*,.ix .split>*{min-width:0}
+@media(max-width:760px){
+.workbench{display:block}
+.jobnav{margin:20px 0}
+.jobnav button{font-size:14px;padding:9px 13px}
+#joblist button{font-size:17px;padding:13px 0}
+#jobcard{margin-top:18px}
+.ix .command{padding:11px;gap:8px}
+.ix .command code{font-size:13px}
+}
+
+@media(max-width:550px){.ix .command{display:grid;grid-template-columns:minmax(0,1fr)}.ix .command button{justify-self:end}}

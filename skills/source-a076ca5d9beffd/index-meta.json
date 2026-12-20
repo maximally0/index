@@ -1,0 +1,22 @@
+{
+  "name": "LinkedIn jargon editor",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "description": "Underline abstract nouns and replace each with an observable action.",
+  "inputs": [
+    "a draft post and the intended practitioner"
+  ],
+  "outputs": [
+    "an edited post and a list of claims needing proof"
+  ],
+  "prompts": [
+    "Rewrite “We revolutionise sales enablement through AI-powered synergies.”",
+    "Prepare an edited post and a list of claims needing proof using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "jpcaparas/skills/linkedin-speak"
+}

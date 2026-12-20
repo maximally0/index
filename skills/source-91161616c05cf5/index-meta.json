@@ -1,0 +1,22 @@
+{
+  "name": "Landing page release plan",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "description": "Sketch a static page with a single primary action.",
+  "inputs": [
+    "a product brief, conversion event and deployment constraints"
+  ],
+  "outputs": [
+    "a page structure, Vercel preview checklist and launch gate"
+  ],
+  "prompts": [
+    "Plan a Vercel landing page for our CRM integration with a demo form.",
+    "Prepare a page structure, Vercel preview checklist and launch gate using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "shipshitdev/skills/landing-page-vercel"
+}

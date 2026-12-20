@@ -1,0 +1,22 @@
+{
+  "name": "Brand image brief",
+  "category": "Brand",
+  "subcategory": "Identity",
+  "description": "Define focal subject, safe area, lighting and crop constraints.",
+  "inputs": [
+    "approved colours, logo rules and intended placements"
+  ],
+  "outputs": [
+    "three production prompts and a brand consistency checklist"
+  ],
+  "prompts": [
+    "Brief a LinkedIn launch graphic using navy and cream with room for a headline.",
+    "Prepare three production prompts and a brand consistency checklist using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "leonxlnx/taste-skill/brandkit"
+}

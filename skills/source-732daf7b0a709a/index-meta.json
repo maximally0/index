@@ -1,0 +1,22 @@
+{
+  "name": "Hiring signal extraction",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "description": "Normalise company domains, group reposts by role and location and quote evidence of a new initiative.",
+  "inputs": [
+    "a permitted job-post export with dates and company names"
+  ],
+  "outputs": [
+    "a company-level hiring signal table with expiry dates"
+  ],
+  "prompts": [
+    "Extract sales operations hiring signals from our approved job export.",
+    "Prepare a company-level hiring signal table with expiry dates using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "athina-ai/goose-skills/linkedin-job-scraper"
+}

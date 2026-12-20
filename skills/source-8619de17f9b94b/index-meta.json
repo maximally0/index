@@ -1,0 +1,22 @@
+{
+  "name": "Newsletter signal analysis",
+  "category": "Writing",
+  "subcategory": "Newsletters",
+  "description": "Extract repeated buyer phrases, collapse syndicated copies and count independent publishers.",
+  "inputs": [
+    "issue excerpts across multiple publishers"
+  ],
+  "outputs": [
+    "a ranked signal table with alternative explanations"
+  ],
+  "prompts": [
+    "Three newsletters mention pipeline hygiene. Is this a content opportunity?",
+    "Prepare a ranked signal table with alternative explanations using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "gooseworks-ai/goose-skills/newsletter-signal-scanner"
+}

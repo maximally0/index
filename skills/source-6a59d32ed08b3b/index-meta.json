@@ -1,0 +1,22 @@
+{
+  "name": "Competitive position choice",
+  "category": "Brand",
+  "subcategory": "Positioning",
+  "description": "Place each alternative on two buyer-relevant dimensions supported by evidence.",
+  "inputs": [
+    "three competing alternatives and switching costs"
+  ],
+  "outputs": [
+    "a competitive map and a segment exclusion"
+  ],
+  "prompts": [
+    "Position automated deal reviews against dashboards and weekly calls.",
+    "Prepare a competitive map and a segment exclusion using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "jk-0001/skills/positioning-strategy"
+}

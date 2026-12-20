@@ -4,16 +4,34 @@ An **agent** is an AI assistant that can work through several steps and use tool
 
 ## 1. Start with a chat
 
-1. Open [the first exercise](https://paramam.works/index/#start). Leave “Write my homepage headline” selected.
-2. Select **Copy skill + example**. The page copies a writing method and a brief about a B2B sales tool.
-3. Open a fresh conversation in [ChatGPT](https://chatgpt.com/) or [Claude](https://claude.ai/). Click where you normally type. Paste with Ctrl+V on Windows, Command+V on Mac or a long press on mobile. Send.
-4. Look for three headlines, a recommendation, a sentence and a button. Check that nobody invented a price or a guarantee. Then replace the sample brief with your own facts.
+1. [Choose a B2B marketing job](https://paramam.works/index/#start). For a first try, pick Conversion → Fix demo drop-off.
+2. Leave the sample numbers in place and select **Copy full prompt**.
+3. Paste in a fresh conversation in [ChatGPT](https://chatgpt.com/) or [Claude](https://claude.ai/). Use Ctrl+V on Windows, Command+V on Mac or a long press on mobile.
+4. Check that it finds 60 completed bookings out of 140 starts and 32 attendees out of 60 bookings. Replace the sample with your own totals. Use **Ask a follow-up** for the next decision.
 
-![The task chooser, sample brief and copy button](../art/walkthrough.png)
+![Search audit walkthrough](../art/walkthrough.png)
 
-This gives the current conversation context. It does not save a skill to your machine. To start again in a different chat, paste it there too. Pick **Copy into chat** under Setup to find more self-contained examples.
+A chat prompt works in this conversation. An installed skill stays in a project.
 
-## 2. Save a skill in a project
+## Guided setup for any skill
+
+[Choose an assistant and pack](https://paramam.works/index/#install). If your coding agent can manage files, open **Let my agent install it** and paste the instructions into your project chat. For an individual skill, open its catalogue preview instead.
+
+For the terminal, install [Node.js 20 or newer](https://nodejs.org/en/download). Open your project folder and choose Open in Terminal. Use `npx.cmd` in Windows PowerShell. Approve the npm download after reviewing the source. Then choose your agent and pack, check the destination and type `y`. The installer leaves existing folders untouched.
+
+```sh
+npx https://codeload.github.com/maximally0/index/tar.gz/v1.2.0
+```
+
+To check one external skill without changing anything, try this. Remove `--dry-run` for installation.
+
+```sh
+npx https://codeload.github.com/maximally0/index/tar.gz/v1.2.0 source-5613abbeab3ebd --agent codex --dry-run
+```
+
+External skills download from pinned GitHub revisions. The installer checks Git blob hashes and standardises the entry file name and description. It skips hidden files and symlinks. It does not fetch parent plugins or install software dependencies. Review scripts, usage terms and setup requirements before use. Reopen the project after installation.
+
+## Other methods for bundled skills
 
 Already using a coding assistant? Install the complete folder so the assistant can find it next time. Choose **one** method.
 
@@ -79,7 +97,7 @@ The offline installer checks folder hashes, refuses overwrites and never runs sk
 
 | What happened | What to do |
 | --- | --- |
-| Copy didn’t work | Expand “Read or edit”, select all the text and copy it yourself. |
+| Copy didn’t work | Select the brief and task text and copy them manually. |
 | Generic answer | Include one actual customer problem and one verified detail. Ask the assistant to explain its choice. |
 | Command not found | Reopen the terminal after installing Node.js and Git. Or use the file manager. |
 | Skill missing | Open the same project again. Check for a single folder such as `.agents/skills/first-headline/SKILL.md`. Avoid an extra nested folder. |

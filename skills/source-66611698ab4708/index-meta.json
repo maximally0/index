@@ -1,0 +1,22 @@
+{
+  "name": "Newsletter change monitor",
+  "category": "Writing",
+  "subcategory": "Newsletters",
+  "description": "Match recurring sections, offers and links.",
+  "inputs": [
+    "two dated issues from the same publisher"
+  ],
+  "outputs": [
+    "a dated change log and follow-up checks"
+  ],
+  "prompts": [
+    "Compare two SaaS newsletters for changes in sponsorship.",
+    "Prepare a dated change log and follow-up checks using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "gooseworks-ai/goose-skills/newsletter-monitor"
+}

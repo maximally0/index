@@ -1,0 +1,22 @@
+{
+  "name": "LinkedIn first contact",
+  "category": "Sales",
+  "subcategory": "Prospecting",
+  "description": "Explain the business relevance without guessing a private problem.",
+  "inputs": [
+    "a public company event and a relevant resource"
+  ],
+  "outputs": [
+    "a connection note and one optional follow-up"
+  ],
+  "prompts": [
+    "A company is hiring its first RevOps lead. Offer a pipeline checklist.",
+    "Prepare a connection note and one optional follow-up using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "athina-ai/goose-skills/linkedin-outreach"
+}

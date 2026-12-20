@@ -1,0 +1,22 @@
+{
+  "name": "Ad promise audit",
+  "category": "Paid media",
+  "subcategory": "Advertising",
+  "description": "Pair each ad promise with the first visible supporting sentence.",
+  "inputs": [
+    "ad text, landing page copy and a conversion goal"
+  ],
+  "outputs": [
+    "a promise-to-page table and a replacement headline"
+  ],
+  "prompts": [
+    "Our LinkedIn ad offers a free audit but the page asks for a sales call. Repair the handoff.",
+    "Prepare a promise-to-page table and a replacement headline using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "gooseworks-ai/goose-skills/ad-to-landing-page-auditor"
+}

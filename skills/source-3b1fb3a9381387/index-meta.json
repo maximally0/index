@@ -1,0 +1,22 @@
+{
+  "name": "Dictation cleanup",
+  "category": "Writing",
+  "subcategory": "Copy",
+  "description": "Remove false starts, reconcile self-corrections and retain the speaker’s final choice.",
+  "inputs": [
+    "a spoken draft and words that must stay unchanged"
+  ],
+  "outputs": [
+    "a clean draft and a list of uncertain phrases"
+  ],
+  "prompts": [
+    "Edit “we have ten, sorry twelve, teams in beta, um, on Slack”.",
+    "Prepare a clean draft and a list of uncertain phrases using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "retieedra-profound/skills-marketing-library/wispr-flow-copy-editing"
+}

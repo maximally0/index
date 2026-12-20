@@ -1,0 +1,22 @@
+{
+  "name": "Product microcopy",
+  "category": "Writing",
+  "subcategory": "Copy",
+  "description": "Write the action as a verb plus object.",
+  "inputs": [
+    "an interface state, user intention and failure mode"
+  ],
+  "outputs": [
+    "button text, empty state and recovery copy"
+  ],
+  "prompts": [
+    "A CRM sync timed out. Write the three states without implying records are lost.",
+    "Prepare button text, empty state and recovery copy using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "mblode/agent-skills/copywriting"
+}

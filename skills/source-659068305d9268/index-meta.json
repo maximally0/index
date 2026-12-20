@@ -1,0 +1,22 @@
+{
+  "name": "Transactional email delivery",
+  "category": "Lifecycle",
+  "subcategory": "Messaging",
+  "description": "Define an idempotency key from event and recipient.",
+  "inputs": [
+    "a test event, sender domain and expected recipient state"
+  ],
+  "outputs": [
+    "an event schema, a sample payload and a retry table"
+  ],
+  "prompts": [
+    "Our invite event fires twice and the first request times out. Design a safe delivery flow.",
+    "Prepare an event schema, a sample payload and a retry table using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "besoeasy/open-skills/send-email-programmatically"
+}

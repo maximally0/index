@@ -1,0 +1,22 @@
+{
+  "name": "Competitor page intelligence",
+  "category": "Conversion",
+  "subcategory": "Page optimisation",
+  "description": "Quote each opening claim.",
+  "inputs": [
+    "two competitor page extracts and your own offer"
+  ],
+  "outputs": [
+    "a positioning grid and three gaps to investigate"
+  ],
+  "prompts": [
+    "Compare “Close more deals” with “Spot idle deals in Slack” for a sales director.",
+    "Prepare a positioning grid and three gaps to investigate using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "gooseworks-ai/goose-skills/landing-page-intel"
+}

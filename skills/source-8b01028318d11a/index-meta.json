@@ -1,0 +1,22 @@
+{
+  "name": "Offer copy",
+  "category": "Writing",
+  "subcategory": "Copy",
+  "description": "Write a short lead for a problem-aware reader and a comparison for a solution-aware buyer.",
+  "inputs": [
+    "buyer pain, a verified mechanism and evidence"
+  ],
+  "outputs": [
+    "two page openings and a recommended call to action"
+  ],
+  "prompts": [
+    "Write a page for a forecasting tool that flags missing close dates.",
+    "Prepare two page openings and a recommended call to action using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "jk-0001/skills/copywriting"
+}

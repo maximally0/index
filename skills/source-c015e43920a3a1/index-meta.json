@@ -1,0 +1,22 @@
+{
+  "name": "Short demo production brief",
+  "category": "Social",
+  "subcategory": "Communities and creators",
+  "description": "Design three connected shots with consistent device state and one action per shot.",
+  "inputs": [
+    "a feature walkthrough and allowed visual assets"
+  ],
+  "outputs": [
+    "a timed production brief with continuity notes"
+  ],
+  "prompts": [
+    "Plan a product clip showing one Slack alert and the matching CRM record.",
+    "Prepare a timed production brief with continuity notes using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "eachlabs/skills/ugc-video-generation"
+}

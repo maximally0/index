@@ -1,0 +1,22 @@
+{
+  "name": "Message split test",
+  "category": "Conversion",
+  "subcategory": "Testing",
+  "description": "Hold offer and audience constant.",
+  "inputs": [
+    "two value propositions, channel and audience size"
+  ],
+  "outputs": [
+    "two controlled messages and a precommitted scorecard"
+  ],
+  "prompts": [
+    "Test pipeline coverage against less admin with 200 sales leaders.",
+    "Prepare two controlled messages and a precommitted scorecard using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "gooseworks-ai/goose-skills/messaging-ab-tester"
+}

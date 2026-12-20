@@ -17,3 +17,5 @@ jobs:
       - run: node --check site/index.js
       - run: python tools/install.py beginner --agent codex --project "$RUNNER_TEMP"
       - run: test -f "$RUNNER_TEMP/.agents/skills/first-headline/SKILL.md"
+      - run: node tools/setup.cjs seo --agent cursor --dry-run
+      - run: node tools/setup.cjs source-5613abbeab3ebd --agent codex --dry-run

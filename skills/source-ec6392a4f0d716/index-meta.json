@@ -1,0 +1,22 @@
+{
+  "name": "Churn warning queue",
+  "category": "Lifecycle",
+  "subcategory": "Retention",
+  "description": "Compare each account with its own recent baseline.",
+  "inputs": [
+    "account activity history, renewal dates and support notes"
+  ],
+  "outputs": [
+    "a risk queue with evidence and recovery actions"
+  ],
+  "prompts": [
+    "An account renews in 30 days and active seats fell from 20 to 8. Plan a check-in.",
+    "Prepare a risk queue with evidence and recovery actions using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "gooseworks-ai/goose-skills/churn-risk-detector"
+}

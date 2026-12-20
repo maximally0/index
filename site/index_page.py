@@ -11,32 +11,27 @@ def add_index():
       <div>{eyebrow('index v1 by paramam.')}
       <h1>From zero to<br><em>AI-native marketer.</em></h1>
       <p>Open-source skills for AI-native marketing. Turn sales calls into homepage copy, plan a SaaS launch or find where deals stall.</p>
-      <div class="actions"><a class="btn primary" href="#start">Try your first skill {ARROW}</a><a class="btn outline" href="#catalogue">Browse {db['count']} entries</a></div></div>
+      <div class="actions"><a class="btn primary" href="#start">Find a workflow {ARROW}</a><a class="btn outline" href="#install">Install skills</a></div></div>
       <figure><img src="/static/art/index-drawer.svg" width="670" height="552" fetchpriority="high" alt="An engraved card drawer with a sailing ship and a compass rose."></figure>
     </section>
     <nav class="ixnav" aria-label="Index sections"><div class="wrap">
     <a href="#catalogue">{db['count']} entries</a><a href="#packs">{len(db['packs'])} packs</a><a href="#install">Install</a><a href="#learn">Learn</a><a href="{REPO}">GitHub {UP}</a></div></nav>
-    <section id="start" class="ixsection wrap split">
-      <div>{eyebrow('01 / First task · No setup')}
-      <h2>Try it in <em>your chat.</em></h2>
-      <p>A skill is a set of instructions for doing one job well. It gives your AI a method and a way to check its work.</p>
-      <p>An agent is an AI assistant that can work through steps and use tools you allow. You can try the same method in a normal chat by pasting it in.</p>
-      <ol><li>Pick a task and copy the example.</li><li>Open a new chat in ChatGPT or Claude. Paste and send.</li><li>Check the result, then try it with your own details. Leave out private information.</li></ol></div>
-      <div class="sample"><label for="demo">Choose a task</label>
-      <select id="demo"><option value="first-headline">Write my homepage headline</option><option value="buyer-words">Understand my customers</option><option value="page-friction">Improve a signup page</option></select>
-      <small>Sample brief</small><p id="brief"></p><small>What to look for</small><p id="expect"></p>
-      <button class="btn primary" id="trycopy" disabled>Copy skill + example</button>
-      <details><summary>Read or edit before copying</summary><textarea id="editable" aria-label="Skill instructions and sample brief" rows="10"></textarea></details></div>
+    <section id="start" class="ixsection wrap">
+      {eyebrow('01 / Prompt library')}
+      <h2>What are you <em>working on?</em></h2>
+      <p>Choose a job. Add your context. Copy a ready-to-use prompt into ChatGPT or Claude.</p>
+      <div class="jobnav" id="jobnav" role="group" aria-label="Marketing goals"></div>
+      <div class="workbench"><div id="joblist"></div><div class="sample" id="jobcard"></div></div>
     </section>
     <section class="ixsection inkwash" id="catalogue"><div class="wrap">
       {eyebrow('02 / The collection')}
       <h2>Find a <em>skill.</em></h2>
-      <p class="ixlead">{db['bundledCount']} skills are ready to install. {len(db['external'])} more listings point to original projects. Search by task, tool or author.</p>
+      <p class="ixlead">{db['bundledCount']} skills are included. {len(db['external'])} install directly from the author’s GitHub project. Search by task, tool or author.</p>
       <div id="featured" class="ixlinks"></div>
       <div class="ixfilters"><label>Search<input type="search" id="query" placeholder="Try pricing or SEO"></label>
       <label>Category<select id="cat"><option value="">All {len(db['categories'])} categories</option></select></label>
       <label>Level<select id="level"><option value="">Any level</option></select></label>
-      <label>Setup<select id="mode"><option value="">Any setup</option><option>Bundled</option><option>Source only</option><option>Copy into chat</option><option>Instructions</option><option>Check tools</option><option>Scripts</option></select></label></div>
+      <label>Setup<select id="mode"><option value="">Any setup</option><option>Bundled</option><option>From GitHub</option><option>Copy into chat</option><option>Instructions</option><option>Check tools</option><option>Scripts</option></select></label></div>
       <div class="status"><span role="status" id="count">Loading the collection…</span><button id="reset">Clear filters</button></div>
       <div id="results"></div><button class="btn outline" id="more" hidden>Show more</button>
       <noscript><a href="{REPO}/blob/main/docs/catalogue.md">Browse the complete text directory on GitHub</a></noscript>
@@ -50,7 +45,9 @@ def add_index():
       <div>{eyebrow('04 / Installation')}<h2>Make it <em>yours.</em></h2><p>Copying instructions works for one conversation. Installing a skill saves its files so a compatible agent can use it again in a project.</p>
       <p>Index is free. Your assistant or a connected service may charge for use. Keep passwords and private customer data out of prompts.</p>
       <a href="{REPO}/blob/main/docs/install.md" class="inline">Full guide and troubleshooting {UP}</a></div>
-      <div id="platforms"></div></div>
+      <div><div class="sample" id="wizard">
+      <label for="agent">1. Where do you work?</label><select id="agent"><option value="chat">ChatGPT or Claude in a browser</option><option value="codex">Codex</option><option value="claude-code">Claude Code</option><option value="cursor">Cursor</option><option value="github-copilot">GitHub Copilot</option></select>
+      <label for="kit">2. Pick a pack</label><select id="kit"></select><div id="setup"></div></div><div id="platforms"></div></div></div>
     </section>
     <section class="ixsection wrap" id="learn">
       {eyebrow('05 / Practice')}<h2>Learn by <em>doing.</em></h2>

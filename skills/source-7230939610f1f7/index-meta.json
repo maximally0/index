@@ -1,0 +1,22 @@
+{
+  "name": "Newsletter sponsorship shortlist",
+  "category": "Writing",
+  "subcategory": "Newsletters",
+  "description": "Estimate qualified reach from delivered circulation and audience fit.",
+  "inputs": [
+    "candidate media kits, target accounts and budget"
+  ],
+  "outputs": [
+    "a ranked shortlist with questions for publishers"
+  ],
+  "prompts": [
+    "Compare $500 for 5,000 general readers with $700 for 2,000 sales managers.",
+    "Prepare a ranked shortlist with questions for publishers using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "gooseworks-ai/goose-skills/newsletter-sponsorship-finder"
+}

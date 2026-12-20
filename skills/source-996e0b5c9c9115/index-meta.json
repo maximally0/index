@@ -1,0 +1,22 @@
+{
+  "name": "Campaign link builder",
+  "category": "Social",
+  "subcategory": "Communities and creators",
+  "description": "Preserve required query values and fragments.",
+  "inputs": [
+    "a destination URL, channel and campaign name"
+  ],
+  "outputs": [
+    "a tagged URL and tracking dictionary"
+  ],
+  "prompts": [
+    "Tag our pricing page for a partner newsletter without losing the plan parameter.",
+    "Prepare a tagged URL and tracking dictionary using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "retieedra-profound/skills-marketing-library/wispr-flow-link-creator"
+}

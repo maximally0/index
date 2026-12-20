@@ -1,0 +1,22 @@
+{
+  "name": "Account discovery without Sales Navigator",
+  "category": "Social",
+  "subcategory": "Publishing",
+  "description": "Translate account criteria into public search phrases and filters.",
+  "inputs": [
+    "target criteria and a permitted company list"
+  ],
+  "outputs": [
+    "a manual search plan and account qualification table"
+  ],
+  "prompts": [
+    "Find UK SaaS companies opening a US sales office using public announcements.",
+    "Prepare a manual search plan and account qualification table using the attached notes. Explain the biggest uncertainty."
+  ],
+  "difficulty": "Intermediate",
+  "author": "Paramam",
+  "mode": "Instructions",
+  "cost": "Free",
+  "dependencies": [],
+  "alternativeFor": "scientiacapital/skills/linkedin-sales-navigator-alt-skill"
+}
